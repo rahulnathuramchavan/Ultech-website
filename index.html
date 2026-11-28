@@ -95,10 +95,6 @@
       html {
         scroll-behavior: smooth;
       }
-
-      body {
-        overscroll-behavior: none;
-      }
     }
 
     .mega-menu-shadow {
@@ -149,7 +145,7 @@
     /* Sungrow-style character scroll reveal & vertical connector motion */
     .char-reveal {
       color: #d1d5db;
-      transition: color 0.16s ease-out;
+      transition: color 0.3s cubic-bezier(0.22, 1, 0.36, 1);
     }
 
     .char-reveal.revealed {
@@ -203,8 +199,8 @@
   </style>
 
   <!-- Motion Graphics & Micro-interactions -->
-  <link rel="stylesheet" href="css/motion.css?v=2">
-  <script src="js/motion.js?v=2" defer></script>
+  <link rel="stylesheet" href="css/motion.css?v=3">
+  <script src="js/motion.js?v=3" defer></script>
 
   <!-- ═══ SEO BLOCK (Phase 1) ══════════════════════════════════════ -->
   <!-- Page Title (unique per page) -->
@@ -319,7 +315,7 @@
 }
 </script>
   <!-- ════════════════════════════════════════════════════════ -->
-  <link rel="stylesheet" href="css/responsive.css?v=2">
+  <link rel="stylesheet" href="css/responsive.css?v=3">
 </head>
 
 <body class="bg-surface font-sans text-on-surface antialiased min-h-screen flex flex-col relative">
@@ -1338,6 +1334,24 @@
     <section class="w-full pt-8 sm:pt-10 lg:pt-12 pb-16 lg:pb-24 bg-white relative overflow-hidden" id="about">
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         <div class="relative pt-2 pb-10 sm:pb-12 lg:pb-16 mb-8 overflow-hidden" id="kinetic-manifesto-container">
+          <!-- Subtle Orbital Rings Background (Waaree Reference Composition) -->
+          <div aria-hidden="true" class="hidden lg:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[820px] xl:w-[980px] h-[540px] rounded-full border border-slate-200/50 pointer-events-none"></div>
+          <div aria-hidden="true" class="hidden lg:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[1080px] xl:w-[1240px] h-[680px] rounded-full border border-slate-200/35 pointer-events-none"></div>
+
+          <!-- 4 Small Crucial Framing Images (Desktop Outer Perimeter — Cleanly Separated from Center Text) -->
+          <div class="hidden lg:block absolute left-2 xl:left-6 top-20 xl:top-16 z-10 w-24 h-20 xl:w-28 xl:h-24 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-white hover:scale-105 transition-transform duration-300" data-motion="fade-right">
+            <img src="images/rooftop-ci-modern.webp" alt="Commercial Rooftop Solar Plant" loading="lazy" decoding="async" class="w-full h-full object-cover">
+          </div>
+          <div class="hidden lg:block absolute left-8 xl:left-16 bottom-24 z-10 w-24 h-20 xl:w-28 xl:h-24 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-white hover:scale-105 transition-transform duration-300" data-motion="fade-right" data-motion-delay="100">
+            <img src="images/solar-pump-field.webp" alt="Agricultural Solar Water Pumping" loading="lazy" decoding="async" class="w-full h-full object-cover">
+          </div>
+          <div class="hidden lg:block absolute right-2 xl:right-6 top-24 xl:top-20 z-10 w-24 h-20 xl:w-28 xl:h-24 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-white hover:scale-105 transition-transform duration-300" data-motion="fade-left">
+            <img src="images/pune-manufacturing-facility.webp" alt="Pune Automated Solar Manufacturing" loading="lazy" decoding="async" class="w-full h-full object-cover">
+          </div>
+          <div class="hidden lg:block absolute right-8 xl:right-16 bottom-20 z-10 w-24 h-20 xl:w-28 xl:h-24 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-white hover:scale-105 transition-transform duration-300" data-motion="fade-left" data-motion-delay="100">
+            <img src="images/floating-solar-reservoir.webp" alt="Floating Solar Power Infrastructure" loading="lazy" decoding="async" class="w-full h-full object-cover">
+          </div>
+
           <!-- Sungrow-Style Minimalist Centered Composition -->
           <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center flex flex-col items-center">
             <!-- Brand Display Title -->
@@ -1352,9 +1366,25 @@
 
             <!-- Character-by-Character Scroll-Reveal Manifesto Text -->
             <p id="kinetic-manifesto-text"
-              class="font-display font-normal text-center text-base sm:text-xl lg:text-[23px] leading-relaxed sm:leading-[1.7] tracking-normal text-[#d1d5db] max-w-4xl mx-auto">
+              class="font-display font-normal text-center text-base sm:text-xl lg:text-[22px] xl:text-[23px] leading-relaxed sm:leading-[1.7] tracking-normal text-[#d1d5db] max-w-2xl xl:max-w-3xl mx-auto">
               At Ultech Power Limited, we are committed to engineering indigenous solar pumping systems, precision hybrid controllers, and clean energy solutions across agriculture, commercial, and industrial sectors. Our mission is to accelerate clean energy adoption and empower sustainable progress.
             </p>
+
+            <!-- Compact 4-Thumbnail Strip on Mobile & Tablet (< 1024px) -->
+            <div class="lg:hidden grid grid-cols-4 gap-2 sm:gap-3.5 w-full max-w-sm sm:max-w-lg mx-auto mt-6">
+              <div class="aspect-[5/4] rounded-xl overflow-hidden shadow-sm border border-slate-100 bg-white">
+                <img src="images/rooftop-ci-modern.webp" alt="Commercial Rooftop Solar Plant" loading="lazy" decoding="async" class="w-full h-full object-cover">
+              </div>
+              <div class="aspect-[5/4] rounded-xl overflow-hidden shadow-sm border border-slate-100 bg-white">
+                <img src="images/solar-pump-field.webp" alt="Agricultural Solar Water Pumping" loading="lazy" decoding="async" class="w-full h-full object-cover">
+              </div>
+              <div class="aspect-[5/4] rounded-xl overflow-hidden shadow-sm border border-slate-100 bg-white">
+                <img src="images/pune-manufacturing-facility.webp" alt="Pune Automated Solar Manufacturing" loading="lazy" decoding="async" class="w-full h-full object-cover">
+              </div>
+              <div class="aspect-[5/4] rounded-xl overflow-hidden shadow-sm border border-slate-100 bg-white">
+                <img src="images/floating-solar-reservoir.webp" alt="Floating Solar Power Infrastructure" loading="lazy" decoding="async" class="w-full h-full object-cover">
+              </div>
+            </div>
 
             <!-- 5 Key Impact Points Strip (Sungrow Layout with Ultech Brand Metrics) -->
             <div class="w-full max-w-4xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-6 gap-y-8 pt-12 sm:pt-16 pb-6" data-motion="fade-up">
@@ -2391,7 +2421,7 @@
         <p class="text-xs text-white/70 mb-3 leading-relaxed">Industrial MIDC Zone, Bhosari / Chakan, Pune, Maharashtra 411026</p>
         <div class="relative rounded-xl overflow-hidden border border-white/15 bg-slate-card/70 shadow-lg group mb-3">
           <div class="h-40 w-full relative overflow-hidden bg-[#1E293B]">
-            <iframe class="w-full h-full border-0 filter invert contrast-125 opacity-80 group-hover:opacity-100 transition-opacity duration-300 pointer-events-auto" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60492.68065095365!2d73.81643447545892!3d18.63229765870954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b8613144a1eb%3A0xb695e0c5d57b2b0!2sMIDC%20Bhosari%2C%20Pimpri-Chinchwad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1709124000000!5m2!1sen!2sin" title="Ultech Power Head Office Location"></iframe>
+            <iframe class="w-full h-full border-0 filter invert contrast-125 opacity-80 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60492.68065095365!2d73.81643447545892!3d18.63229765870954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b8613144a1eb%3A0xb695e0c5d57b2b0!2sMIDC%20Bhosari%2C%20Pimpri-Chinchwad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1709124000000!5m2!1sen!2sin" title="Ultech Power Head Office Location"></iframe>
             <div class="absolute top-2 left-2 z-10 bg-[#0B192C]/90 backdrop-blur-md px-2.5 py-1 rounded text-[10px] font-semibold text-white/90 border border-white/10 flex items-center gap-1.5 shadow-sm pointer-events-none">
               <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
               <span>Bhosari MIDC, Pune</span>

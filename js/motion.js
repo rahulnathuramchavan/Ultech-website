@@ -1,9 +1,10 @@
 /**
- * ULTECH POWER - MOTION GRAPHICS ENGINE
- * Handles scroll reveals, counter animations, interactive 3D tilts, and solar particle canvas
+ * ULTECH POWER - MOTION GRAPHICS & SMOOTH SCROLL ENGINE
+ * Handles silky desktop wheel inertia, scroll reveals, counters, 3D tilts, and paused hero canvas
  */
 
 function initUltechMotion() {
+  initSmoothWheelScroll();
   initScrollReveal();
   initAnimatedCounters();
   initCardTilts();
@@ -15,6 +16,128 @@ if (document.readyState === 'loading') {
   document.addEventListener('DOMContentLoaded', initUltechMotion);
 } else {
   initUltechMotion();
+}
+
+/* -----------------------------------------------------------------------------
+ * 0. SILKY DESKTOP MOUSE-WHEEL & ANCHOR SMOOTH SCROLL ENGINE
+ * -------------------------------------------------------------------------- */
+function initSmoothWheelScroll() {
+  const prefersReduced = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const finePointer = window.matchMedia && window.matchMedia('(pointer: fine)').matches;
+  if (prefersReduced || !finePointer) return;
+
+  document.documentElement.classList.add('ultech-smooth-scroll');
+
+  let currentY = window.scrollY;
+  let targetY = window.scrollY;
+  let rafId = null;
+  let isProgrammaticStep = false;
+  let lastTs = 0;
+
+  function getMaxScroll() {
+    return Math.max(0, document.documentElement.scrollHeight - window.innerHeight);
+  }
+
+  function hasVerticallyScrollableParent(target) {
+    let el = target && target.nodeType === 1 ? target : null;
+    while (el && el !== document.body && el !== document.documentElement) {
+      if (el.tagName === 'TEXTAREA' || el.tagName === 'SELECT') return true;
+      const cs = getComputedStyle(el);
+      if ((cs.overflowY === 'auto' || cs.overflowY === 'scroll') && el.scrollHeight > el.clientHeight + 2) {
+        return true;
+      }
+      el = el.parentElement;
+    }
+    return false;
+  }
+
+  function isOverlayScrollLocked() {
+    const mobileDrawer = document.getElementById('mobile-menu-drawer');
+    if (mobileDrawer && !mobileDrawer.classList.contains('hidden')) return true;
+    const bioOverlay = document.getElementById('leaderBioDrawerOverlay');
+    if (bioOverlay && bioOverlay.classList.contains('open')) return true;
+    if (document.body.style.overflow === 'hidden') return true;
+    return false;
+  }
+
+  function step(ts) {
+    if (!lastTs) lastTs = ts;
+    const dt = Math.min(ts - lastTs, 48);
+    lastTs = ts;
+
+    // Frame-rate independent exponential smoothing
+    const lerp = 1 - Math.exp(-0.0135 * dt);
+    const diff = targetY - currentY;
+
+    if (Math.abs(diff) <= 0.6) {
+      currentY = targetY;
+      isProgrammaticStep = true;
+      window.scrollTo({ top: currentY, behavior: 'instant' });
+      isProgrammaticStep = false;
+      rafId = null;
+      lastTs = 0;
+      return;
+    }
+
+    currentY += diff * lerp;
+    isProgrammaticStep = true;
+    window.scrollTo({ top: currentY, behavior: 'instant' });
+    isProgrammaticStep = false;
+    rafId = requestAnimationFrame(step);
+  }
+
+  function startLoop() {
+    if (!rafId) {
+      lastTs = 0;
+      rafId = requestAnimationFrame(step);
+    }
+  }
+
+  window.addEventListener('wheel', (e) => {
+    if (e.ctrlKey || e.metaKey || e.defaultPrevented) return;
+    if (isOverlayScrollLocked()) return;
+    if (Math.abs(e.deltaX) > Math.abs(e.deltaY) && Math.abs(e.deltaY) < 4) return;
+    if (hasVerticallyScrollableParent(e.target)) return;
+
+    e.preventDefault();
+
+    let dy = e.deltaY;
+    if (e.deltaMode === 1) dy *= 34;
+    else if (e.deltaMode === 2) dy *= window.innerHeight * 0.85;
+
+    if (!rafId) {
+      currentY = window.scrollY;
+      targetY = currentY;
+    }
+    targetY = Math.max(0, Math.min(getMaxScroll(), targetY + dy));
+    startLoop();
+  }, { passive: false });
+
+  // Sync smoothly if user drags scrollbar or uses keyboard arrows/PageDown
+  window.addEventListener('scroll', () => {
+    if (!isProgrammaticStep && !rafId) {
+      currentY = window.scrollY;
+      targetY = currentY;
+    }
+  }, { passive: true });
+
+  // Smooth anchor navigation links (#section)
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!link) return;
+    const hash = link.getAttribute('href');
+    if (!hash || hash === '#') return;
+    const dest = document.querySelector(hash);
+    if (!dest) return;
+
+    e.preventDefault();
+    const headerOffset = 90;
+    const destY = Math.max(0, Math.min(getMaxScroll(), dest.getBoundingClientRect().top + window.scrollY - headerOffset));
+    currentY = window.scrollY;
+    targetY = destY;
+    startLoop();
+    try { history.pushState(null, '', hash); } catch (err) {}
+  });
 }
 
 /* -----------------------------------------------------------------------------
@@ -83,14 +206,12 @@ function initAnimatedCounters() {
     const isDecimal = rawTarget.includes('.');
     const target = parseFloat(rawTarget);
     if (Number.isNaN(target)) return;
-    const duration = 1800; // ms
+    const duration = 1800;
     const startTime = performance.now();
 
     function update(currentTime) {
       const elapsed = currentTime - startTime;
       const progress = Math.min(elapsed / duration, 1);
-      
-      // Easing: easeOutExpo
       const ease = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
       const currentVal = target * ease;
 
@@ -115,6 +236,9 @@ function initAnimatedCounters() {
  * 3. 3D CARD TILT MICRO-INTERACTIONS
  * -------------------------------------------------------------------------- */
 function initCardTilts() {
+  const finePointer = window.matchMedia && window.matchMedia('(hover: hover)').matches;
+  if (!finePointer) return;
+
   const tiltCards = document.querySelectorAll('.tilt-card');
   tiltCards.forEach(card => {
     card.addEventListener('mousemove', e => {
@@ -123,25 +247,25 @@ function initCardTilts() {
       const y = e.clientY - rect.top;
       const centerX = rect.width / 2;
       const centerY = rect.height / 2;
-      const rotateX = ((y - centerY) / centerY) * -6;
-      const rotateY = ((x - centerX) / centerX) * 6;
+      const rotateX = ((y - centerY) / centerY) * -5;
+      const rotateY = ((x - centerX) / centerX) * 5;
 
-      card.style.transform = `perspective(1000px) rotateX(${rotateX}deg) rotateY(${rotateY}deg) scale3d(1.02, 1.02, 1.02)`;
+      card.style.transform = `perspective(1000px) rotateX(${rotateX.toFixed(2)}deg) rotateY(${rotateY.toFixed(2)}deg) scale3d(1.015, 1.015, 1.015)`;
     });
 
     card.addEventListener('mouseleave', () => {
-      card.style.transform = 'perspective(1000px) rotateX(0deg) rotateY(0deg) scale3d(1, 1, 1)';
-      card.style.transition = 'transform 0.5s ease';
+      card.style.transform = '';
+      card.style.transition = 'transform 0.45s cubic-bezier(0.22, 1, 0.36, 1)';
     });
 
     card.addEventListener('mouseenter', () => {
-      card.style.transition = 'transform 0.1s ease';
+      card.style.transition = 'transform 0.12s ease-out';
     });
   });
 }
 
 /* -----------------------------------------------------------------------------
- * 4. SOLAR PARTICLE CANVAS (HERO BACKGROUND MOTION GRAPHIC)
+ * 4. SOLAR PARTICLE CANVAS (PAUSES WHEN OFF-SCREEN FOR 60FPS SCROLLING)
  * -------------------------------------------------------------------------- */
 function initHeroParticleCanvas() {
   const heroSection = document.querySelector('section.relative.bg-gradient-to-b, section.relative.bg-\\[\\#0B192C\\]');
@@ -155,28 +279,30 @@ function initHeroParticleCanvas() {
   canvas.style.height = '100%';
   canvas.style.pointerEvents = 'none';
   canvas.style.zIndex = '1';
-  canvas.style.opacity = '0.55';
+  canvas.style.opacity = '0.5';
   heroSection.insertBefore(canvas, heroSection.firstChild);
 
   const ctx = canvas.getContext('2d');
-  let width = (canvas.width = heroSection.offsetWidth);
-  let height = (canvas.height = heroSection.offsetHeight);
+  let width = (canvas.width = heroSection.offsetWidth || 800);
+  let height = (canvas.height = heroSection.offsetHeight || 420);
+  let isVisible = true;
+  let animId = null;
 
   window.addEventListener('resize', () => {
     if (!heroSection) return;
-    width = canvas.width = heroSection.offsetWidth;
-    height = canvas.height = heroSection.offsetHeight;
-  });
+    width = canvas.width = heroSection.offsetWidth || width;
+    height = canvas.height = heroSection.offsetHeight || height;
+  }, { passive: true });
 
   const particles = [];
-  const particleCount = Math.min(Math.floor(width / 32), 45);
+  const particleCount = Math.min(Math.floor(width / 36), 38);
 
   for (let i = 0; i < particleCount; i++) {
     particles.push({
       x: Math.random() * width,
       y: Math.random() * height,
-      vx: (Math.random() - 0.5) * 0.45,
-      vy: (Math.random() - 0.5) * 0.35,
+      vx: (Math.random() - 0.5) * 0.4,
+      vy: (Math.random() - 0.5) * 0.32,
       radius: Math.random() * 2 + 1,
       color: Math.random() > 0.4 ? 'rgba(76, 175, 80, ' : 'rgba(3, 78, 162, ',
       alpha: Math.random() * 0.5 + 0.2
@@ -184,9 +310,12 @@ function initHeroParticleCanvas() {
   }
 
   function render() {
+    if (!isVisible) {
+      animId = null;
+      return;
+    }
     ctx.clearRect(0, 0, width, height);
 
-    // Draw and connect particles
     for (let i = 0; i < particles.length; i++) {
       const p = particles[i];
       p.x += p.vx;
@@ -202,25 +331,32 @@ function initHeroParticleCanvas() {
       ctx.fillStyle = p.color + p.alpha + ')';
       ctx.fill();
 
-      // Connect nearby particles with subtle solar beam threads
       for (let j = i + 1; j < particles.length; j++) {
         const p2 = particles[j];
         const dist = Math.hypot(p.x - p2.x, p.y - p2.y);
-        if (dist < 110) {
+        if (dist < 105) {
           ctx.beginPath();
           ctx.moveTo(p.x, p.y);
           ctx.lineTo(p2.x, p2.y);
-          ctx.strokeStyle = `rgba(76, 175, 80, ${0.15 * (1 - dist / 110)})`;
+          ctx.strokeStyle = `rgba(76, 175, 80, ${0.14 * (1 - dist / 105)})`;
           ctx.lineWidth = 0.8;
           ctx.stroke();
         }
       }
     }
 
-    requestAnimationFrame(render);
+    animId = requestAnimationFrame(render);
   }
 
-  render();
+  if ('IntersectionObserver' in window) {
+    const obs = new IntersectionObserver((entries) => {
+      isVisible = entries[0].isIntersecting;
+      if (isVisible && !animId) animId = requestAnimationFrame(render);
+    }, { threshold: 0 });
+    obs.observe(heroSection);
+  }
+
+  animId = requestAnimationFrame(render);
 }
 
 /* -----------------------------------------------------------------------------

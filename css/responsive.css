@@ -21,15 +21,26 @@ html {
   overflow-y: visible;
 }
 
+html.ultech-smooth-scroll {
+  scroll-behavior: auto !important;
+}
+
 body {
-  overflow-x: visible !important;
-  overflow-y: visible !important;
+  overflow-x: visible;
+  overflow-y: visible;
+  overscroll-behavior-y: auto;
+  overscroll-behavior-x: none;
   max-width: 100%;
   -webkit-font-smoothing: antialiased;
 }
 
 main {
   overflow-x: clip;
+}
+
+/* Prevent horizontal-scroll strips/carousels from trapping vertical mouse wheel */
+.overflow-x-auto:not(.overflow-y-auto) {
+  overflow-y: hidden;
 }
 
 /* 2. Utility: Hide Scrollbar on Horizontal Pill Navs & Carousels */

@@ -144,29 +144,29 @@
 [data-motion] {
   opacity: 0;
   transition-property: opacity, transform;
-  transition-duration: 0.85s;
-  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  transition-duration: 0.65s;
+  transition-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
   will-change: opacity, transform;
 }
 
 [data-motion="fade-up"] {
-  transform: translate3d(0, 36px, 0);
+  transform: translate3d(0, 28px, 0);
 }
 
 [data-motion="fade-down"] {
-  transform: translate3d(0, -36px, 0);
+  transform: translate3d(0, -28px, 0);
 }
 
 [data-motion="fade-left"] {
-  transform: translate3d(36px, 0, 0);
+  transform: translate3d(28px, 0, 0);
 }
 
 [data-motion="fade-right"] {
-  transform: translate3d(-36px, 0, 0);
+  transform: translate3d(-28px, 0, 0);
 }
 
 [data-motion="zoom-in"] {
-  transform: scale(0.92);
+  transform: scale(0.94);
 }
 
 [data-motion].motion-visible {
@@ -175,22 +175,21 @@
 }
 
 /* Stagger Delays */
-[data-motion-delay="100"] { transition-delay: 0.1s; }
-[data-motion-delay="200"] { transition-delay: 0.2s; }
-[data-motion-delay="300"] { transition-delay: 0.3s; }
-[data-motion-delay="400"] { transition-delay: 0.4s; }
-[data-motion-delay="500"] { transition-delay: 0.5s; }
+[data-motion-delay="100"] { transition-delay: 0.08s; }
+[data-motion-delay="200"] { transition-delay: 0.16s; }
+[data-motion-delay="300"] { transition-delay: 0.24s; }
+[data-motion-delay="400"] { transition-delay: 0.32s; }
+[data-motion-delay="500"] { transition-delay: 0.4s; }
 
-/* --- 7. Floating Animated Energy Particles (Canvas / SVG) --- */
+/* --- 7. Soft Ambient Energy Glow (GPU-friendly without continuous heavy blur repaint) --- */
 .hero-glow-blob {
   position: absolute;
-  width: 500px;
-  height: 500px;
+  width: 460px;
+  height: 460px;
   border-radius: 50%;
-  background: radial-gradient(circle, rgba(76, 175, 80, 0.18) 0%, rgba(3, 78, 162, 0.12) 50%, transparent 70%);
-  filter: blur(50px);
+  background: radial-gradient(circle, rgba(76, 175, 80, 0.14) 0%, rgba(3, 78, 162, 0.09) 45%, transparent 72%);
   pointer-events: none;
-  animation: ambient-drift 12s ease-in-out infinite;
+  contain: layout style paint;
 }
 
 /* --- 8. Timeline Progress Glow --- */
