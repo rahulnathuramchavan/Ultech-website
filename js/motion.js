@@ -3,37 +3,58 @@
  * Handles scroll reveals, counter animations, interactive 3D tilts, and solar particle canvas
  */
 
-document.addEventListener('DOMContentLoaded', () => {
+function initUltechMotion() {
   initScrollReveal();
   initAnimatedCounters();
   initCardTilts();
   initHeroParticleCanvas();
   initTimelineScrollProgress();
-});
+}
+
+if (document.readyState === 'loading') {
+  document.addEventListener('DOMContentLoaded', initUltechMotion);
+} else {
+  initUltechMotion();
+}
 
 /* -----------------------------------------------------------------------------
- * 1. SCROLL REVEAL (INTERSECTION OBSERVER)
+ * 1. SCROLL REVEAL (INTERSECTION OBSERVER + SCROLL FALLBACK)
  * -------------------------------------------------------------------------- */
 function initScrollReveal() {
-  const motionElements = document.querySelectorAll('[data-motion]');
+  const motionElements = Array.from(document.querySelectorAll('[data-motion]'));
   if (!motionElements.length) return;
 
-  const observerOptions = {
-    root: null,
-    rootMargin: '0px 0px -60px 0px',
-    threshold: 0.12
+  const revealIfVisible = (el) => {
+    const rect = el.getBoundingClientRect();
+    if (rect.top <= window.innerHeight + 40) {
+      el.classList.add('motion-visible');
+      return true;
+    }
+    return false;
   };
 
-  const observer = new IntersectionObserver((entries, obs) => {
-    entries.forEach(entry => {
-      if (entry.isIntersecting) {
-        entry.target.classList.add('motion-visible');
-        obs.unobserve(entry.target);
-      }
-    });
-  }, observerOptions);
+  if ('IntersectionObserver' in window) {
+    const observer = new IntersectionObserver((entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('motion-visible');
+          obs.unobserve(entry.target);
+        }
+      });
+    }, { root: null, rootMargin: '0px 0px -20px 0px', threshold: 0.04 });
 
-  motionElements.forEach(el => observer.observe(el));
+    motionElements.forEach(el => {
+      if (!revealIfVisible(el)) observer.observe(el);
+    });
+  } else {
+    motionElements.forEach(el => el.classList.add('motion-visible'));
+  }
+
+  window.addEventListener('scroll', () => {
+    motionElements.forEach(el => {
+      if (!el.classList.contains('motion-visible')) revealIfVisible(el);
+    });
+  }, { passive: true });
 }
 
 /* -----------------------------------------------------------------------------
@@ -50,16 +71,18 @@ function initAnimatedCounters() {
         obs.unobserve(entry.target);
       }
     });
-  }, { threshold: 0.5 });
+  }, { threshold: 0.25 });
 
   counterElements.forEach(el => counterObserver.observe(el));
 
   function animateValue(element) {
     const rawTarget = element.getAttribute('data-counter');
+    if (!rawTarget) return;
     const suffix = element.getAttribute('data-counter-suffix') || '';
     const prefix = element.getAttribute('data-counter-prefix') || '';
     const isDecimal = rawTarget.includes('.');
     const target = parseFloat(rawTarget);
+    if (Number.isNaN(target)) return;
     const duration = 1800; // ms
     const startTime = performance.now();
 

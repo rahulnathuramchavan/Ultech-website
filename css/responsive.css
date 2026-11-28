@@ -12,15 +12,18 @@
 }
 
 /* 1. Safe Base & Sticky-Compatible Overflow Guard */
+/* Keep body overflow visible so mouse-wheel & sticky positioning never break */
 html {
   scroll-behavior: smooth;
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
   overflow-x: clip;
+  overflow-y: visible;
 }
 
 body {
-  overflow-x: clip;
+  overflow-x: visible !important;
+  overflow-y: visible !important;
   max-width: 100%;
   -webkit-font-smoothing: antialiased;
 }
