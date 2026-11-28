@@ -289,3 +289,34 @@ function initTimelineScrollProgress() {
     }
   }, { passive: true });
 }
+
+/* -----------------------------------------------------------------------------
+ * 6. GLOBAL MEGA MENU TAB SWITCHER (By Product vs By Application)
+ * -------------------------------------------------------------------------- */
+window.setMegaMenuTab = function(type) {
+  const tabProd = document.getElementById('mega-tab-by-product');
+  const tabApp = document.getElementById('mega-tab-by-application');
+  const contentProd = document.getElementById('mega-content-product');
+  const contentApp = document.getElementById('mega-content-application');
+  if (!tabProd || !tabApp || !contentProd || !contentApp) return;
+
+  const arrowProd = tabProd.querySelector('.material-symbols-outlined');
+  const arrowApp = tabApp.querySelector('.material-symbols-outlined');
+
+  if (type === 'product') {
+    tabProd.className = 'w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-bold transition-all duration-150 bg-white text-[#4CAF50] shadow-2xs text-left cursor-pointer';
+    tabApp.className = 'w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-semibold transition-all duration-150 text-gray-600 hover:text-[#034EA2] hover:bg-white/80 text-left cursor-pointer';
+    if (arrowProd) arrowProd.className = 'material-symbols-outlined text-[15px] text-[#4CAF50]';
+    if (arrowApp) arrowApp.className = 'material-symbols-outlined text-[15px] text-gray-400';
+    contentProd.classList.remove('hidden');
+    contentApp.classList.add('hidden');
+  } else {
+    tabApp.className = 'w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-bold transition-all duration-150 bg-white text-[#4CAF50] shadow-2xs text-left cursor-pointer';
+    tabProd.className = 'w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-semibold transition-all duration-150 text-gray-600 hover:text-[#034EA2] hover:bg-white/80 text-left cursor-pointer';
+    if (arrowApp) arrowApp.className = 'material-symbols-outlined text-[15px] text-[#4CAF50]';
+    if (arrowProd) arrowProd.className = 'material-symbols-outlined text-[15px] text-gray-400';
+    contentApp.classList.remove('hidden');
+    contentProd.classList.add('hidden');
+  }
+};
+
