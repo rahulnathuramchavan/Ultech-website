@@ -288,7 +288,7 @@
 }
 </script>
   <!-- ════════════════════════════════════════════════════════ -->
-  <link rel="stylesheet" href="css/responsive.css?v=3">
+  <link rel="stylesheet" href="css/responsive.css?v=4">
 </head>
 <body class="bg-surface font-sans text-on-surface antialiased min-h-screen flex flex-col relative">
   <a href="#main-content" class="skip-to-content">Skip to main content</a>
@@ -341,19 +341,43 @@
           <span class="material-symbols-outlined text-[18px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
         </button>
         <!-- Dropdown Card -->
-        <div class="absolute left-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-64 z-50">
-          <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-1">
-            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="our-story.html">
-              <span class="material-symbols-outlined text-[18px] text-gray-400 group-hover:text-[#4CAF50]">history</span>
-              <span>Our Story</span>
+        <div class="absolute left-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-80 sm:w-96 z-50">
+          <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-3 space-y-1.5">
+            <a class="group/who flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-blue-50/70 border border-transparent hover:border-blue-100 transition-all" href="our-story.html">
+              <div class="w-9 h-9 rounded-xl bg-blue-50 text-[#034EA2] flex items-center justify-center shrink-0 group-hover/who:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">history</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/who:text-[#034EA2] transition-colors leading-tight">Our Story</h4>
+                  <span class="material-symbols-outlined text-[14px] text-gray-400 group-hover/who:text-[#034EA2] group-hover/who:translate-x-0.5 transition-all">arrow_forward</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">From Pune MIDC startup to nationally recognized clean energy pioneer</p>
+              </div>
             </a>
-            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="vision-mission.html">
-              <span class="material-symbols-outlined text-[18px] text-gray-400 group-hover:text-[#4CAF50]">track_changes</span>
-              <span>Vision &amp; Mission</span>
+            <a class="group/who flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-emerald-50/70 border border-transparent hover:border-emerald-100 transition-all" href="vision-mission.html">
+              <div class="w-9 h-9 rounded-xl bg-emerald-100 text-[#16a34a] flex items-center justify-center shrink-0 group-hover/who:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">track_changes</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/who:text-[#16a34a] transition-colors leading-tight">Vision &amp; Mission</h4>
+                  <span class="material-symbols-outlined text-[14px] text-gray-400 group-hover/who:text-[#16a34a] group-hover/who:translate-x-0.5 transition-all">arrow_forward</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">Engineering indigenous clean power for sustainable national progress</p>
+              </div>
             </a>
-            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="awards-certificates.html">
-              <span class="material-symbols-outlined text-[18px] text-gray-400 group-hover:text-[#4CAF50]">workspace_premium</span>
-              <span>Awards &amp; Certificates</span>
+            <a class="group/who flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-amber-50/70 border border-transparent hover:border-amber-100 transition-all" href="awards-certificates.html">
+              <div class="w-9 h-9 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0 group-hover/who:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">workspace_premium</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/who:text-amber-600 transition-colors leading-tight">Awards &amp; Certificates</h4>
+                  <span class="text-[9px] bg-amber-100 text-amber-800 font-bold px-1.5 py-0.2 rounded uppercase">ISO &amp; MNRE</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">ISO 9001:2015, MNRE approved testing &amp; indigenous benchmarks</p>
+              </div>
             </a>
           </div>
         </div>
@@ -628,15 +652,31 @@
           <span>People</span>
           <span class="material-symbols-outlined text-[18px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
         </button>
-        <div class="absolute left-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-56 z-50">
-          <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-1">
-            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="life-at-ultech.html">
-              <span class="material-symbols-outlined text-[18px] text-gray-400">diversity_3</span>
-              <span>Life at Ultech</span>
+        <div class="absolute left-1/2 -translate-x-1/2 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-80 sm:w-96 z-50">
+          <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-3 space-y-1.5">
+            <a class="group/peop flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-emerald-50/70 border border-transparent hover:border-emerald-100 transition-all" href="life-at-ultech.html">
+              <div class="w-9 h-9 rounded-xl bg-emerald-100 text-[#16a34a] flex items-center justify-center shrink-0 group-hover/peop:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">diversity_3</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/peop:text-[#16a34a] transition-colors leading-tight">Life at Ultech</h4>
+                  <span class="material-symbols-outlined text-[14px] text-gray-400 group-hover/peop:text-[#16a34a] group-hover/peop:translate-x-0.5 transition-all">arrow_forward</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">Culture of engineering excellence, empowerment &amp; collaboration</p>
+              </div>
             </a>
-            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="careers.html">
-              <span class="material-symbols-outlined text-[18px] text-[#034ea2]">work</span>
-              <span>Careers (We're Hiring)</span>
+            <a class="group/peop flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-blue-50/70 border border-transparent hover:border-blue-100 transition-all" href="careers.html">
+              <div class="w-9 h-9 rounded-xl bg-blue-50 text-[#034EA2] flex items-center justify-center shrink-0 group-hover/peop:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">work</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/peop:text-[#034EA2] transition-colors leading-tight">Careers at Ultech</h4>
+                  <span class="text-[9px] bg-emerald-100 text-[#16a34a] font-bold px-1.5 py-0.2 rounded uppercase">We're Hiring</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">Join India's fastest-growing solar power electronics team in Pune</p>
+              </div>
             </a>
           </div>
         </div>
@@ -648,19 +688,43 @@
           <span>Blog &amp; Media</span>
           <span class="material-symbols-outlined text-[18px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
         </button>
-        <div class="absolute right-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-56 z-50">
-          <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-1">
-            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="blog.html">
-              <span class="material-symbols-outlined text-[18px] text-gray-400">article</span>
-              <span>Blogs &amp; Insights</span>
+        <div class="absolute right-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-80 sm:w-96 z-50">
+          <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-3 space-y-1.5">
+            <a class="group/med flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-blue-50/70 border border-transparent hover:border-blue-100 transition-all" href="blog.html">
+              <div class="w-9 h-9 rounded-xl bg-blue-50 text-[#034EA2] flex items-center justify-center shrink-0 group-hover/med:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">article</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/med:text-[#034EA2] transition-colors leading-tight">Blogs &amp; Insights</h4>
+                  <span class="material-symbols-outlined text-[14px] text-gray-400 group-hover/med:text-[#034EA2] group-hover/med:translate-x-0.5 transition-all">arrow_forward</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">Technical guides, renewable energy policies &amp; solar innovation</p>
+              </div>
             </a>
-            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="events.html">
-              <span class="material-symbols-outlined text-[18px] text-gray-400">event</span>
-              <span>Company Events</span>
+            <a class="group/med flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-amber-50/70 border border-transparent hover:border-amber-100 transition-all" href="events.html">
+              <div class="w-9 h-9 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0 group-hover/med:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">event</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/med:text-amber-600 transition-colors leading-tight">Company Events</h4>
+                  <span class="material-symbols-outlined text-[14px] text-gray-400 group-hover/med:text-amber-600 group-hover/med:translate-x-0.5 transition-all">arrow_forward</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">Renewable expos, dealer meets, community outreach &amp; summits</p>
+              </div>
             </a>
-            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="gallery.html">
-              <span class="material-symbols-outlined text-[18px] text-gray-400">photo_library</span>
-              <span>Media &amp; Gallery</span>
+            <a class="group/med flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-purple-50/70 border border-transparent hover:border-purple-100 transition-all" href="gallery.html">
+              <div class="w-9 h-9 rounded-xl bg-purple-50 text-purple-700 flex items-center justify-center shrink-0 group-hover/med:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">photo_library</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/med:text-purple-700 transition-colors leading-tight">Media &amp; Gallery</h4>
+                  <span class="material-symbols-outlined text-[14px] text-gray-400 group-hover/med:text-purple-700 group-hover/med:translate-x-0.5 transition-all">arrow_forward</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">Pune factory photos, pump installations &amp; product showcases</p>
+              </div>
             </a>
           </div>
         </div>

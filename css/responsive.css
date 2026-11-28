@@ -115,6 +115,33 @@ button[aria-label="Close navigation menu"] {
   }
 }
 
+/* 4.1 Silky Desktop Navbar Dropdown Transition Flow */
+@media (min-width: 1280px) {
+  #main-header .group > .absolute {
+    opacity: 0;
+    visibility: hidden;
+    transform: translateY(8px);
+    transition: opacity 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+                transform 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+                visibility 0.22s;
+    pointer-events: none;
+  }
+
+  #main-header .group:hover > .absolute,
+  #main-header .group.is-open > .absolute,
+  #main-header .group:focus-within > .absolute {
+    opacity: 1 !important;
+    visibility: visible !important;
+    transform: translateY(0) !important;
+    pointer-events: auto !important;
+  }
+
+  #main-header .group:hover button .material-symbols-outlined,
+  #main-header .group.is-open button .material-symbols-outlined {
+    transform: rotate(180deg);
+  }
+}
+
 /* 5. Sticky Pill Sub-Nav Bars Across Subpages */
 .pill-subnav,
 .sticky.top-20 .overflow-x-auto {
