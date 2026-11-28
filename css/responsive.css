@@ -1,0 +1,195 @@
+/* ==============================================================================
+   ULTECH POWER LTD — MOBILE-FIRST RESPONSIVE ENHANCEMENT SYSTEM
+   Cleanly layered beside Tailwind CSS v3 Play CDN without overriding utilities.
+   Breakpoints covered: 320 / 360 / 375 / 390 / 430 / 600 / 768 / 900 / 1024 / 1280 / 1440 / 1920
+   Brand Colors: Primary Blue #034EA2 | Power Green #4CAF50 | White #FFFFFF
+   ============================================================================== */
+
+:root {
+  --ultech-blue: #034EA2;
+  --ultech-green: #4CAF50;
+  --ultech-navy: #0B192C;
+}
+
+/* 1. Safe Base & Sticky-Compatible Overflow Guard */
+html {
+  scroll-behavior: smooth;
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+  overflow-x: clip;
+}
+
+body {
+  overflow-x: clip;
+  max-width: 100%;
+  -webkit-font-smoothing: antialiased;
+}
+
+main {
+  overflow-x: clip;
+}
+
+/* 2. Utility: Hide Scrollbar on Horizontal Pill Navs & Carousels */
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* 3. Media Containment (Preserve Tailwind h-*, aspect-*, and object-fit classes) */
+iframe,
+video,
+embed,
+object {
+  max-width: 100%;
+}
+
+/* 4. Header & Mobile Navigation Drawer Controls */
+#main-header {
+  width: 100%;
+}
+
+@media (max-width: 767px) {
+  #main-header > div.h-20 {
+    height: 4rem;
+  }
+
+  .sticky.top-20 {
+    top: 4rem;
+  }
+}
+
+/* Compact header subtitle on extra-small screens (320px-359px) */
+@media (max-width: 359px) {
+  #main-header .tracking-widest {
+    display: none;
+  }
+}
+
+/* Mobile drawer panel smooth scrolling & touch targets */
+#mobile-menu-drawer {
+  overscroll-behavior: contain;
+}
+
+#mobile-menu-drawer > div {
+  width: min(21rem, 88vw);
+  max-height: 100dvh;
+  overflow-y: auto;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+#mobile-menu-drawer a,
+#mobile-menu-drawer button {
+  min-height: 44px;
+}
+
+button[aria-label="Open navigation menu"],
+button[aria-label="Close navigation menu"] {
+  min-width: 44px;
+  min-height: 44px;
+  flex-shrink: 0;
+}
+
+/* Prevent desktop hover mega-menu dropdowns on tablet/mobile */
+@media (max-width: 1279px) {
+  #nav-dropdown-products > div.absolute,
+  #nav-dropdown-whoweare > div.absolute,
+  #nav-dropdown-solutions > div.absolute,
+  #nav-dropdown-people > div.absolute,
+  #nav-dropdown-media > div.absolute {
+    display: none !important;
+  }
+}
+
+/* 5. Sticky Pill Sub-Nav Bars Across Subpages */
+.pill-subnav,
+.sticky.top-20 .overflow-x-auto {
+  -webkit-overflow-scrolling: touch;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.pill-subnav::-webkit-scrollbar,
+.sticky.top-20 .overflow-x-auto::-webkit-scrollbar {
+  display: none;
+}
+
+.sticky.top-20 a {
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+/* 6. Responsive Tables Without Breaking Desktop Layout */
+.table-scroll {
+  width: 100%;
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+}
+
+@media (max-width: 767px) {
+  table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+    -webkit-overflow-scrolling: touch;
+  }
+}
+
+/* 7. Form Field Safety on Narrow Viewports */
+input,
+textarea,
+select {
+  max-width: 100%;
+}
+
+/* 8. Accessibility: Focus Visible, Skip Link & Reduced Motion */
+:focus-visible {
+  outline: 2px solid var(--ultech-blue);
+  outline-offset: 2px;
+}
+
+.skip-to-content {
+  position: fixed;
+  top: -100%;
+  left: 1rem;
+  z-index: 100;
+  padding: 0.625rem 1.25rem;
+  background: var(--ultech-blue);
+  color: #ffffff;
+  font-size: 0.875rem;
+  font-weight: 700;
+  border-radius: 0 0 0.5rem 0.5rem;
+  text-decoration: none;
+  box-shadow: 0 4px 12px rgba(3, 78, 162, 0.35);
+  transition: top 0.15s ease;
+}
+
+.skip-to-content:focus {
+  top: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* 9. Fluid Typography Helper Utilities */
+.fluid-hero-title {
+  font-size: clamp(1.85rem, 5vw, 4rem);
+  line-height: 1.08;
+}
+
+.fluid-section-title {
+  font-size: clamp(1.5rem, 3.8vw, 2.75rem);
+  line-height: 1.15;
+}

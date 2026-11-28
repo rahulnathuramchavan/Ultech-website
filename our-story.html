@@ -317,8 +317,10 @@
 }
 </script>
   <!-- ════════════════════════════════════════════════════════ -->
+  <link rel="stylesheet" href="css/responsive.css">
 </head>
 <body class="bg-surface font-sans text-on-surface antialiased overflow-x-hidden min-h-screen flex flex-col relative">
+  <a href="#main-content" class="skip-to-content">Skip to main content</a>
 <!-- Accessibility: Skip to main content -->
 <a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-[#034EA2] focus:text-white focus:rounded-lg focus:font-bold focus:text-sm focus:shadow-xl">Skip to main content</a>
 
@@ -340,30 +342,30 @@
 
 <!-- 2. PRIMARY NAVIGATION WITH MEGA MENU & MOBILE DRAWER -->
 <header class="sticky top-0 w-full z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 transition-all shadow-sm" id="main-header">
-  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4 relative">
+  <div class="max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-2 sm:gap-4 relative">
     
     <!-- Brand Logo -->
-    <a class="flex items-center gap-3.5 group shrink-0" href="index.html">
-      <div class="h-12 w-12 rounded-xl bg-white p-1 shadow-sm border border-gray-100 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+    <a class="flex items-center gap-2 sm:gap-3.5 group shrink-0 min-w-0" href="index.html">
+      <div class="h-9 w-9 sm:h-12 sm:w-12 rounded-xl bg-white p-1 shadow-sm border border-gray-100 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
         <img src="images/logo.webp" width="48" height="48" loading="eager" fetchpriority="high" alt="Ultech Power Limited Logo" class="h-full w-full object-contain">
       </div>
-      <div class="flex flex-col">
-        <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight leading-tight flex items-center gap-1.5">
+      <div class="flex flex-col min-w-0">
+        <span class="font-display font-extrabold text-base sm:text-xl md:text-2xl tracking-tight leading-tight flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
           <span class="text-[#003878]">ULTECH</span>
           <span class="text-[#4CAF50]">POWER</span>
         </span>
-        <span class="text-[10px] tracking-widest uppercase font-semibold text-gray-500">Ultimate Technology</span>
+        <span class="hidden min-[400px]:block text-[9px] sm:text-[10px] tracking-widest uppercase font-semibold text-gray-500 truncate">Ultimate Technology</span>
       </div>
     </a>
 
     <!-- Main Nav Items -->
-    <nav class="hidden xl:flex items-center gap-6 2xl:gap-8 text-[14.5px] font-semibold text-[#102B50]">
+    <nav class="hidden xl:flex items-center gap-4 2xl:gap-7 text-[13.5px] 2xl:text-[14.5px] font-semibold text-[#102B50] whitespace-nowrap">
       <!-- 1. Home -->
-      <a class="text-[#102B50] hover:text-[#034EA2] transition-all py-2 flex items-center" href="index.html">Home</a>
+      <a class="text-[#102B50] hover:text-[#034EA2] transition-all py-2 flex items-center whitespace-nowrap shrink-0" href="index.html">Home</a>
 
       <!-- 2. Who We Are (Dropdown) -->
       <div class="relative group" id="nav-dropdown-whoweare">
-        <button aria-expanded="false" class="text-[#034EA2] font-bold border-b-2 border-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none">
+        <button aria-expanded="false" class="text-[#034EA2] font-bold border-b-2 border-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none whitespace-nowrap shrink-0">
           <span>Who We Are</span>
           <span class="material-symbols-outlined text-[18px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
         </button>
@@ -388,7 +390,7 @@
 
       <!-- 3. Products (Mega Menu Dropdown) -->
       <div class="group static" id="nav-dropdown-products">
-        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none">
+        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none whitespace-nowrap shrink-0">
           <span>Products</span>
           <span class="material-symbols-outlined text-[18px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
         </button>
@@ -567,7 +569,7 @@
 
       <!-- 4. Solutions (Dropdown) -->
       <div class="relative group" id="nav-dropdown-solutions">
-        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none">
+        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none whitespace-nowrap shrink-0">
           <span>Solutions</span>
           <span class="material-symbols-outlined text-[18px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
         </button>
@@ -651,7 +653,7 @@
 
       <!-- 5. People (Dropdown) -->
       <div class="relative group" id="nav-dropdown-people">
-        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none">
+        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none whitespace-nowrap shrink-0">
           <span>People</span>
           <span class="material-symbols-outlined text-[18px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
         </button>
@@ -671,7 +673,7 @@
 
       <!-- 6. Blog & Media (Dropdown) -->
       <div class="relative group" id="nav-dropdown-media">
-        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none">
+        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none whitespace-nowrap shrink-0">
           <span>Blog &amp; Media</span>
           <span class="material-symbols-outlined text-[18px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
         </button>
@@ -694,19 +696,19 @@
       </div>
 
       <!-- 7. Contact Us -->
-      <a class="text-[#102B50] hover:text-[#034EA2] transition-all py-2 flex items-center font-semibold" href="contact.html">Contact Us</a>
+      <a class="text-[#102B50] hover:text-[#034EA2] transition-all py-2 flex items-center whitespace-nowrap shrink-0 font-semibold" href="contact.html">Contact Us</a>
     </nav>
 
     <!-- Right Actions: Language Switcher & Talk To Us -->
-    <div class="flex items-center gap-2 sm:gap-2.5">
+    <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
       <!-- Language Dropdown Button -->
       <div class="relative group" id="nav-dropdown-language">
         <button aria-expanded="false" aria-label="Select Language" type="button"
-          class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-lg border border-gray-200 hover:border-[#034EA2] bg-gray-50/80 hover:bg-white text-[#102B50] hover:text-[#034EA2] text-xs font-bold font-display transition-all duration-200 focus:outline-none cursor-pointer">
+          class="inline-flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1.5 sm:py-2 rounded-lg border border-gray-200 hover:border-[#034EA2] bg-gray-50/80 hover:bg-white text-[#102B50] hover:text-[#034EA2] text-xs font-bold font-display transition-all duration-200 focus:outline-none cursor-pointer">
           <span class="material-symbols-outlined text-[16px] text-[#4CAF50]">language</span>
           <span id="nav-current-lang" class="hidden sm:inline">English</span>
           <span id="nav-current-lang-short" class="sm:hidden text-[11px]">EN</span>
-          <span class="material-symbols-outlined text-[15px] text-gray-400 group-hover:rotate-180 transition-transform duration-200">expand_more</span>
+          <span class="hidden min-[380px]:inline-block material-symbols-outlined text-[15px] text-gray-400 group-hover:rotate-180 transition-transform duration-200">expand_more</span>
         </button>
         <div class="absolute right-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-44 z-50">
           <div class="bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden">
@@ -735,7 +737,7 @@
       </div>
 
       <!-- TALK TO US Dropdown -->
-      <div class="relative group" id="nav-dropdown-talk">
+      <div class="relative group hidden min-[480px]:block" id="nav-dropdown-talk">
         <button aria-expanded="false" aria-label="Talk to us" type="button"
           class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-lg bg-[#034EA2] hover:bg-[#003878] text-white text-xs font-bold font-display uppercase tracking-wider shadow-sm transition-all duration-200 focus:outline-none cursor-pointer">
           <span class="material-symbols-outlined text-[16px]">call</span>
@@ -789,9 +791,9 @@
   </div>
 </header>
 
-<!-- MOBILE SLIDE-IN DRAWER MENU -->
+  <!-- MOBILE SLIDE-IN DRAWER MENU -->
 <div class="fixed inset-0 z-50 bg-black/60 hidden transition-opacity duration-300 backdrop-blur-sm" id="mobile-menu-drawer" onclick="if(event.target===this) toggleMobileMenu(false)">
-  <div class="w-80 max-w-full bg-white h-full shadow-2xl flex flex-col justify-between overflow-y-auto">
+  <div class="w-80 max-w-[90vw] bg-white h-full shadow-2xl flex flex-col overflow-y-auto overscroll-contain">
     <div>
       <div class="p-5 border-b border-gray-100 flex items-center justify-between">
         <div class="flex items-center gap-2">
@@ -800,121 +802,199 @@
           </div>
           <span class="font-display font-extrabold text-base text-[#003878]">ULTECH <span class="text-[#4CAF50]">POWER</span></span>
         </div>
-        <button aria-label="Close navigation menu" class="w-9 h-9 rounded-full bg-gray-100 text-gray-600 hover:bg-gray-200 flex items-center justify-center transition-colors" onclick="toggleMobileMenu(false)" type="button">
+        <button aria-label="Close navigation menu" class="w-11 h-11 rounded-full bg-gray-100 text-gray-600 hover:bg-gray-200 flex items-center justify-center transition-colors" onclick="toggleMobileMenu(false)" type="button">
           <span class="material-symbols-outlined text-[20px]">close</span>
         </button>
       </div>
 
-      <!-- Mobile Nav Links -->
-      <div class="p-4 space-y-1">
-        <a class="flex items-center justify-between px-3 py-2 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="index.html">
-          <span>Home</span>
+      <!-- Mobile Nav Links: Accordion-style -->
+      <nav class="p-4 space-y-1" aria-label="Mobile navigation">
+        <!-- Home -->
+        <a class="flex items-center justify-between px-3 py-3 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="index.html" onclick="toggleMobileMenu(false)">
+          <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-[#4CAF50]">home</span>Home</span>
+          <span class="material-symbols-outlined text-[18px] text-gray-400">chevron_right</span>
+        </a>
+
+        <!-- Who We Are -->
+        <div>
+          <button type="button" aria-expanded="false" class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#034EA2] hover:bg-blue-50 transition-colors" onclick="toggleMobileAccordion(this)">
+            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">groups</span>Who We Are</span>
+            <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+          </button>
+          <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="our-story.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">history</span>Our Story
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="vision-mission.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">track_changes</span>Vision &amp; Mission
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="awards-certificates.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">workspace_premium</span>Awards &amp; Certificates
+            </a>
+          </div>
+        </div>
+
+        <!-- Products -->
+        <div>
+          <button type="button" aria-expanded="false" class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#102B50] hover:bg-blue-50 transition-colors" onclick="toggleMobileAccordion(this)">
+            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">inventory_2</span>Products</span>
+            <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+          </button>
+          <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-pump-controllers.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">developer_board</span>Solar Pump Controllers
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-pumps.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">water_drop</span>Solar Pumps
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="distribution-boards.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">electric_meter</span>Distribution Boards
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-inverter.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">bolt</span>Solar Inverters
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-vfd.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">speed</span>Solar VFD
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-ups.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">battery_saver</span>Solar UPS
+            </a>
+          </div>
+        </div>
+
+        <!-- Solutions -->
+        <div>
+          <button type="button" aria-expanded="false" class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#102B50] hover:bg-blue-50 transition-colors" onclick="toggleMobileAccordion(this)">
+            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">dashboard</span>Solutions</span>
+            <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+          </button>
+          <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-agriculture-pump.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">water_drop</span>Solar Water Pumping
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="rooftop-solar.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">solar_power</span>Smart Rooftop Solar
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="industrial-power.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">factory</span>Industrial Power Solutions
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="remote-monitoring.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">monitor_heart</span>Smart Monitoring &amp; RMS
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="energy-storage.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">battery_charging_full</span>Energy Storage
+            </a>
+          </div>
+        </div>
+
+        <!-- People -->
+        <div>
+          <button type="button" aria-expanded="false" class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#102B50] hover:bg-blue-50 transition-colors" onclick="toggleMobileAccordion(this)">
+            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">diversity_3</span>People</span>
+            <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+          </button>
+          <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="life-at-ultech.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">diversity_3</span>Life at Ultech
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="careers.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-[#034ea2]">work</span>Careers
+            </a>
+          </div>
+        </div>
+
+        <!-- Blog & Media -->
+        <div>
+          <button type="button" aria-expanded="false" class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#102B50] hover:bg-blue-50 transition-colors" onclick="toggleMobileAccordion(this)">
+            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">article</span>Blog &amp; Media</span>
+            <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+          </button>
+          <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="blog.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">article</span>Blogs
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="events.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">event</span>Events
+            </a>
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="gallery.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-gray-400">photo_library</span>Image Gallery
+            </a>
+          </div>
+        </div>
+
+        <!-- Contact Us -->
+        <a class="flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-white bg-[#034EA2] hover:bg-[#003878] transition-colors mt-2" href="contact.html" onclick="toggleMobileMenu(false)">
+          <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">mail</span>Contact Us</span>
           <span class="material-symbols-outlined text-[18px]">chevron_right</span>
         </a>
 
-        <!-- Who We Are Section -->
-        <div class="pt-2 pb-1 px-3 text-[11px] font-bold tracking-wider text-gray-400 uppercase">Who We Are</div>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="our-story.html">
-          <span>Our Story</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="vision-mission.html">
-          <span>Vision &amp; Mission</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="awards-certificates.html">
-          <span>Awards &amp; Certificates</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-
-        <!-- Products Section -->
-        <div class="pt-2 pb-1 px-3 text-[11px] font-bold tracking-wider text-gray-400 uppercase">Products</div>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="products.html">
-          <span>Full Product Catalog</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solar-pump-controllers.html">
-          <span>Solar Pump Controllers</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solar-pumps.html">
-          <span>Solar Pumps &amp; Sets</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="distribution-boards.html">
-          <span>Distribution Boards</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solar-inverter.html">
-          <span>Solar Inverters</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solar-vfd.html">
-          <span>Solar VFD Drives</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solar-ups.html">
-          <span>Solar UPS &amp; Backup</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-
-        <!-- Solutions Section -->
-        <div class="pt-2 pb-1 px-3 text-[11px] font-bold tracking-wider text-gray-400 uppercase">Solutions</div>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solutions.html">
-          <span>All Solutions Overview</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solar-agriculture-pump.html">
-          <span>Solar Agricultural Pumps</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="rooftop-solar.html">
-          <span>Rooftop Solar Solutions</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="energy-storage.html">
-          <span>Energy Storage (BESS)</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="industrial-power.html">
-          <span>Industrial Power Solutions</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="remote-monitoring.html">
-          <span>Remote Monitoring &amp; RMS</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-
-        <!-- People & Media Section -->
-        <div class="pt-2 pb-1 px-3 text-[11px] font-bold tracking-wider text-gray-400 uppercase">People &amp; Media</div>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="life-at-ultech.html">
-          <span>Life at Ultech</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="careers.html">
-          <span>Careers at Ultech</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="blog.html">
-          <span>Blogs &amp; Articles</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="events.html">
-          <span>Company Events</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="gallery.html">
-          <span>Image Gallery</span>
-          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
-        </a>
-        <a class="flex items-center justify-between px-3 py-2 rounded-lg text-sm font-bold text-[#034EA2] bg-blue-50/60 hover:bg-blue-100" href="contact.html">
-          <span>Contact Us</span>
-          <span class="material-symbols-outlined text-[18px]">chevron_right</span>
-        </a>
-      </div>
+        <!-- Quick contact strip -->
+        <div class="mt-4 pt-4 border-t border-gray-100 flex items-center gap-3">
+          <a href="tel:18001201999" class="flex-1 flex items-center justify-center gap-2 py-2.5 rounded-lg bg-blue-50 text-[#034EA2] text-xs font-bold hover:bg-blue-100 transition-colors">
+            <span class="material-symbols-outlined text-[18px]">call</span>Call Us
+          </a>
+          <a href="https://wa.me/9118001201999" target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-2 py-2.5 rounded-lg bg-emerald-50 text-[#16a34a] text-xs font-bold hover:bg-emerald-100 transition-colors">
+            <span class="material-symbols-outlined text-[18px]">chat</span>WhatsApp
+          </a>
+        </div>
+      </nav>
     </div>
   </div>
 </div>
+
+  <script>
+    // Mobile menu open/close (Unified Accordion Drawer)
+    function toggleMobileMenu(show) {
+      const drawer = document.getElementById('mobile-menu-drawer');
+      const openBtn = document.querySelector('button[aria-label="Open navigation menu"]');
+      if (!drawer) return;
+      if (show) {
+        drawer.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+        if (openBtn) openBtn.setAttribute('aria-expanded', 'true');
+        const closeBtn = drawer.querySelector('button[aria-label="Close navigation menu"]');
+        if (closeBtn) closeBtn.focus();
+      } else {
+        drawer.classList.add('hidden');
+        document.body.style.overflow = '';
+        document.body.classList.remove('overflow-hidden');
+        if (openBtn) openBtn.setAttribute('aria-expanded', 'false');
+        document.querySelectorAll('.mobile-accordion-panel').forEach(p => p.classList.add('hidden'));
+        document.querySelectorAll('.mobile-accordion-btn').forEach(b => {
+          b.setAttribute('aria-expanded', 'false');
+          const arrow = b.querySelector('.accordion-arrow');
+          if (arrow) arrow.style.transform = '';
+        });
+      }
+    }
+
+    function toggleMobileAccordion(btn) {
+      const panel = btn.nextElementSibling;
+      if (!panel) return;
+      const arrow = btn.querySelector('.accordion-arrow');
+      const isOpen = !panel.classList.contains('hidden');
+      document.querySelectorAll('.mobile-accordion-panel').forEach(p => p.classList.add('hidden'));
+      document.querySelectorAll('.mobile-accordion-btn').forEach(b => {
+        b.setAttribute('aria-expanded', 'false');
+        const a = b.querySelector('.accordion-arrow');
+        if (a) a.style.transform = '';
+      });
+      if (!isOpen) {
+        panel.classList.remove('hidden');
+        btn.setAttribute('aria-expanded', 'true');
+        if (arrow) arrow.style.transform = 'rotate(180deg)';
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      const drawer = document.getElementById('mobile-menu-drawer');
+      if (drawer) {
+        drawer.querySelectorAll('a[href]').forEach(link => {
+          link.addEventListener('click', () => toggleMobileMenu(false));
+        });
+      }
+    });
+  </script>
 
 <script>
   // 1. Mega Menu Tab Switcher (By Product vs By Application)
@@ -974,20 +1054,6 @@
     }
   });
 
-  // 2. Mobile Slide-in Drawer Toggle
-  function toggleMobileMenu(show) {
-    const drawer = document.getElementById('mobile-menu-drawer');
-    const openBtn = document.querySelector('button[aria-label="Open navigation menu"]');
-    if (openBtn) { openBtn.setAttribute('aria-expanded', show ? 'true' : 'false'); }
-    if (!drawer) return;
-    if (show) {
-      drawer.classList.remove('hidden');
-      document.body.style.overflow = 'hidden';
-    } else {
-      drawer.classList.add('hidden');
-      document.body.style.overflow = '';
-    }
-  }
 
   // 3. Form Submit with Toast Feedback
     function handleFormSubmit(e) {
@@ -1196,9 +1262,9 @@
 <section class="bg-white border-b border-slate-200/80 py-3.5 sticky top-20 z-30 shadow-2xs">
   <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
     <div class="flex items-center justify-start sm:justify-center gap-2 overflow-x-auto no-scrollbar py-1">
-      <a href="our-story.html" class="px-4 py-2 rounded-full bg-[#034EA2] text-white font-display text-xs font-bold shadow-xs">Our Story</a>
-      <a href="vision-mission.html" class="px-4 py-2 rounded-full bg-slate-100 hover:bg-emerald-50 text-[#102B50] hover:text-[#16a34a] border border-slate-200 font-display text-xs font-semibold transition-colors">Vision &amp; Mission</a>
-      <a href="awards-certificates.html" class="px-4 py-2 rounded-full bg-slate-100 hover:bg-emerald-50 text-[#102B50] hover:text-[#16a34a] border border-slate-200 font-display text-xs font-semibold transition-colors">Awards &amp; Certificates</a>
+      <a href="our-story.html" class="px-4 py-2 rounded-full bg-[#034EA2] text-white font-display text-xs font-bold shadow-xs whitespace-nowrap shrink-0">Our Story</a>
+      <a href="vision-mission.html" class="px-4 py-2 rounded-full bg-slate-100 hover:bg-emerald-50 text-[#102B50] hover:text-[#16a34a] border border-slate-200 font-display text-xs font-semibold transition-colors whitespace-nowrap shrink-0">Vision &amp; Mission</a>
+      <a href="awards-certificates.html" class="px-4 py-2 rounded-full bg-slate-100 hover:bg-emerald-50 text-[#102B50] hover:text-[#16a34a] border border-slate-200 font-display text-xs font-semibold transition-colors whitespace-nowrap shrink-0">Awards &amp; Certificates</a>
     </div>
   </div>
 </section>
@@ -1570,7 +1636,7 @@
       <div class="lg:col-span-7 flex flex-col justify-between gap-6">
         
         <!-- 1. Stats Counter Strip -->
-        <div class="grid grid-cols-3 gap-3 sm:gap-4">
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-3 sm:gap-4">
           <div class="p-4 rounded-2xl bg-white border border-slate-200/80 shadow-2xs flex flex-col justify-center">
             <span class="font-display font-extrabold text-2xl sm:text-3xl text-[#034ea2]">11+</span>
             <span class="text-xs font-semibold text-gray-500 mt-0.5">Indian States</span>
@@ -1688,41 +1754,41 @@
 </section>
 <!-- SECTION 9: TRUSTED PARTNERS -->
 <section class="w-full py-16 bg-surface">
-<div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
-<div class="flex flex-col gap-space-xs mb-space-lg text-center max-w-2xl mx-auto">
-<span class="font-label-technical text-label-technical text-primary-container uppercase tracking-widest font-semibold">Ecosystem Alliances</span>
-<h2 class="font-headline-xl text-headline-xl text-on-surface font-bold tracking-tight">Trusted by Our Partners</h2>
-<p class="font-body-md text-body-md text-on-surface-variant">Building long-term industrial relationships through technology, reliability, and mutual trust.</p>
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="flex flex-col gap-2 mb-8 sm:mb-10 text-center max-w-2xl mx-auto">
+<span class="font-mono text-[11px] sm:text-xs text-primary-container uppercase tracking-widest font-semibold">Ecosystem Alliances</span>
+<h2 class="font-display text-2xl sm:text-3xl lg:text-4xl text-on-surface font-bold tracking-tight">Trusted by Our Partners</h2>
+<p class="font-sans text-sm sm:text-base text-on-surface-variant">Building long-term industrial relationships through technology, reliability, and mutual trust.</p>
 </div>
 <!-- Partner Logo Grid Bar -->
-<div class="relative bg-surface-container-lowest py-8 px-4 rounded-2xl shadow-sm overflow-hidden group"><style>@keyframes partnerMarquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } } .animate-marquee { display: flex; width: max-content; animation: partnerMarquee 26s linear infinite; } .group:hover .animate-marquee { animation-play-state: paused; }</style><div class="absolute left-0 top-0 bottom-0 w-20 z-10 pointer-events-none bg-gradient-to-r from-surface-container-lowest to-transparent"></div><div class="absolute right-0 top-0 bottom-0 w-20 z-10 pointer-events-none bg-gradient-to-l from-surface-container-lowest to-transparent"></div><div class="animate-marquee items-center gap-12"><div class="flex items-center gap-12 flex-shrink-0"><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="h-8 w-auto" fill="none" viewBox="0 0 100 32" xmlns="http://www.w3.org/2000/svg"><rect fill="transparent" height="32" rx="4" width="100"></rect><path d="M10 24L18 8H23L31 24H26L24.2 20.2H16.8L15 24H10ZM18.2 16.8H22.8L20.5 12.2L18.2 16.8Z" fill="#FF000F"></path><path d="M35 8H45C48 8 50 9.8 50 12.2C50 13.8 49 15 47.6 15.6C49.5 16.2 50.8 17.7 50.8 19.8C50.8 22.4 48.6 24 45.2 24H35V8ZM40 14.5H44.6C45.8 14.5 46.5 13.7 46.5 12.7C46.5 11.7 45.8 10.9 44.6 10.9H40V14.5ZM40 21.1H45.2C46.6 21.1 47.4 20.2 47.4 19.1C47.4 18 46.6 17.1 45.2 17.1H40V21.1Z" fill="#FF000F"></path><path d="M56 8H66C69 8 71 9.8 71 12.2C71 13.8 70 15 68.6 15.6C70.5 16.2 71.8 17.7 71.8 19.8C71.8 22.4 69.6 24 66.2 24H56V8ZM61 14.5H65.6C66.8 14.5 67.5 13.7 67.5 12.7C67.5 11.7 66.8 10.9 65.6 10.9H61V14.5ZM61 21.1H66.2C67.6 21.1 68.4 20.2 68.4 19.1C68.4 18 67.6 17.1 66.2 17.1H61V21.1Z" fill="#FF000F"></path></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">ABB</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" fill="#009530" r="18"></circle><path d="M13 18C13 14 17 11 21 11C25 11 28 13.5 28 16.5H23C23 15 21.5 14 20 14C18 14 16.5 15.5 16.5 18C16.5 20.5 18 22 20 22C21.5 22 23 21 23 19.5H28C28 22.5 25 25 21 25C17 25 13 22 13 18Z" fill="white"></path><path d="M28 22V28H24V24H28Z" fill="white"></path></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">Schneider <span class="text-[#009530] font-normal text-body-sm">Electric</span></span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#990033" height="40" rx="8" width="40"></rect><path d="M10 26C14 14 22 14 26 22C28 26 31 25 33 22" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"></path></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">Infineon</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#CC0000" height="40" rx="8" width="40"></rect><path d="M12 12H28V16H22V28H18V16H12V12Z" fill="white"></path><circle cx="27" cy="24" fill="white" r="3"></circle></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">TEXAS INST.</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" fill="#005A9C" r="18"></circle><path d="M14 15H26M20 15V27" stroke="white" stroke-linecap="round" stroke-width="3"></path><path d="M15 21Q20 28 25 21" fill="none" stroke="white" stroke-linecap="round" stroke-width="2"></path></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">TATA STEEL</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#00646E" height="40" rx="8" width="40"></rect><text fill="white" font-family="Plus Jakarta Sans" font-size="14" font-weight="800" letter-spacing="1" x="7" y="26">SIEMENS</text></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">Siemens</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#E2001A" height="40" rx="8" width="40"></rect><path d="M13 14H21C25 14 27 16.5 27 20C27 23.5 25 26 21 26H13V14ZM17 23H20.5C22.5 23 23.5 21.8 23.5 20C23.5 18.2 22.5 17 20.5 17H17V23Z" fill="white"></path></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">Danfoss</span></div></div><div class="flex items-center gap-12 flex-shrink-0"><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="h-8 w-auto" fill="none" viewBox="0 0 100 32" xmlns="http://www.w3.org/2000/svg"><rect fill="transparent" height="32" rx="4" width="100"></rect><path d="M10 24L18 8H23L31 24H26L24.2 20.2H16.8L15 24H10ZM18.2 16.8H22.8L20.5 12.2L18.2 16.8Z" fill="#FF000F"></path><path d="M35 8H45C48 8 50 9.8 50 12.2C50 13.8 49 15 47.6 15.6C49.5 16.2 50.8 17.7 50.8 19.8C50.8 22.4 48.6 24 45.2 24H35V8ZM40 14.5H44.6C45.8 14.5 46.5 13.7 46.5 12.7C46.5 11.7 45.8 10.9 44.6 10.9H40V14.5ZM40 21.1H45.2C46.6 21.1 47.4 20.2 47.4 19.1C47.4 18 46.6 17.1 45.2 17.1H40V21.1Z" fill="#FF000F"></path><path d="M56 8H66C69 8 71 9.8 71 12.2C71 13.8 70 15 68.6 15.6C70.5 16.2 71.8 17.7 71.8 19.8C71.8 22.4 69.6 24 66.2 24H56V8ZM61 14.5H65.6C66.8 14.5 67.5 13.7 67.5 12.7C67.5 11.7 66.8 10.9 65.6 10.9H61V14.5ZM61 21.1H66.2C67.6 21.1 68.4 20.2 68.4 19.1C68.4 18 67.6 17.1 66.2 17.1H61V21.1Z" fill="#FF000F"></path></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">ABB</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" fill="#009530" r="18"></circle><path d="M13 18C13 14 17 11 21 11C25 11 28 13.5 28 16.5H23C23 15 21.5 14 20 14C18 14 16.5 15.5 16.5 18C16.5 20.5 18 22 20 22C21.5 22 23 21 23 19.5H28C28 22.5 25 25 21 25C17 25 13 22 13 18Z" fill="white"></path><path d="M28 22V28H24V24H28Z" fill="white"></path></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">Schneider <span class="text-[#009530] font-normal text-body-sm">Electric</span></span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#990033" height="40" rx="8" width="40"></rect><path d="M10 26C14 14 22 14 26 22C28 26 31 25 33 22" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"></path></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">Infineon</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#CC0000" height="40" rx="8" width="40"></rect><path d="M12 12H28V16H22V28H18V16H12V12Z" fill="white"></path><circle cx="27" cy="24" fill="white" r="3"></circle></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">TEXAS INST.</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" fill="#005A9C" r="18"></circle><path d="M14 15H26M20 15V27" stroke="white" stroke-linecap="round" stroke-width="3"></path><path d="M15 21Q20 28 25 21" fill="none" stroke="white" stroke-linecap="round" stroke-width="2"></path></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">TATA STEEL</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#00646E" height="40" rx="8" width="40"></rect><text fill="white" font-family="Plus Jakarta Sans" font-size="14" font-weight="800" letter-spacing="1" x="7" y="26">SIEMENS</text></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">Siemens</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#E2001A" height="40" rx="8" width="40"></rect><path d="M13 14H21C25 14 27 16.5 27 20C27 23.5 25 26 21 26H13V14ZM17 23H20.5C22.5 23 23.5 21.8 23.5 20C23.5 18.2 22.5 17 20.5 17H17V23Z" fill="white"></path></svg><span class="font-headline-sm text-headline-sm font-bold text-tertiary tracking-tight">Danfoss</span></div></div></div></div>
+<div class="relative bg-surface-container-lowest py-8 px-4 rounded-2xl shadow-sm overflow-hidden group"><style>@keyframes partnerMarquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } } .animate-marquee { display: flex; width: max-content; animation: partnerMarquee 26s linear infinite; } .group:hover .animate-marquee { animation-play-state: paused; }</style><div class="absolute left-0 top-0 bottom-0 w-20 z-10 pointer-events-none bg-gradient-to-r from-surface-container-lowest to-transparent"></div><div class="absolute right-0 top-0 bottom-0 w-20 z-10 pointer-events-none bg-gradient-to-l from-surface-container-lowest to-transparent"></div><div class="animate-marquee items-center gap-12"><div class="flex items-center gap-12 flex-shrink-0"><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="h-8 w-auto" fill="none" viewBox="0 0 100 32" xmlns="http://www.w3.org/2000/svg"><rect fill="transparent" height="32" rx="4" width="100"></rect><path d="M10 24L18 8H23L31 24H26L24.2 20.2H16.8L15 24H10ZM18.2 16.8H22.8L20.5 12.2L18.2 16.8Z" fill="#FF000F"></path><path d="M35 8H45C48 8 50 9.8 50 12.2C50 13.8 49 15 47.6 15.6C49.5 16.2 50.8 17.7 50.8 19.8C50.8 22.4 48.6 24 45.2 24H35V8ZM40 14.5H44.6C45.8 14.5 46.5 13.7 46.5 12.7C46.5 11.7 45.8 10.9 44.6 10.9H40V14.5ZM40 21.1H45.2C46.6 21.1 47.4 20.2 47.4 19.1C47.4 18 46.6 17.1 45.2 17.1H40V21.1Z" fill="#FF000F"></path><path d="M56 8H66C69 8 71 9.8 71 12.2C71 13.8 70 15 68.6 15.6C70.5 16.2 71.8 17.7 71.8 19.8C71.8 22.4 69.6 24 66.2 24H56V8ZM61 14.5H65.6C66.8 14.5 67.5 13.7 67.5 12.7C67.5 11.7 66.8 10.9 65.6 10.9H61V14.5ZM61 21.1H66.2C67.6 21.1 68.4 20.2 68.4 19.1C68.4 18 67.6 17.1 66.2 17.1H61V21.1Z" fill="#FF000F"></path></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">ABB</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" fill="#009530" r="18"></circle><path d="M13 18C13 14 17 11 21 11C25 11 28 13.5 28 16.5H23C23 15 21.5 14 20 14C18 14 16.5 15.5 16.5 18C16.5 20.5 18 22 20 22C21.5 22 23 21 23 19.5H28C28 22.5 25 25 21 25C17 25 13 22 13 18Z" fill="white"></path><path d="M28 22V28H24V24H28Z" fill="white"></path></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">Schneider <span class="text-[#009530] font-normal text-xs sm:text-sm">Electric</span></span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#990033" height="40" rx="8" width="40"></rect><path d="M10 26C14 14 22 14 26 22C28 26 31 25 33 22" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"></path></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">Infineon</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#CC0000" height="40" rx="8" width="40"></rect><path d="M12 12H28V16H22V28H18V16H12V12Z" fill="white"></path><circle cx="27" cy="24" fill="white" r="3"></circle></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">TEXAS INST.</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" fill="#005A9C" r="18"></circle><path d="M14 15H26M20 15V27" stroke="white" stroke-linecap="round" stroke-width="3"></path><path d="M15 21Q20 28 25 21" fill="none" stroke="white" stroke-linecap="round" stroke-width="2"></path></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">TATA STEEL</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#00646E" height="40" rx="8" width="40"></rect><text fill="white" font-family="Plus Jakarta Sans" font-size="14" font-weight="800" letter-spacing="1" x="7" y="26">SIEMENS</text></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">Siemens</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#E2001A" height="40" rx="8" width="40"></rect><path d="M13 14H21C25 14 27 16.5 27 20C27 23.5 25 26 21 26H13V14ZM17 23H20.5C22.5 23 23.5 21.8 23.5 20C23.5 18.2 22.5 17 20.5 17H17V23Z" fill="white"></path></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">Danfoss</span></div></div><div class="flex items-center gap-12 flex-shrink-0"><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="h-8 w-auto" fill="none" viewBox="0 0 100 32" xmlns="http://www.w3.org/2000/svg"><rect fill="transparent" height="32" rx="4" width="100"></rect><path d="M10 24L18 8H23L31 24H26L24.2 20.2H16.8L15 24H10ZM18.2 16.8H22.8L20.5 12.2L18.2 16.8Z" fill="#FF000F"></path><path d="M35 8H45C48 8 50 9.8 50 12.2C50 13.8 49 15 47.6 15.6C49.5 16.2 50.8 17.7 50.8 19.8C50.8 22.4 48.6 24 45.2 24H35V8ZM40 14.5H44.6C45.8 14.5 46.5 13.7 46.5 12.7C46.5 11.7 45.8 10.9 44.6 10.9H40V14.5ZM40 21.1H45.2C46.6 21.1 47.4 20.2 47.4 19.1C47.4 18 46.6 17.1 45.2 17.1H40V21.1Z" fill="#FF000F"></path><path d="M56 8H66C69 8 71 9.8 71 12.2C71 13.8 70 15 68.6 15.6C70.5 16.2 71.8 17.7 71.8 19.8C71.8 22.4 69.6 24 66.2 24H56V8ZM61 14.5H65.6C66.8 14.5 67.5 13.7 67.5 12.7C67.5 11.7 66.8 10.9 65.6 10.9H61V14.5ZM61 21.1H66.2C67.6 21.1 68.4 20.2 68.4 19.1C68.4 18 67.6 17.1 66.2 17.1H61V21.1Z" fill="#FF000F"></path></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">ABB</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" fill="#009530" r="18"></circle><path d="M13 18C13 14 17 11 21 11C25 11 28 13.5 28 16.5H23C23 15 21.5 14 20 14C18 14 16.5 15.5 16.5 18C16.5 20.5 18 22 20 22C21.5 22 23 21 23 19.5H28C28 22.5 25 25 21 25C17 25 13 22 13 18Z" fill="white"></path><path d="M28 22V28H24V24H28Z" fill="white"></path></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">Schneider <span class="text-[#009530] font-normal text-xs sm:text-sm">Electric</span></span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#990033" height="40" rx="8" width="40"></rect><path d="M10 26C14 14 22 14 26 22C28 26 31 25 33 22" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="3.5"></path></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">Infineon</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#CC0000" height="40" rx="8" width="40"></rect><path d="M12 12H28V16H22V28H18V16H12V12Z" fill="white"></path><circle cx="27" cy="24" fill="white" r="3"></circle></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">TEXAS INST.</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><circle cx="20" cy="20" fill="#005A9C" r="18"></circle><path d="M14 15H26M20 15V27" stroke="white" stroke-linecap="round" stroke-width="3"></path><path d="M15 21Q20 28 25 21" fill="none" stroke="white" stroke-linecap="round" stroke-width="2"></path></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">TATA STEEL</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#00646E" height="40" rx="8" width="40"></rect><text fill="white" font-family="Plus Jakarta Sans" font-size="14" font-weight="800" letter-spacing="1" x="7" y="26">SIEMENS</text></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">Siemens</span></div><div class="h-16 px-6 py-3 rounded-xl bg-surface flex items-center justify-center gap-3 transition-transform hover:scale-105 shadow-sm"><svg class="w-8 h-8" fill="none" viewBox="0 0 40 40" xmlns="http://www.w3.org/2000/svg"><rect fill="#E2001A" height="40" rx="8" width="40"></rect><path d="M13 14H21C25 14 27 16.5 27 20C27 23.5 25 26 21 26H13V14ZM17 23H20.5C22.5 23 23.5 21.8 23.5 20C23.5 18.2 22.5 17 20.5 17H17V23Z" fill="white"></path></svg><span class="font-display text-base sm:text-lg font-bold text-[#0B192C] tracking-tight">Danfoss</span></div></div></div></div>
 </div>
 </section>
 <!-- SECTION 10: AWARDS & RECOGNITION -->
 <!-- SECTION 11: FINAL CALL TO ACTION -->
 <section class="w-full py-16 lg:py-24 bg-surface">
-<div class="max-w-7xl mx-auto px-margin-mobile lg:px-margin">
-<div class="relative bg-tertiary text-on-tertiary rounded-3xl p-10 lg:p-16 overflow-hidden shadow-xl">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+<div class="relative bg-[#0B192C] text-white rounded-3xl p-10 lg:p-16 overflow-hidden shadow-xl">
 <!-- Ambient Decorative Glow -->
 <div class="absolute -right-20 -bottom-20 w-80 h-80 rounded-full bg-secondary/15 blur-3xl pointer-events-none"></div>
 <div class="absolute -left-20 -top-20 w-80 h-80 rounded-full bg-primary-container/20 blur-3xl pointer-events-none"></div>
-<div class="relative z-10 max-w-3xl flex flex-col gap-space-md">
-<div class="inline-flex items-center gap-space-xs px-3 py-1 rounded-full bg-secondary/20 text-secondary-fixed font-label-technical text-label-technical tracking-wider uppercase self-start">
+<div class="relative z-10 max-w-3xl flex flex-col gap-4 sm:gap-6">
+<div class="inline-flex items-center gap-2 px-3 py-1 rounded-full bg-secondary/20 text-secondary-fixed font-mono text-[11px] sm:text-xs tracking-wider uppercase self-start">
 <span class="w-2 h-2 rounded-full bg-secondary-fixed"></span>
             Ready to Electrify Your Infrastructure
           </div>
-<h2 class="font-headline-xl text-headline-xl lg:text-[44px] lg:leading-[52px] font-bold text-on-tertiary tracking-tight">
+<h2 class="font-display text-2xl sm:text-3xl lg:text-4xl lg:text-[44px] lg:leading-[52px] font-bold text-white tracking-tight">
             Partner with ULTECH POWER
           </h2>
-<p class="font-body-lg text-body-lg text-tertiary-fixed-dim leading-relaxed">
+<p class="font-sans text-base sm:text-lg text-slate-300 leading-relaxed">
             Let's build a cleaner, more sustainable, and energy-efficient future together. Whether you are seeking OEM solar pump controllers, grid storage architectures, or turnkey implementation support, our Pune engineering hub is prepared to deliver.
           </p>
-<div class="flex flex-wrap items-center gap-space-md pt-space-md">
-<a class="inline-flex items-center justify-center gap-space-xs px-space-xl py-3.5 rounded-lg bg-secondary text-on-secondary font-label-lg text-label-lg shadow-md hover:bg-on-secondary-container transition-all" data-path="products" href="#">
+<div class="flex flex-wrap items-center gap-4 sm:gap-6 pt-4 sm:pt-6">
+<a class="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 rounded-lg bg-secondary text-white font-display text-sm sm:text-base font-bold shadow-md hover:bg-[#059669] transition-all" data-path="products" href="#">
 <span>Explore Our Products</span>
 <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
 </a>
-<a class="inline-flex items-center justify-center gap-space-xs px-space-xl py-3.5 rounded-lg bg-surface-container-lowest text-tertiary font-label-lg text-label-lg shadow-sm hover:bg-surface-container transition-colors" data-path="contact-us" href="#">
+<a class="inline-flex items-center justify-center gap-2 px-6 sm:px-8 py-3.5 rounded-lg bg-surface-container-lowest text-[#0B192C] font-display text-sm sm:text-base font-bold shadow-sm hover:bg-surface-container transition-colors" data-path="contact-us" href="#">
 <span class="material-symbols-outlined text-[20px]">mail</span>
 <span>Contact Us</span>
 </a>
@@ -1730,7 +1796,8 @@
 </div>
 </div>
 </div>
-</section></div></main>
+</section>
+</main>
 
 <!-- CONTACT & ENQUIRY SECTION -->
 <section class="relative w-full overflow-hidden bg-gradient-to-r from-[#f4f8fd] via-[#ebf3fc] to-[#e4eef9] pt-16 pb-24 lg:pt-20 lg:pb-32" id="get-in-touch">
@@ -1792,7 +1859,7 @@
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Name <span class="text-[#034EA2]">*</span></label>
-                <input class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] focus:ring-2 focus:ring-[#034EA2]/20 focus:ring-2 focus:ring-[#034EA2]/20 text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter your full name" required type="text" autocomplete="name" autocomplete="name">
+                <input class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] focus:ring-2 focus:ring-[#034EA2]/20 focus:ring-2 focus:ring-[#034EA2]/20 text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter your full name" required type="text" autocomplete="name">
               </div>
               <div>
                 <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Email <span class="text-[#034EA2]">*</span></label>
@@ -1951,22 +2018,6 @@
     </div>
   </div>
 </footer>
-
-<!-- Floating Back to Top Button -->
-<button id="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-[#003878] hover:bg-[#034ea2] text-white shadow-xl flex items-center justify-center transition-all opacity-0 pointer-events-none hover:scale-110 active:scale-95" aria-label="Back to top">
-  <span class="material-symbols-outlined text-[24px]">arrow_upward</span>
-</button>
-
-<!-- Toast Notification Container -->
-<div id="toast-notification" class="fixed top-24 right-6 z-50 transform translate-x-full opacity-0 transition-all duration-300 bg-emerald-900 text-white px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 border border-emerald-500/40">
-  <div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0">
-    <span class="material-symbols-outlined text-[20px]">check</span>
-  </div>
-  <div>
-    <div class="font-bold text-sm" id="toast-title">Enquiry Received!</div>
-    <div class="text-xs text-emerald-200" id="toast-desc">Our Pune engineering team will reach out within 24 hours.</div>
-  </div>
-</div>
 
 <!-- Floating Back to Top Button -->
 <button id="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-[#003878] hover:bg-[#034ea2] text-white shadow-xl flex items-center justify-center transition-all opacity-0 pointer-events-none hover:scale-110 active:scale-95" aria-label="Back to top">
