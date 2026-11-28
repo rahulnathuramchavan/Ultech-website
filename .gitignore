@@ -1,0 +1,12 @@
+# Ignore local development, reference, and build packaging files
+# Only production Hostinger website files are tracked
+
+Assets/
+Redme/
+scratch/
+hostinger-deploy/
+ultech-hostinger-deploy.zip
+*.py
+~$*
+.DS_Store
+Thumbs.db

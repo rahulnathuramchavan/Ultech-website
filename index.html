@@ -1,0 +1,2954 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+
+<head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Ultech Power Limited | Solar Pump Controllers, Solar Pumps & Renewable Energy Products</title>
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="images/logo.webp">
+
+  <!-- Google Fonts: Inter & Plus Jakarta Sans -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
+
+  <!-- Material Symbols Outlined -->
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap"
+    rel="stylesheet">
+
+  <!-- Tailwind CSS -->
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    tailwind.config = {
+      darkMode: "class",
+      theme: {
+        extend: {
+          colors: {
+            "primary": "#003878",
+            "primary-container": "#034ea2",
+            "primary-fixed": "#d7e2ff",
+            "primary-fixed-dim": "#acc7ff",
+            "on-primary-fixed": "#001a40",
+            "on-primary-container": "#a6c3ff",
+            "secondary": "#10B981",
+            "secondary-dark": "#059669",
+            "secondary-fixed": "#94f990",
+            "secondary-container": "#91f78e",
+            "on-secondary-container": "#00731e",
+            "power-green": "#4CAF50",
+            "power-green-dark": "#388E3C",
+            "solar-amber": "#F59E0B",
+            "solar-orange": "#FF9800",
+            "dark-navy": "#0B192C",
+            "deep-navy": "#0F2A4A",
+            "slate-card": "#1E293B",
+            "tertiary": "#233b55",
+            "tertiary-container": "#3b526d",
+            "surface": "#F8FAFC",
+            "surface-dim": "#F1F5F9",
+            "surface-bright": "#f7f9fc",
+            "surface-container": "#eceef1",
+            "surface-container-low": "#f2f4f7",
+            "surface-container-lowest": "#FFFFFF",
+            "surface-container-high": "#e6e8eb",
+            "surface-container-highest": "#e0e3e6",
+            "surface-variant": "#E2E8F0",
+            "on-surface": "#0F172A",
+            "on-surface-variant": "#475569",
+            "outline": "#737783",
+            "outline-variant": "#c2c6d3"
+          },
+          fontFamily: {
+            sans: ["Inter", "sans-serif"],
+            display: ["Plus Jakarta Sans", "sans-serif"],
+            "headline-lg": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-xl": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-md": ["Plus Jakarta Sans", "sans-serif"],
+            "headline-sm": ["Plus Jakarta Sans", "sans-serif"],
+            "title-md": ["Plus Jakarta Sans", "sans-serif"],
+            "body-lg": ["Inter", "sans-serif"],
+            "body-md": ["Inter", "sans-serif"],
+            "body-sm": ["Inter", "sans-serif"],
+            "label-lg": ["Inter", "sans-serif"],
+            "label-technical": ["Inter", "sans-serif"]
+          },
+          spacing: {
+            "margin": "2.5rem",
+            "margin-mobile": "1.25rem",
+            "space-xs": "0.25rem",
+            "space-sm": "0.5rem",
+            "space-md": "1rem",
+            "space-lg": "1.5rem",
+            "space-xl": "2.5rem"
+          }
+        }
+      }
+    };
+  </script>
+
+  <style>
+    @layer base {
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        overscroll-behavior: none;
+      }
+    }
+
+    .mega-menu-shadow {
+      box-shadow: 0 20px 40px -15px rgba(11, 25, 44, 0.15), 0 0 0 1px rgba(226, 232, 240, 0.8);
+    }
+
+    .hero-slide {
+      transition: opacity 1000ms cubic-bezier(0.4, 0, 0.2, 1), transform 8000ms cubic-bezier(0.25, 1, 0.5, 1);
+    }
+
+    .hero-slide.active {
+      opacity: 1;
+      transform: scale(1.05);
+      z-index: 1;
+    }
+
+    .hero-slide.inactive {
+      opacity: 0;
+      transform: scale(1);
+      z-index: 0;
+    }
+
+    .indicator-progress {
+      transition: width 5000ms linear;
+    }
+
+    .word-reveal {
+      display: inline-block;
+      transition: color 0.35s ease, opacity 0.35s ease, transform 0.35s ease;
+      opacity: 0.25;
+      color: #94a3b8;
+      will-change: opacity, color, transform;
+    }
+
+    .word-reveal.revealed {
+      opacity: 1;
+      color: #0B192C;
+    }
+
+    .word-reveal.revealed.brand-blue {
+      color: #034ea2 !important;
+    }
+
+    .word-reveal.revealed.brand-green {
+      color: #16a34a !important;
+    }
+
+    /* Sungrow-style character scroll reveal & vertical connector motion */
+    .char-reveal {
+      color: #d1d5db;
+      transition: color 0.16s ease-out;
+    }
+
+    .char-reveal.revealed {
+      color: #191c1e;
+    }
+
+    #sungrow-vertical-line {
+      transform-origin: top center;
+      transform: scaleY(0.15);
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1);
+      will-change: transform;
+    }
+
+    @keyframes certMarquee {
+      0% {
+        transform: translateX(0);
+      }
+
+      100% {
+        transform: translateX(-50%);
+      }
+    }
+
+    .animate-cert-marquee {
+      display: flex;
+      width: max-content;
+      animation: certMarquee 28s linear infinite;
+    }
+
+    .group:hover .animate-cert-marquee {
+      animation-play-state: paused;
+    }
+
+    /* Custom sleek scrollbar */
+    ::-webkit-scrollbar {
+      width: 8px;
+    }
+
+    ::-webkit-scrollbar-track {
+      background: #f1f5f9;
+    }
+
+    ::-webkit-scrollbar-thumb {
+      background: #cbd5e1;
+      border-radius: 4px;
+    }
+
+    ::-webkit-scrollbar-thumb:hover {
+      background: #94a3b8;
+    }
+  </style>
+
+  <!-- Motion Graphics & Micro-interactions -->
+  <link rel="stylesheet" href="css/motion.css">
+  <script src="js/motion.js" defer></script>
+
+  <!-- ═══ SEO BLOCK (Phase 1) ══════════════════════════════════════ -->
+  <!-- Page Title (unique per page) -->
+  <!-- Note: title tag is already present — description/OG added below -->
+  <meta name="description" content="Ultech Power Limited — MNRE-approved solar pump controllers, solar water pumps & ACDB/DCDB distribution boards manufactured in Pune, Maharashtra. PM-KUSUM ready.">
+  <link rel="canonical" href="https://www.ultechpower.com/index.html">
+  <!-- Open Graph / Social Preview -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Ultech Power Limited">
+  <meta property="og:title" content="Ultech Power Limited | Solar Pump Controllers, Solar Pumps & Renewable Energy Products">
+  <meta property="og:description" content="Ultech Power Limited — MNRE-approved solar pump controllers, solar water pumps & ACDB/DCDB distribution boards manufactured in Pune, Maharashtra. PM-KUSUM ready.">
+  <meta property="og:image" content="https://www.ultechpower.com/images/corporate-hero-solar.png">
+  <meta property="og:url" content="https://www.ultechpower.com/index.html">
+  <!-- Twitter Card -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Ultech Power Limited | Solar Pump Controllers, Solar Pumps & Renewable Energy Products">
+  <meta name="twitter:description" content="Ultech Power Limited — MNRE-approved solar pump controllers, solar water pumps & ACDB/DCDB distribution boards manufactured in Pune, Maharashtra. PM-KUSUM ready.">
+  <meta name="twitter:image" content="https://www.ultechpower.com/images/corporate-hero-solar.png">
+  <!-- ════════════════════════════════════════════════════════════ -->
+  <!-- Phase 6: Accessibility & Reduced Motion Styles (WCAG 2.1 AA/AAA) -->
+  <style>
+    /* High-contrast focus indicators for keyboard navigation */
+    :focus-visible {
+      outline: 2px solid #034EA2 !important;
+      outline-offset: 2px !important;
+    }
+    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+      outline: 2px solid #034EA2 !important;
+      outline-offset: 2px !important;
+    }
+    /* Vestibular safety: eliminate layout shifting animations when reduced motion is preferred */
+    @media (prefers-reduced-motion: reduce) {
+      *, ::before, ::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+      }
+    }
+  </style>
+
+  <!-- ═══ JSON-LD STRUCTURED DATA SCHEMAS (Phase 4 SEO) ═══════ -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "@id": "https://www.ultechpower.com/#organization",
+  "name": "Ultech Power Limited",
+  "legalName": "Ultech Power Limited",
+  "url": "https://www.ultechpower.com/",
+  "logo": {
+    "@type": "ImageObject",
+    "url": "https://www.ultechpower.com/images/logo.png",
+    "caption": "Ultech Power Limited Logo"
+  },
+  "description": "Indigenous manufacturer of solar pump controllers, solar water pumps, VFDs, and renewable energy power conversion systems in Pune, Maharashtra. PM-KUSUM ready.",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "Ultech Precision Power Labs, Industrial MIDC Zone, Bhosari / Chakan",
+    "addressLocality": "Pune",
+    "addressRegion": "Maharashtra",
+    "postalCode": "411026",
+    "addressCountry": "IN"
+  },
+  "contactPoint": [
+    {
+      "@type": "ContactPoint",
+      "telephone": "+91-1800-120-1999",
+      "contactType": "sales",
+      "areaServed": "IN",
+      "availableLanguage": [
+        "en",
+        "hi",
+        "mr"
+      ]
+    },
+    {
+      "@type": "ContactPoint",
+      "telephone": "+91-20-1234-5678",
+      "contactType": "customer service",
+      "areaServed": "IN",
+      "availableLanguage": [
+        "en",
+        "hi",
+        "mr"
+      ]
+    }
+  ],
+  "knowsAbout": [
+    "Solar Pump Controllers",
+    "Solar Submersible Water Pumps",
+    "Solar VFD Drives",
+    "Solar Inverters",
+    "ACDB DCDB Distribution Boards",
+    "PM-KUSUM Component B & C",
+    "Battery Energy Storage Systems"
+  ]
+}
+</script>
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "@id": "https://www.ultechpower.com/#website",
+  "url": "https://www.ultechpower.com/",
+  "name": "Ultech Power Limited",
+  "description": "Indigenous manufacturer of solar pump controllers, solar water pumps & renewable energy power conversion systems.",
+  "publisher": {
+    "@id": "https://www.ultechpower.com/#organization"
+  },
+  "inLanguage": "en-IN"
+}
+</script>
+  <!-- ════════════════════════════════════════════════════════ -->
+</head>
+
+<body class="bg-surface font-sans text-on-surface antialiased overflow-x-hidden min-h-screen flex flex-col relative">
+<!-- Accessibility: Skip to main content -->
+<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-[#034EA2] focus:text-white focus:rounded-lg focus:font-bold focus:text-sm focus:shadow-xl">Skip to main content</a>
+
+  <style id="nav-behavior-css">
+    .group.is-open>.absolute,
+    .group:hover>.absolute,
+    .group:focus-within>.absolute {
+      opacity: 1 !important;
+      visibility: visible !important;
+      pointer-events: auto !important;
+    }
+
+    .group.is-open button .material-symbols-outlined {
+      transform: rotate(180deg);
+    }
+
+    .mega-menu-shadow {
+      box-shadow: 0 20px 40px -15px rgba(11, 25, 44, 0.15), 0 0 0 1px rgba(226, 232, 240, 0.8);
+    }
+  </style>
+
+  <!-- 2. PRIMARY NAVIGATION WITH MEGA MENU & MOBILE DRAWER -->
+<header class="sticky top-0 w-full z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 transition-all shadow-sm" id="main-header">
+  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between gap-4 relative">
+    
+    <!-- Brand Logo -->
+    <a class="flex items-center gap-3.5 group shrink-0" href="index.html">
+      <div class="h-12 w-12 rounded-xl bg-white p-1 shadow-sm border border-gray-100 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+        <img src="images/logo.webp" width="48" height="48" loading="eager" fetchpriority="high" alt="Ultech Power Limited Logo" class="h-full w-full object-contain">
+      </div>
+      <div class="flex flex-col">
+        <span class="font-display font-extrabold text-xl sm:text-2xl tracking-tight leading-tight flex items-center gap-1.5">
+          <span class="text-[#003878]">ULTECH</span>
+          <span class="text-[#4CAF50]">POWER</span>
+        </span>
+        <span class="text-[10px] tracking-widest uppercase font-semibold text-gray-500">Ultimate Technology</span>
+      </div>
+    </a>
+
+    <!-- Main Nav Items -->
+    <nav class="hidden xl:flex items-center gap-6 2xl:gap-8 text-[14.5px] font-semibold text-[#102B50]">
+      <!-- 1. Home -->
+      <a class="text-[#034EA2] font-bold border-b-2 border-[#034EA2] transition-all py-2 flex items-center" href="index.html">Home</a>
+
+      <!-- 2. Who We Are (Dropdown) -->
+      <div class="relative group" id="nav-dropdown-whoweare">
+        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none">
+          <span>Who We Are</span>
+          <span class="material-symbols-outlined text-[18px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
+        </button>
+        <!-- Dropdown Card -->
+        <div class="absolute left-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-64 z-50">
+          <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-1">
+            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="our-story.html">
+              <span class="material-symbols-outlined text-[18px] text-gray-400 group-hover:text-[#4CAF50]">history</span>
+              <span>Our Story</span>
+            </a>
+            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="vision-mission.html">
+              <span class="material-symbols-outlined text-[18px] text-gray-400 group-hover:text-[#4CAF50]">track_changes</span>
+              <span>Vision &amp; Mission</span>
+            </a>
+            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="awards-certificates.html">
+              <span class="material-symbols-outlined text-[18px] text-gray-400 group-hover:text-[#4CAF50]">workspace_premium</span>
+              <span>Awards &amp; Certificates</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 3. Products (Mega Menu Dropdown) -->
+      <div class="group static" id="nav-dropdown-products">
+        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none">
+          <span>Products</span>
+          <span class="material-symbols-outlined text-[18px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
+        </button>
+        <!-- Mega Menu Container -->
+        <div class="absolute left-0 right-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 z-50 w-full">
+          <div class="max-w-[1240px] mx-auto bg-white rounded-2xl mega-menu-shadow border border-gray-100 overflow-hidden">
+            <!-- Top Header Strip & Tab Switcher -->
+            <div class="bg-gray-50/80 px-8 py-4 border-b border-gray-100 flex items-center justify-between">
+              <div class="flex items-center gap-3">
+                <button type="button" id="mega-tab-by-product" onclick="setMegaMenuTab('product')" class="px-5 py-2 rounded-md font-display text-xs font-bold transition-all duration-200 bg-[#4CAF50] text-white shadow-sm flex items-center gap-1.5 cursor-pointer">
+                  <span class="material-symbols-outlined text-[16px]">category</span>
+                  <span>By Product Category</span>
+                </button>
+                <button type="button" id="mega-tab-by-application" onclick="setMegaMenuTab('application')" class="px-5 py-2 rounded-md font-display text-xs font-semibold transition-all duration-200 text-gray-600 hover:text-[#034EA2] hover:bg-gray-100 flex items-center gap-1.5 cursor-pointer">
+                  <span class="material-symbols-outlined text-[16px]">layers</span>
+                  <span>By Application</span>
+                </button>
+              </div>
+              <div class="text-xs text-gray-500 hidden sm:flex items-center gap-1">
+                <span class="material-symbols-outlined text-[16px] text-[#4CAF50]">verified</span>
+                <span>Pune Certified Manufacturing &amp; Testing Facility</span>
+              </div>
+            </div>
+
+            <!-- TAB 1: By Product (6 Categories in 2x3 Grid) -->
+            <div class="p-8" id="mega-content-product">
+              <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <!-- 1. Solar Pump Controllers -->
+                <a class="group/item flex items-start gap-3.5 p-4 rounded-xl bg-slate-50/60 hover:bg-emerald-50/70 border border-gray-100 hover:border-emerald-200 transition-all shadow-2xs hover:shadow-sm" href="solar-pump-controllers.html">
+                  <div class="w-12 h-12 rounded-xl bg-emerald-100 text-[#4CAF50] flex items-center justify-center shrink-0 group-hover/item:scale-105 transition-transform shadow-2xs">
+                    <span class="material-symbols-outlined text-[26px]">developer_board</span>
+                  </div>
+                  <div>
+                    <div class="flex items-center gap-1.5 mb-1">
+                      <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/item:text-[#4CAF50] transition-colors leading-tight">Solar Pump Controllers</h4>
+                      <span class="text-[9px] bg-emerald-100 text-[#4CAF50] font-bold px-1.5 py-0.2 rounded">Hybrid</span>
+                    </div>
+                    <p class="text-xs text-gray-500 leading-relaxed">Card-based MPPT controllers with hybrid provision (1–10 HP)</p>
+                  </div>
+                </a>
+
+                <!-- 2. Solar Pumps & Pump Sets -->
+                <a class="group/item flex items-start gap-3.5 p-4 rounded-xl bg-slate-50/60 hover:bg-blue-50/70 border border-gray-100 hover:border-blue-200 transition-all shadow-2xs hover:shadow-sm" href="solar-pumps.html">
+                  <div class="w-12 h-12 rounded-xl bg-blue-50 text-[#034EA2] flex items-center justify-center shrink-0 group-hover/item:scale-105 transition-transform shadow-2xs">
+                    <span class="material-symbols-outlined text-[26px]">water_drop</span>
+                  </div>
+                  <div>
+                    <div class="flex items-center gap-1.5 mb-1">
+                      <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/item:text-[#4CAF50] transition-colors leading-tight">Solar Pumps &amp; Sets</h4>
+                      <span class="text-[9px] bg-blue-100 text-[#034EA2] font-bold px-1.5 py-0.2 rounded">SS-304</span>
+                    </div>
+                    <p class="text-xs text-gray-500 leading-relaxed">Submersible SS-304 &amp; surface DC solar water pump complete sets</p>
+                  </div>
+                </a>
+
+                <!-- 3. Distribution Boards (ACDB / DCDB) -->
+                <a class="group/item flex items-start gap-3.5 p-4 rounded-xl bg-slate-50/60 hover:bg-amber-50/70 border border-gray-100 hover:border-amber-200 transition-all shadow-2xs hover:shadow-sm" href="distribution-boards.html">
+                  <div class="w-12 h-12 rounded-xl bg-amber-50 text-amber-600 flex items-center justify-center shrink-0 group-hover/item:scale-105 transition-transform shadow-2xs">
+                    <span class="material-symbols-outlined text-[26px]">electric_meter</span>
+                  </div>
+                  <div>
+                    <div class="flex items-center gap-1.5 mb-1">
+                      <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/item:text-[#4CAF50] transition-colors leading-tight">Distribution Boards</h4>
+                      <span class="text-[9px] bg-amber-100 text-amber-800 font-bold px-1.5 py-0.2 rounded">IP65</span>
+                    </div>
+                    <p class="text-xs text-gray-500 leading-relaxed">Solar ACDB (1000V/52A/RCCB) &amp; DCDB with Type-II SPD</p>
+                  </div>
+                </a>
+
+                <!-- 4. Solar Inverter -->
+                <a class="group/item flex items-start gap-3.5 p-4 rounded-xl bg-slate-50/60 hover:bg-purple-50/70 border border-gray-100 hover:border-purple-200 transition-all shadow-2xs hover:shadow-sm" href="solar-inverter.html">
+                  <div class="w-12 h-12 rounded-xl bg-purple-50 text-purple-600 flex items-center justify-center shrink-0 group-hover/item:scale-105 transition-transform shadow-2xs">
+                    <span class="material-symbols-outlined text-[26px]">bolt</span>
+                  </div>
+                  <div>
+                    <div class="flex items-center gap-1.5 mb-1">
+                      <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/item:text-[#4CAF50] transition-colors leading-tight">Solar Inverters</h4>
+                      <span class="text-[9px] bg-purple-100 text-purple-700 font-bold px-1.5 py-0.2 rounded">On/Off-Grid</span>
+                    </div>
+                    <p class="text-xs text-gray-500 leading-relaxed">High-efficiency single &amp; three-phase string and hybrid solar inverters</p>
+                  </div>
+                </a>
+
+                <!-- 5. Solar VFD -->
+                <a class="group/item flex items-start gap-3.5 p-4 rounded-xl bg-slate-50/60 hover:bg-sky-50/70 border border-gray-100 hover:border-sky-200 transition-all shadow-2xs hover:shadow-sm" href="solar-vfd.html">
+                  <div class="w-12 h-12 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0 group-hover/item:scale-105 transition-transform shadow-2xs">
+                    <span class="material-symbols-outlined text-[26px]">speed</span>
+                  </div>
+                  <div>
+                    <div class="flex items-center gap-1.5 mb-1">
+                      <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/item:text-[#4CAF50] transition-colors leading-tight">Solar VFD Drives</h4>
+                      <span class="text-[9px] bg-sky-100 text-sky-700 font-bold px-1.5 py-0.2 rounded">Heavy-Duty</span>
+                    </div>
+                    <p class="text-xs text-gray-500 leading-relaxed">Variable frequency drives with MPPT for high-inertia pump motors</p>
+                  </div>
+                </a>
+
+                <!-- 6. Solar UPS -->
+                <a class="group/item flex items-start gap-3.5 p-4 rounded-xl bg-slate-50/60 hover:bg-emerald-50/70 border border-gray-100 hover:border-emerald-200 transition-all shadow-2xs hover:shadow-sm" href="solar-ups.html">
+                  <div class="w-12 h-12 rounded-xl bg-emerald-50 text-emerald-600 flex items-center justify-center shrink-0 group-hover/item:scale-105 transition-transform shadow-2xs">
+                    <span class="material-symbols-outlined text-[26px]">battery_saver</span>
+                  </div>
+                  <div>
+                    <div class="flex items-center gap-1.5 mb-1">
+                      <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/item:text-[#4CAF50] transition-colors leading-tight">Solar UPS &amp; Backup</h4>
+                      <span class="text-[9px] bg-emerald-100 text-emerald-700 font-bold px-1.5 py-0.2 rounded">Pure Sine</span>
+                    </div>
+                    <p class="text-xs text-gray-500 leading-relaxed">Pure sine wave solar UPS systems with intelligent battery management</p>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <!-- TAB 2: By Application (3 Large Cards) -->
+            <div class="p-8 hidden" id="mega-content-application">
+              <div class="grid grid-cols-3 gap-6">
+                <!-- App Card 1 -->
+                <div class="rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all group/app flex flex-col justify-between bg-gradient-to-b from-white to-gray-50">
+                  <div class="h-36 overflow-hidden relative">
+                    <img decoding="async" loading="lazy" alt="Agricultural solar water pump" class="w-full h-full object-cover group-hover/app:scale-105 transition-transform duration-300" src="images/solar-pump-field.webp">
+                    <span class="absolute top-2.5 left-2.5 bg-[#4CAF50] text-white text-[9.5px] font-bold px-2 py-0.5 rounded-full uppercase">PM-KUSUM</span>
+                  </div>
+                  <div class="p-4 flex-1">
+                    <h4 class="font-display font-bold text-sm text-[#102B50] mb-1">Solar Agricultural Pumping</h4>
+                    <p class="text-xs text-gray-500 leading-relaxed">Deep-well farm irrigation &amp; PM-KUSUM feeder solarization.</p>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a class="text-xs font-bold text-[#4CAF50] hover:underline flex items-center gap-1" href="solar-agriculture-pump.html">Explore Solutions <span class="material-symbols-outlined text-[14px]">arrow_forward</span></a>
+                  </div>
+                </div>
+                <!-- App Card 2 -->
+                <div class="rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all group/app flex flex-col justify-between bg-gradient-to-b from-white to-gray-50">
+                  <div class="h-36 overflow-hidden relative">
+                    <img decoding="async" loading="lazy" alt="Rooftop Solar" class="w-full h-full object-cover group-hover/app:scale-105 transition-transform duration-300" src="images/rooftop-ci-modern.webp">
+                    <span class="absolute top-2.5 left-2.5 bg-[#034EA2] text-white text-[9.5px] font-bold px-2 py-0.5 rounded-full uppercase">C&amp;I Scale</span>
+                  </div>
+                  <div class="p-4 flex-1">
+                    <h4 class="font-display font-bold text-sm text-[#102B50] mb-1">Rooftop Solar Solutions</h4>
+                    <p class="text-xs text-gray-500 leading-relaxed">Commercial, industrial &amp; institutional rooftop installations.</p>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a class="text-xs font-bold text-[#034EA2] hover:underline flex items-center gap-1" href="rooftop-solar.html">Explore Solutions <span class="material-symbols-outlined text-[14px]">arrow_forward</span></a>
+                  </div>
+                </div>
+                <!-- App Card 3 -->
+                <div class="rounded-xl border border-gray-200 overflow-hidden hover:shadow-lg transition-all group/app flex flex-col justify-between bg-gradient-to-b from-white to-gray-50">
+                  <div class="h-36 overflow-hidden relative">
+                    <img decoding="async" loading="lazy" alt="Energy Storage" class="w-full h-full object-cover group-hover/app:scale-105 transition-transform duration-300" src="images/corporate-hero-solar.webp">
+                    <span class="absolute top-2.5 left-2.5 bg-[#0B192C] text-white text-[9.5px] font-bold px-2 py-0.5 rounded-full uppercase">Energy Storage</span>
+                  </div>
+                  <div class="p-4 flex-1">
+                    <h4 class="font-display font-bold text-sm text-[#102B50] mb-1">Energy Storage &amp; BESS</h4>
+                    <p class="text-xs text-gray-500 leading-relaxed">Battery storage, solar microgrids &amp; backup systems.</p>
+                  </div>
+                  <div class="px-4 pb-4">
+                    <a class="text-xs font-bold text-[#4CAF50] hover:underline flex items-center gap-1" href="energy-storage.html">Explore Solutions <span class="material-symbols-outlined text-[14px]">arrow_forward</span></a>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Bottom Bar of Mega Menu -->
+            <div class="bg-gray-50 px-8 py-3.5 border-t border-gray-100 flex flex-wrap items-center justify-between text-xs font-semibold text-gray-600">
+              <a class="inline-flex items-center gap-1.5 text-gray-800 hover:text-[#034EA2] transition-colors font-bold" href="products.html">
+                <span class="material-symbols-outlined text-[16px] text-[#4CAF50]">inventory_2</span>
+                <span>View Full Product Catalog &amp; Technical Specifications &rarr;</span>
+              </a>
+              <a class="inline-flex items-center gap-1.5 text-[#034EA2] hover:text-[#4CAF50] transition-colors" href="products.html#get-in-touch">
+                <span>Need custom sizing? Request Engineering Consultation</span>
+                <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- 4. Solutions (Dropdown) -->
+      <div class="relative group" id="nav-dropdown-solutions">
+        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none">
+          <span>Solutions</span>
+          <span class="material-symbols-outlined text-[18px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
+        </button>
+        <div class="absolute left-1/2 -translate-x-1/2 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-80 sm:w-96 z-50">
+          <div class="bg-white rounded-2xl shadow-xl border border-gray-100 p-3 space-y-1.5">
+            <a class="group/sol flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-blue-50/70 border border-transparent hover:border-blue-100 transition-all" href="solutions.html">
+              <div class="w-9 h-9 rounded-xl bg-blue-50 text-[#003878] flex items-center justify-center shrink-0 group-hover/sol:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">dashboard</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/sol:text-[#034EA2] transition-colors leading-tight">Solutions Hub</h4>
+                  <span class="text-[9px] bg-blue-100 text-[#034EA2] font-bold px-1.5 py-0.2 rounded uppercase">Overview</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">Comprehensive clean energy solutions across sectors</p>
+              </div>
+            </a>
+            <a class="group/sol flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-emerald-50/70 border border-transparent hover:border-emerald-100 transition-all" href="solar-agriculture-pump.html">
+              <div class="w-9 h-9 rounded-xl bg-emerald-100 text-[#16a34a] flex items-center justify-center shrink-0 group-hover/sol:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">water_drop</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/sol:text-[#16a34a] transition-colors leading-tight">Solar Agriculture Pump</h4>
+                  <span class="material-symbols-outlined text-[14px] text-gray-400 group-hover/sol:text-[#16a34a] group-hover/sol:translate-x-0.5 transition-all">arrow_forward</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">Submersible &amp; surface solar pumps for high-yield irrigation</p>
+              </div>
+            </a>
+            <a class="group/sol flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-blue-50/70 border border-transparent hover:border-blue-100 transition-all" href="rooftop-solar.html">
+              <div class="w-9 h-9 rounded-xl bg-blue-50 text-[#034EA2] flex items-center justify-center shrink-0 group-hover/sol:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">solar_power</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/sol:text-[#034EA2] transition-colors leading-tight">Solar Rooftop Solutions</h4>
+                  <span class="material-symbols-outlined text-[14px] text-gray-400 group-hover/sol:text-[#034EA2] group-hover/sol:translate-x-0.5 transition-all">arrow_forward</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">On-grid &amp; hybrid rooftop installations for homes &amp; C&amp;I</p>
+              </div>
+            </a>
+            <a class="group/sol flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-emerald-50/70 border border-transparent hover:border-emerald-100 transition-all" href="energy-storage.html">
+              <div class="w-9 h-9 rounded-xl bg-emerald-100 text-[#16a34a] flex items-center justify-center shrink-0 group-hover/sol:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">battery_charging_full</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/sol:text-[#16a34a] transition-colors leading-tight">Energy Storage Solutions</h4>
+                  <span class="material-symbols-outlined text-[14px] text-gray-400 group-hover/sol:text-[#16a34a] group-hover/sol:translate-x-0.5 transition-all">arrow_forward</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">Residential ESS, C&amp;I battery storage and utility BESS</p>
+              </div>
+            </a>
+            <a class="group/sol flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-purple-50/70 border border-transparent hover:border-purple-100 transition-all" href="industrial-power.html">
+              <div class="w-9 h-9 rounded-xl bg-purple-50 text-purple-700 flex items-center justify-center shrink-0 group-hover/sol:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">factory</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/sol:text-purple-700 transition-colors leading-tight">Industrial Power Solutions</h4>
+                  <span class="material-symbols-outlined text-[14px] text-gray-400 group-hover/sol:text-purple-700 group-hover/sol:translate-x-0.5 transition-all">arrow_forward</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">Solar VFD drives, servo stabilizers &amp; plant power conditioning</p>
+              </div>
+            </a>
+            <a class="group/sol flex items-start gap-3.5 p-2.5 rounded-xl hover:bg-sky-50/70 border border-transparent hover:border-sky-100 transition-all" href="remote-monitoring.html">
+              <div class="w-9 h-9 rounded-xl bg-sky-50 text-sky-600 flex items-center justify-center shrink-0 group-hover/sol:scale-105 transition-transform">
+                <span class="material-symbols-outlined text-[20px]">monitor_heart</span>
+              </div>
+              <div>
+                <div class="flex items-center gap-1.5">
+                  <h4 class="font-display font-bold text-sm text-[#102B50] group-hover/sol:text-sky-600 transition-colors leading-tight">Remote Monitoring &amp; RMS</h4>
+                  <span class="material-symbols-outlined text-[14px] text-gray-400 group-hover/sol:text-sky-600 group-hover/sol:translate-x-0.5 transition-all">arrow_forward</span>
+                </div>
+                <p class="text-xs text-gray-500 mt-0.5 leading-relaxed">Cloud IoT telemetry, fault alerts &amp; PM-KUSUM SNA compliance</p>
+              </div>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 5. People (Dropdown) -->
+      <div class="relative group" id="nav-dropdown-people">
+        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none">
+          <span>People</span>
+          <span class="material-symbols-outlined text-[18px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
+        </button>
+        <div class="absolute left-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-56 z-50">
+          <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-1">
+            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="life-at-ultech.html">
+              <span class="material-symbols-outlined text-[18px] text-gray-400">diversity_3</span>
+              <span>Life at Ultech</span>
+            </a>
+            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="careers.html">
+              <span class="material-symbols-outlined text-[18px] text-[#034ea2]">work</span>
+              <span>Careers (We're Hiring)</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 6. Blog & Media (Dropdown) -->
+      <div class="relative group" id="nav-dropdown-media">
+        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1 transition-all py-2 focus:outline-none">
+          <span>Blog &amp; Media</span>
+          <span class="material-symbols-outlined text-[18px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
+        </button>
+        <div class="absolute right-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-56 z-50">
+          <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-1">
+            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="blog.html">
+              <span class="material-symbols-outlined text-[18px] text-gray-400">article</span>
+              <span>Blogs &amp; Insights</span>
+            </a>
+            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="events.html">
+              <span class="material-symbols-outlined text-[18px] text-gray-400">event</span>
+              <span>Company Events</span>
+            </a>
+            <a class="flex items-center gap-2.5 px-3 py-2.5 rounded-lg text-sm text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors font-medium" href="gallery.html">
+              <span class="material-symbols-outlined text-[18px] text-gray-400">photo_library</span>
+              <span>Media &amp; Gallery</span>
+            </a>
+          </div>
+        </div>
+      </div>
+
+      <!-- 7. Contact Us -->
+      <a class="text-[#102B50] hover:text-[#034EA2] transition-all py-2 flex items-center font-semibold" href="contact.html">Contact Us</a>
+    </nav>
+
+    <!-- Right Actions: Language Switcher & Talk To Us -->
+    <div class="flex items-center gap-2 sm:gap-2.5">
+      <!-- Language Dropdown Button -->
+      <div class="relative group" id="nav-dropdown-language">
+        <button aria-expanded="false" aria-label="Select Language" type="button"
+          class="inline-flex items-center gap-1.5 px-2.5 sm:px-3 py-2 rounded-lg border border-gray-200 hover:border-[#034EA2] bg-gray-50/80 hover:bg-white text-[#102B50] hover:text-[#034EA2] text-xs font-bold font-display transition-all duration-200 focus:outline-none cursor-pointer">
+          <span class="material-symbols-outlined text-[16px] text-[#4CAF50]">language</span>
+          <span id="nav-current-lang" class="hidden sm:inline">English</span>
+          <span id="nav-current-lang-short" class="sm:hidden text-[11px]">EN</span>
+          <span class="material-symbols-outlined text-[15px] text-gray-400 group-hover:rotate-180 transition-transform duration-200">expand_more</span>
+        </button>
+        <div class="absolute right-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-44 z-50">
+          <div class="bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden">
+            <div class="px-3.5 py-2 border-b border-gray-100 bg-gray-50/70">
+              <span class="text-[10px] font-bold tracking-[0.14em] uppercase text-gray-500">Language</span>
+            </div>
+            <div class="p-1.5 space-y-0.5">
+              <button type="button" onclick="setSiteLanguage('English')" data-lang-option="English"
+                class="w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs font-bold text-[#034EA2] bg-blue-50/70 hover:bg-blue-50 transition-colors cursor-pointer text-left">
+                <span>English</span>
+                <span class="material-symbols-outlined text-[15px] lang-check text-[#4CAF50]">check</span>
+              </button>
+              <button type="button" onclick="setSiteLanguage('हिन्दी')" data-lang-option="हिन्दी"
+                class="w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs font-medium text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors cursor-pointer text-left">
+                <span>हिन्दी (Hindi)</span>
+                <span class="material-symbols-outlined text-[15px] lang-check text-[#4CAF50] hidden">check</span>
+              </button>
+              <button type="button" onclick="setSiteLanguage('मराठी')" data-lang-option="मराठी"
+                class="w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs font-medium text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors cursor-pointer text-left">
+                <span>मराठी (Marathi)</span>
+                <span class="material-symbols-outlined text-[15px] lang-check text-[#4CAF50] hidden">check</span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- TALK TO US Dropdown -->
+      <div class="relative group" id="nav-dropdown-talk">
+        <button aria-expanded="false" aria-label="Talk to us" type="button"
+          class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-lg bg-[#034EA2] hover:bg-[#003878] text-white text-xs font-bold font-display uppercase tracking-wider shadow-sm transition-all duration-200 focus:outline-none cursor-pointer">
+          <span class="material-symbols-outlined text-[16px]">call</span>
+          <span class="hidden sm:inline" data-i18n-talk>TALK TO US</span>
+          <span class="material-symbols-outlined text-[15px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
+        </button>
+        <div class="absolute right-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-64 z-50">
+          <div class="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
+            <div class="px-4 py-2.5 border-b border-gray-100 bg-gray-50/60">
+              <span class="text-[10px] font-bold tracking-[0.15em] uppercase text-gray-500" data-i18n-talk>TALK TO US</span>
+            </div>
+            <div class="divide-y divide-gray-100">
+              <a href="tel:18001201999" class="flex items-center gap-3.5 px-4 py-3 hover:bg-blue-50/60 transition-colors group/talk">
+                <div class="w-9 h-9 rounded-full bg-blue-50 text-[#034EA2] flex items-center justify-center shrink-0 group-hover/talk:scale-105 transition-transform">
+                  <span class="material-symbols-outlined text-[18px]">call</span>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-[#102B50] leading-tight">Call Us</div>
+                  <div class="text-xs text-gray-500 mt-0.5">1800-120-1999</div>
+                </div>
+              </a>
+              <a href="https://wa.me/9118001201999?text=Hello%20Ultech%20Power%2C%20I%20would%20like%20to%20enquire%20about%20your%20solar%20solutions." target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 px-4 py-3 hover:bg-emerald-50/60 transition-colors group/talk">
+                <div class="w-9 h-9 rounded-full bg-emerald-50 text-[#16a34a] flex items-center justify-center shrink-0 group-hover/talk:scale-105 transition-transform">
+                  <span class="material-symbols-outlined text-[18px]">chat</span>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-[#102B50] leading-tight">WhatsApp</div>
+                  <div class="text-xs text-gray-500 mt-0.5">Chat with our team</div>
+                </div>
+              </a>
+              <a href="contact.html#get-in-touch" class="flex items-center gap-3.5 px-4 py-3 hover:bg-blue-50/60 transition-colors group/talk">
+                <div class="w-9 h-9 rounded-full bg-blue-50 text-[#034EA2] flex items-center justify-center shrink-0 group-hover/talk:scale-105 transition-transform">
+                  <span class="material-symbols-outlined text-[18px]">mail</span>
+                </div>
+                <div>
+                  <div class="text-sm font-bold text-[#102B50] leading-tight">Write to Us</div>
+                  <div class="text-xs text-gray-500 mt-0.5">Send us an enquiry</div>
+                </div>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <button aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu-drawer"
+        class="xl:hidden w-10 h-10 rounded-lg text-gray-700 hover:bg-gray-100 flex items-center justify-center transition-colors"
+        onclick="toggleMobileMenu(true)" type="button">
+        <span class="material-symbols-outlined text-[24px]">menu</span>
+      </button>
+    </div>
+  </div>
+</header>
+
+  <!-- MOBILE SLIDE-IN DRAWER MENU -->
+<div class="fixed inset-0 z-50 bg-black/60 hidden transition-opacity duration-300 backdrop-blur-sm" id="mobile-menu-drawer" onclick="if(event.target===this) toggleMobileMenu(false)">
+  <div class="w-80 max-w-full bg-white h-full shadow-2xl flex flex-col justify-between overflow-y-auto">
+    <div>
+      <div class="p-5 border-b border-gray-100 flex items-center justify-between">
+        <div class="flex items-center gap-2">
+          <div class="h-8 w-8 rounded-lg bg-white p-0.5 shadow-sm border border-gray-100 flex items-center justify-center">
+            <img src="images/logo.webp" width="48" height="48" loading="eager" fetchpriority="high" alt="Ultech Logo" class="h-full w-full object-contain">
+          </div>
+          <span class="font-display font-extrabold text-base text-[#003878]">ULTECH <span class="text-[#4CAF50]">POWER</span></span>
+        </div>
+        <button aria-label="Close navigation menu" class="w-9 h-9 rounded-full bg-gray-100 text-gray-600 hover:bg-gray-200 flex items-center justify-center transition-colors" onclick="toggleMobileMenu(false)" type="button">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+      </div>
+
+      <!-- Mobile Nav Links -->
+      <div class="p-4 space-y-1">
+        <a class="flex items-center justify-between px-3 py-2 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="index.html">
+          <span>Home</span>
+          <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+        </a>
+
+        <!-- Who We Are Section -->
+        <div class="pt-2 pb-1 px-3 text-[11px] font-bold tracking-wider text-gray-400 uppercase">Who We Are</div>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="our-story.html">
+          <span>Our Story</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="vision-mission.html">
+          <span>Vision &amp; Mission</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="awards-certificates.html">
+          <span>Awards &amp; Certificates</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+
+        <!-- Products Section -->
+        <div class="pt-2 pb-1 px-3 text-[11px] font-bold tracking-wider text-gray-400 uppercase">Products</div>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="products.html">
+          <span>Full Product Catalog</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solar-pump-controllers.html">
+          <span>Solar Pump Controllers</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solar-pumps.html">
+          <span>Solar Pumps &amp; Sets</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="distribution-boards.html">
+          <span>Distribution Boards</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solar-inverter.html">
+          <span>Solar Inverters</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solar-vfd.html">
+          <span>Solar VFD Drives</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solar-ups.html">
+          <span>Solar UPS &amp; Backup</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+
+        <!-- Solutions Section -->
+        <div class="pt-2 pb-1 px-3 text-[11px] font-bold tracking-wider text-gray-400 uppercase">Solutions</div>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solutions.html">
+          <span>All Solutions Overview</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="solar-agriculture-pump.html">
+          <span>Solar Agricultural Pumps</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="rooftop-solar.html">
+          <span>Rooftop Solar Solutions</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="energy-storage.html">
+          <span>Energy Storage (BESS)</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="industrial-power.html">
+          <span>Industrial Power Solutions</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="remote-monitoring.html">
+          <span>Remote Monitoring &amp; RMS</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+
+        <!-- People & Media Section -->
+        <div class="pt-2 pb-1 px-3 text-[11px] font-bold tracking-wider text-gray-400 uppercase">People &amp; Media</div>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="life-at-ultech.html">
+          <span>Life at Ultech</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="careers.html">
+          <span>Careers at Ultech</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="blog.html">
+          <span>Blogs &amp; Articles</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="events.html">
+          <span>Company Events</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-1.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50]" href="gallery.html">
+          <span>Image Gallery</span>
+          <span class="material-symbols-outlined text-[16px]">chevron_right</span>
+        </a>
+        <a class="flex items-center justify-between px-3 py-2 rounded-lg text-sm font-bold text-[#034EA2] bg-blue-50/60 hover:bg-blue-100" href="contact.html">
+          <span>Contact Us</span>
+          <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+        </a>
+      </div>
+    </div>
+
+    </div>
+  </div>
+</div>
+</div>
+</div>
+
+  <script>
+    // 1. Mega Menu Tab Switcher (By Product vs By Application)
+    function setMegaMenuTab(type) {
+      const tabProd = document.getElementById('mega-tab-by-product');
+      const tabApp = document.getElementById('mega-tab-by-application');
+      const contentProd = document.getElementById('mega-content-product');
+      const contentApp = document.getElementById('mega-content-application');
+      if (!tabProd || !tabApp || !contentProd || !contentApp) return;
+
+      if (type === 'product') {
+        tabProd.className = 'px-5 py-2 rounded-md font-display text-xs font-bold transition-all duration-200 bg-[#4CAF50] text-white shadow-sm flex items-center gap-1.5 cursor-pointer';
+        tabApp.className = 'px-5 py-2 rounded-md font-display text-xs font-semibold transition-all duration-200 text-gray-600 hover:text-[#034EA2] hover:bg-gray-100 flex items-center gap-1.5 cursor-pointer';
+        contentProd.classList.remove('hidden');
+        contentApp.classList.add('hidden');
+      } else {
+        tabApp.className = 'px-5 py-2 rounded-md font-display text-xs font-bold transition-all duration-200 bg-[#4CAF50] text-white shadow-sm flex items-center gap-1.5 cursor-pointer';
+        tabProd.className = 'px-5 py-2 rounded-md font-display text-xs font-semibold transition-all duration-200 text-gray-600 hover:text-[#034EA2] hover:bg-gray-100 flex items-center gap-1.5 cursor-pointer';
+        contentApp.classList.remove('hidden');
+        contentProd.classList.add('hidden');
+      }
+    }
+
+    // Dropdown Click & Touch Toggle with Keyboard and Outside Click Support
+    document.querySelectorAll('#main-header .group').forEach(group => {
+      const btn = group.querySelector('button[aria-expanded]');
+      const menu = group.querySelector('.absolute');
+      if (!btn || !menu) return;
+
+      btn.addEventListener('click', (e) => {
+        e.stopPropagation();
+        const isOpen = group.classList.contains('is-open');
+        document.querySelectorAll('#main-header .group.is-open').forEach(g => {
+          if (g !== group) {
+            g.classList.remove('is-open');
+            const b = g.querySelector('button[aria-expanded]');
+            if (b) b.setAttribute('aria-expanded', 'false');
+          }
+        });
+        if (isOpen) {
+          group.classList.remove('is-open');
+          btn.setAttribute('aria-expanded', 'false');
+        } else {
+          group.classList.add('is-open');
+          btn.setAttribute('aria-expanded', 'true');
+        }
+      });
+    });
+
+    document.addEventListener('click', (e) => {
+      if (!e.target.closest('#main-header')) {
+        document.querySelectorAll('#main-header .group.is-open').forEach(g => {
+          g.classList.remove('is-open');
+          const b = g.querySelector('button[aria-expanded]');
+          if (b) b.setAttribute('aria-expanded', 'false');
+        });
+      }
+    });
+
+    // 2. Mobile Slide-in Drawer Toggle
+    function toggleMobileMenu(show) {
+      const drawer = document.getElementById('mobile-menu-drawer');
+      const openBtn = document.querySelector('button[aria-label="Open navigation menu"]');
+      if (openBtn) { openBtn.setAttribute('aria-expanded', show ? 'true' : 'false'); }
+      const openBtn = document.querySelector('button[aria-label="Open navigation menu"]');
+      if (openBtn) { openBtn.setAttribute('aria-expanded', show ? 'true' : 'false'); }
+      const openBtn = document.querySelector('button[aria-label="Open navigation menu"]');
+      if (openBtn) { openBtn.setAttribute('aria-expanded', show ? 'true' : 'false'); }
+      const openBtn = document.querySelector('button[aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu-drawer"]');
+      if (openBtn) { openBtn.setAttribute('aria-expanded', show ? 'true' : 'false'); }
+      if (!drawer) return;
+      if (show) {
+        drawer.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      } else {
+        drawer.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+    }
+
+    // 3. Form Submit with Toast Feedback
+      function handleFormSubmit(e) {
+    e.preventDefault();
+    const form = e.target;
+    // Honeypot check: if the hidden _gotcha field is filled, it's a bot
+    const honeypot = form.querySelector('input[name="_gotcha"]');
+    if (honeypot && honeypot.value) { return; }
+    // ───────────────────────────────────────────────────────────────
+    // FORM ENDPOINT: To activate email delivery, replace the action
+    // attribute on the <form> tag with your Formspree endpoint:
+    //   <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+    // Until configured, this form collects input but does NOT send data.
+    // ───────────────────────────────────────────────────────────────
+    const hasEndpoint = form.action && !form.action.endsWith('#') && form.action !== window.location.href;
+    if (hasEndpoint) {
+      // Real submission — Formspree/backend handles it
+      return; // let the native form submit proceed
+    }
+    // No endpoint configured — show honest pending notice
+    form.reset();
+    showToast(
+      "Enquiry Received — Setup Pending",
+      "Thank you for your message. Our email endpoint is being configured. For immediate help, call 1800-120-1999 or WhatsApp us."
+    );
+  }
+
+    function showToast(title, desc) {
+      const toast = document.getElementById('toast-notification');
+      const titleEl = document.getElementById('toast-title');
+      const descEl = document.getElementById('toast-desc');
+      if (!toast) return;
+      if (title && titleEl) titleEl.textContent = title;
+      if (desc && descEl) descEl.textContent = desc;
+
+      toast.classList.remove('translate-x-full', 'opacity-0');
+      toast.classList.add('translate-x-0', 'opacity-100');
+
+      setTimeout(() => {
+        toast.classList.remove('translate-x-0', 'opacity-100');
+        toast.classList.add('translate-x-full', 'opacity-0');
+      }, 4500);
+    }
+
+    // 4. Back to Top Button Visibility
+    window.addEventListener('scroll', () => {
+      const btn = document.getElementById('back-to-top-btn');
+      if (!btn) return;
+      if (window.scrollY > 400) {
+        btn.classList.remove('opacity-0', 'pointer-events-none');
+        btn.classList.add('opacity-100');
+      } else {
+        btn.classList.remove('opacity-100');
+        btn.classList.add('opacity-0', 'pointer-events-none');
+      }
+    });
+
+    // 5. Global Escape key handler
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        toggleMobileMenu(false);
+        if (typeof closeLeaderBio === 'function') closeLeaderBio();
+      }
+    });
+  
+
+  // Language Switcher (English, हिन्दी, मराठी)
+  const ultechTranslations = {
+    'हिन्दी': {
+      'Home': 'होम',
+      'Who We Are': 'हमारे बारे में',
+      'Products': 'उत्पाद',
+      'Solutions': 'समाधान',
+      'People & Careers': 'करियर',
+      'Media & Updates': 'मीडिया और अपडेट',
+      'TALK TO US': 'संपर्क करें',
+      'Call Us': 'कॉल करें',
+      'WhatsApp': 'व्हाट्सएप',
+      'Chat with our team': 'हमारी टीम से चैट करें',
+      'Write to Us': 'हमें लिखें',
+      'Send us an enquiry': 'पूछताछ भेजें',
+      'OUR CAPACITY': 'हमारी क्षमता',
+      'EXPLORE PRODUCTS': 'उत्पाद देखें'
+    },
+    'मराठी': {
+      'Home': 'मुख्यपृष्ठ',
+      'Who We Are': 'आमच्याबद्दल',
+      'Products': 'उत्पादने',
+      'Solutions': 'सोल्यूशन्स',
+      'People & Careers': 'करिअर',
+      'Media & Updates': 'मीडिया आणि अपडेट्स',
+      'TALK TO US': 'संपर्क साधा',
+      'Call Us': 'कॉल करा',
+      'WhatsApp': 'व्हॉट्सअॅप',
+      'Chat with our team': 'आमच्या टीमशी चॅट करा',
+      'Write to Us': 'आम्हाला लिहा',
+      'Send us an enquiry': 'चौकशी पाठवा',
+      'OUR CAPACITY': 'आमची क्षमता',
+      'EXPLORE PRODUCTS': 'उत्पादने पहा'
+    }
+  };
+
+  function setSiteLanguage(lang, silent) {
+    const shortMap = { 'English': 'EN', 'हिन्दी': 'HI', 'मराठी': 'MR' };
+    const currentLangEl = document.getElementById('nav-current-lang');
+    const currentShortEl = document.getElementById('nav-current-lang-short');
+    if (currentLangEl) currentLangEl.textContent = lang;
+    if (currentShortEl) currentShortEl.textContent = shortMap[lang] || 'EN';
+
+    // Update dropdown options
+    document.querySelectorAll('[data-lang-option]').forEach(btn => {
+      const optLang = btn.getAttribute('data-lang-option');
+      const checkIcon = btn.querySelector('.lang-check');
+      if (optLang === lang) {
+        btn.classList.add('font-bold', 'text-[#034EA2]', 'bg-blue-50/70');
+        btn.classList.remove('font-medium', 'text-[#102B50]');
+        if (checkIcon) checkIcon.classList.remove('hidden');
+      } else {
+        btn.classList.remove('font-bold', 'text-[#034EA2]', 'bg-blue-50/70');
+        btn.classList.add('font-medium', 'text-[#102B50]');
+        if (checkIcon) checkIcon.classList.add('hidden');
+      }
+    });
+
+    // Apply lightweight UI translation for navbar, talk-to-us & hero CTAs
+    const dict = ultechTranslations[lang] || {};
+    const targets = document.querySelectorAll('#main-header nav a, #main-header nav button > span:first-child, #nav-dropdown-talk [data-i18n-talk], #nav-dropdown-talk .text-sm, #nav-dropdown-talk .text-xs, #hero-capacity-cta > span:first-child, #hero-slide-cta-text');
+    targets.forEach(el => {
+      if (!el.dataset.origText) {
+        const directText = Array.from(el.childNodes).filter(n => n.nodeType === 3).map(n => n.textContent).join('').trim();
+        if (directText && el.children.length === 0) {
+          el.dataset.origText = el.textContent.trim();
+        }
+      }
+      const orig = el.dataset.origText;
+      if (orig) {
+        el.textContent = (lang !== 'English' && dict[orig]) ? dict[orig] : orig;
+      }
+    });
+
+    // Close dropdown after click
+    const langGroup = document.getElementById('nav-dropdown-language');
+    if (langGroup) {
+      langGroup.classList.remove('is-open');
+      const btn = langGroup.querySelector('button[aria-expanded]');
+      if (btn) btn.setAttribute('aria-expanded', 'false');
+    }
+    if (document.activeElement && document.activeElement.closest && document.activeElement.closest('#nav-dropdown-language')) {
+      document.activeElement.blur();
+    }
+
+    try { localStorage.setItem('ultech_lang', lang); } catch (e) {}
+
+    if (!silent && typeof showToast === 'function') {
+      const toastMsg = lang === 'English' ? 'Language set to English' : (lang === 'हिन्दी' ? 'भाषा हिन्दी में बदली गई' : 'भाषा मराठीत बदलली');
+      showToast('Language Updated', toastMsg);
+    }
+  }
+
+  document.addEventListener('DOMContentLoaded', () => {
+    try {
+      const saved = localStorage.getItem('ultech_lang');
+      if (saved && (saved === 'English' || saved === 'हिन्दी' || saved === 'मराठी')) {
+        setSiteLanguage(saved, true);
+      }
+    } catch (e) {}
+  });
+
+  </script>
+
+  <main id="main-content" class="w-full flex-grow"><!-- 3. HERO SECTION (RESPONSIVE VIDEO & 3-SLIDE DYNAMIC CAROUSEL SHOWCASE) -->
+    <!-- SAATVIK-STYLE CINEMATIC HERO SECTION -->
+    <section class="relative w-full h-[calc(100vh-5rem)] min-h-[660px] max-h-[940px] flex items-end overflow-hidden bg-[#0A1017] text-white select-none" id="hero-slider-section">
+      
+      <!-- Background Media Container (3 Panoramic Slides with Ken Burns Zoom & Crossfade) -->
+      <div class="absolute inset-0 z-0 overflow-hidden" id="hero-media-container">
+        <!-- Slide 1: 6-Second Hero Solar Video -->
+        <div class="hero-slide absolute inset-0 z-0 active" data-hero-slide="0" style="transform: none;">
+          <video id="hero-slide-video" class="w-full h-full object-cover object-center" autoplay muted loop playsinline preload="auto">
+            <source src="images/Solar%20hero%20slide%201.mp4" type="video/mp4">
+          </video>
+        </div>
+        <!-- Slide 2: Next-Gen Solar Pump Controllers & Clean Energy -->
+        <div class="hero-slide absolute inset-0 z-0 inactive" data-hero-slide="1">
+          <img decoding="async" loading="lazy" alt="Ultech Precision Power Electronics & Controllers" class="w-full h-full object-cover object-center" src="images/panoramic-renewable.webp">
+        </div>
+        <!-- Slide 3: Commercial & Industrial Solar Array -->
+        <div class="hero-slide absolute inset-0 z-0 inactive" data-hero-slide="2">
+          <img decoding="async" loading="lazy" alt="Commercial & Industrial Rooftop Solar Solutions" class="w-full h-full object-cover object-center" src="images/rooftop-ci-modern.webp">
+        </div>
+
+        <!-- Subtle Low-Opacity Gradient Overlays (Keeps Media Bright While Improving Text Contrast) -->
+        <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-black/15 to-transparent z-[2] pointer-events-none"></div>
+        <div class="absolute inset-0 bg-gradient-to-r from-black/35 via-black/10 to-transparent z-[2] pointer-events-none"></div>
+      </div>
+
+      <!-- Left Screen-Edge Arrow Navigation (Saatvik Style) -->
+      <button type="button" onclick="prevHeroSlide()" aria-label="Previous Slide" class="absolute left-3 sm:left-6 lg:left-8 top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 border border-white/30 hover:border-white bg-black/30 hover:bg-black/70 text-white flex items-center justify-center transition-all duration-200 backdrop-blur-xs cursor-pointer group shadow-lg">
+        <span class="material-symbols-outlined text-[20px] sm:text-[24px] group-hover:-translate-x-0.5 transition-transform">chevron_left</span>
+      </button>
+
+      <!-- Right Screen-Edge Arrow Navigation (Saatvik Style) -->
+      <button type="button" onclick="nextHeroSlide()" aria-label="Next Slide" class="absolute right-3 sm:right-6 lg:right-8 top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 border border-white/30 hover:border-white bg-black/30 hover:bg-black/70 text-white flex items-center justify-center transition-all duration-200 backdrop-blur-xs cursor-pointer group shadow-lg">
+        <span class="material-symbols-outlined text-[20px] sm:text-[24px] group-hover:translate-x-0.5 transition-transform">chevron_right</span>
+      </button>
+
+      <!-- Bottom-Left Content Container (Saatvik Style) -->
+      <div class="relative z-20 max-w-[1440px] mx-auto px-4 sm:px-8 lg:px-14 pb-12 sm:pb-14 lg:pb-16 w-full">
+        <!-- Dynamic Slide Text Block (Shown on slide 1; hidden on slides 2 & 3) -->
+        <div class="max-w-3xl transition-all duration-300 ease-in-out" id="hero-text-content">
+          
+          <!-- Eyebrow with High-Contrast Amber Gold Accent Rule -->
+          <div class="flex items-center gap-2.5 mb-3" id="hero-slide-eyebrow-wrap">
+            <span class="w-6 sm:w-8 h-[2px] bg-[#FBBF24] shadow-sm"></span>
+            <span class="text-xs sm:text-[13px] font-bold tracking-[0.2em] uppercase text-[#FBBF24] drop-shadow-[0_2px_6px_rgba(0,0,0,0.85)]" id="hero-slide-eyebrow">
+              ULTECH POWER SOLUTIONS
+            </span>
+          </div>
+
+          <!-- Bold Display Headline -->
+          <h1 class="font-display font-extrabold text-3xl sm:text-[42px] lg:text-[48px] text-white tracking-tight leading-[1.15] mb-3.5 drop-shadow-[0_3px_12px_rgba(0,0,0,0.75)]" id="hero-slide-title">
+            Powering India's<br>Solar Future
+          </h1>
+
+          <!-- Dot-Separated Products Subtitle -->
+          <p class="text-xs sm:text-sm lg:text-[15px] text-white/95 font-medium tracking-wide mb-6 leading-relaxed drop-shadow-[0_2px_8px_rgba(0,0,0,0.75)] max-w-2xl" id="hero-slide-products">
+            Smart Solar Pumps &bull; High-Precision Controllers &bull; Turnkey PM-KUSUM Systems
+          </p>
+        </div>
+
+        <!-- Sleek Brand Action Buttons (Shown across Slides 1, 2 & 3) -->
+        <div class="mb-7 flex flex-wrap items-center gap-3" id="hero-slide-cta-wrap">
+          <a id="hero-capacity-cta" href="#about" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 border border-white/50 hover:border-white bg-black/25 hover:bg-white text-white hover:text-[#0B192C] font-display font-bold text-[11px] sm:text-xs uppercase tracking-wider backdrop-blur-xs transition-all duration-300 group shadow-lg">
+            <span>OUR CAPACITY</span>
+            <span class="material-symbols-outlined text-[15px] group-hover:translate-x-1 transition-transform">chevron_right</span>
+          </a>
+          <a id="hero-slide-cta" href="products.html" class="inline-flex items-center gap-2 px-4 sm:px-5 py-2.5 border border-[#4CAF50] bg-[#4CAF50] hover:bg-[#3d9440] hover:border-[#3d9440] text-white font-display font-bold text-[11px] sm:text-xs uppercase tracking-wider transition-all duration-300 group shadow-lg">
+            <span id="hero-slide-cta-text">EXPLORE PRODUCTS</span>
+            <span class="material-symbols-outlined text-[15px] group-hover:translate-x-1 transition-transform">chevron_right</span>
+          </a>
+        </div>
+
+        <!-- Bottom Slide Indicators & Controls Bar (Saatvik Style) -->
+        <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-1">
+          <!-- 3 Horizontal Segment Progress Bars -->
+          <div class="flex items-center gap-2" id="hero-progress-bars">
+            <button type="button" onclick="goToHeroSlide(0)" class="hero-bar h-[3px] w-10 sm:w-14 rounded-full bg-white/30 overflow-hidden relative cursor-pointer" aria-label="Slide 1">
+              <div class="hero-bar-fill h-full bg-[#4CAF50] w-full transition-all duration-300"></div>
+            </button>
+            <button type="button" onclick="goToHeroSlide(1)" class="hero-bar h-[3px] w-10 sm:w-14 rounded-full bg-white/30 overflow-hidden relative cursor-pointer" aria-label="Slide 2">
+              <div class="hero-bar-fill h-full bg-[#4CAF50] w-0 transition-all duration-300"></div>
+            </button>
+            <button type="button" onclick="goToHeroSlide(2)" class="hero-bar h-[3px] w-10 sm:w-14 rounded-full bg-white/30 overflow-hidden relative cursor-pointer" aria-label="Slide 3">
+              <div class="hero-bar-fill h-full bg-[#4CAF50] w-0 transition-all duration-300"></div>
+            </button>
+          </div>
+
+          <!-- Controls: Pause/Play & Mute/Unmute Side-by-Side -->
+          <div class="flex items-center gap-2">
+            <!-- PAUSE / PLAY Button -->
+            <button type="button" onclick="toggleHeroAutoplay()" class="flex items-center gap-1.5 px-3 py-1 rounded-full border border-white/30 bg-black/30 hover:bg-black/60 text-white text-[10px] font-bold tracking-wider uppercase backdrop-blur-xs transition-colors cursor-pointer" aria-label="Pause or play slide autoplay">
+              <span class="material-symbols-outlined text-[14px]" id="hero-pause-icon">pause</span>
+              <span id="hero-pause-text">PAUSE SLIDES</span>
+            </button>
+
+            <!-- MUTE / UNMUTE Button (Saatvik Style) -->
+            <button type="button" onclick="toggleHeroSound()" id="hero-sound-btn" class="flex items-center gap-1.5 px-3 py-1 rounded-full border border-white/30 bg-black/30 hover:bg-black/60 text-white text-[10px] font-bold tracking-wider uppercase backdrop-blur-xs transition-colors cursor-pointer" aria-label="Mute or unmute sound">
+              <span class="material-symbols-outlined text-[14px]" id="hero-sound-icon">volume_off</span>
+              <span id="hero-sound-text">UNMUTE</span>
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+    </section>
+    <!-- 4. ABOUT ULTECH POWER (PUNE ENGINEERING SHOWCASE) -->
+    <section class="w-full pt-8 sm:pt-10 lg:pt-12 pb-16 lg:pb-24 bg-white relative overflow-hidden" id="about">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="relative pt-2 pb-10 sm:pb-12 lg:pb-16 mb-8 overflow-hidden" id="kinetic-manifesto-container">
+          <!-- Sungrow-Style Minimalist Centered Composition -->
+          <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center flex flex-col items-center">
+            <!-- Brand Display Title -->
+            <h2 class="font-display font-medium text-3xl sm:text-4xl lg:text-[42px] tracking-tight leading-tight text-[#034EA2]">
+              Clean Power <span class="text-[#4CAF50]">for All</span>
+            </h2>
+
+            <!-- Scroll-Animated Vertical Brand Line -->
+            <div class="my-6 sm:my-8 h-20 sm:h-28 lg:h-32 w-[1.5px] bg-slate-200/70 overflow-hidden rounded-full flex justify-center">
+              <div id="sungrow-vertical-line" class="w-full h-full bg-gradient-to-b from-[#034EA2] to-[#4CAF50]"></div>
+            </div>
+
+            <!-- Character-by-Character Scroll-Reveal Manifesto Text -->
+            <p id="kinetic-manifesto-text"
+              class="font-display font-normal text-center text-base sm:text-xl lg:text-[23px] leading-relaxed sm:leading-[1.7] tracking-normal text-[#d1d5db] max-w-4xl mx-auto">
+              At Ultech Power Limited, we are committed to engineering indigenous solar pumping systems, precision hybrid controllers, and clean energy solutions across agriculture, commercial, and industrial sectors. Our mission is to accelerate clean energy adoption and empower sustainable progress.
+            </p>
+
+            <!-- 5 Key Impact Points Strip (Sungrow Layout with Ultech Brand Metrics) -->
+            <div class="w-full max-w-4xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-6 gap-y-8 pt-12 sm:pt-16 pb-6" data-motion="fade-up">
+              <!-- Point 1 -->
+              <div class="flex flex-col items-center text-center group">
+                <span class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#034EA2] mb-2.5 group-hover:scale-110 transition-transform font-light">bolt</span>
+                <div class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
+                  85K<sup class="text-lg sm:text-xl font-normal text-slate-500 ml-0.5">+</sup>
+                </div>
+                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">Solar Systems Supplied Nationwide</p>
+              </div>
+
+              <!-- Point 2 -->
+              <div class="flex flex-col items-center text-center group">
+                <span class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#4CAF50] mb-2.5 group-hover:scale-110 transition-transform font-light">water_drop</span>
+                <div class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
+                  75K<sup class="text-lg sm:text-xl font-normal text-slate-500 ml-0.5">+</sup>
+                </div>
+                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">Solar Pumps Deployed in Field</p>
+              </div>
+
+              <!-- Point 3 -->
+              <div class="flex flex-col items-center text-center group">
+                <span class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#034EA2] mb-2.5 group-hover:scale-110 transition-transform font-light">energy_savings_leaf</span>
+                <div class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
+                  136.7<span class="text-sm sm:text-base font-normal text-slate-500 ml-0.5">M</span>
+                </div>
+                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">kWh Clean Energy Generated</p>
+              </div>
+
+              <!-- Point 4 -->
+              <div class="flex flex-col items-center text-center group">
+                <span class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#4CAF50] mb-2.5 group-hover:scale-110 transition-transform font-light">public</span>
+                <div class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
+                  4<sup class="text-lg sm:text-xl font-normal text-slate-500 ml-0.5">+</sup>
+                </div>
+                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">Countries Supplied Globally</p>
+              </div>
+
+              <!-- Point 5 -->
+              <div class="col-span-2 sm:col-span-1 flex flex-col items-center text-center group">
+                <span class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#034EA2] mb-2.5 group-hover:scale-110 transition-transform font-light">verified</span>
+                <div class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
+                  16<sup class="text-lg sm:text-xl font-normal text-slate-500 ml-0.5">+</sup>
+                </div>
+                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">Years of Pune Manufacturing</p>
+              </div>
+            </div>
+
+            <!-- Subtle Credential Footnote -->
+            <p class="text-[10px] sm:text-[11px] text-slate-400 tracking-wide mb-8 sm:mb-10">
+              * ISO 9001:2015 Certified &bull; MNRE Approved Indigenous Manufacturer
+            </p>
+
+            <!-- Outline CTA Button (Sungrow Style) -->
+            <div class="flex justify-center">
+              <a class="inline-flex items-center justify-center px-8 py-3 rounded-lg border border-[#034EA2] text-[#034EA2] hover:bg-[#034EA2] hover:text-white font-display font-medium text-sm transition-all duration-200"
+                href="our-story.html">
+                Discover Who We Are
+              </a>
+            </div>
+          </div>
+        </div>
+        <div class="bg-[#f4faf6] p-6 sm:p-8 lg:p-12 rounded-3xl border border-emerald-100 shadow-sm">
+          <div class="text-center mb-10"><span
+              class="text-xs font-bold px-4 py-1.5 rounded-full inline-block mb-3 tracking-wide uppercase"
+              style="background-color: rgb(209, 228, 255); color: rgb(0, 56, 120);">Why Choose Us</span>
+            <div data-motion="fade-up">
+              <h3 class="text-2xl sm:text-3xl font-extrabold text-[#191c1e] tracking-tight">Trusted Solar Experts
+                Committed to Your <span class="text-[#16a34a]">Energy Future</span></h3>
+              <p
+                class="text-[#424752] text-center max-w-2xl mx-auto mt-2 text-xs sm:text-sm lg:text-base leading-relaxed">
+                Engineering Expertise. Reliable Products. Lasting Partnerships. We bring together product engineering,
+                manufacturing capabilities and application-focused support to deliver practical power solutions.</p>
+            </div>
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+              <div class="lg:col-span-4 flex flex-col gap-6">
+                <div
+                  class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 tilt-card motion-card transition-shadow relative flex items-start justify-between gap-4">
+                  <div class="flex-1"><span class="text-lg font-mono font-bold text-[#16a34a] block mb-1"
+                      style="color: rgb(124, 179, 66);">01</span>
+                    <h4 class="font-display font-bold text-sm sm:text-base text-[#0B192C] mb-2">Engineering &amp;
+                      Technical Expertise</h4>
+                    <p class="text-xs text-gray-600 leading-relaxed">Our engineering capabilities support the
+                      development and integration of solar pump controllers, inverters and power-electronics products
+                      for different applications.</p>
+                  </div>
+                  <div
+                    class="w-11 h-11 rounded-full bg-emerald-50 text-[#16a34a] border border-emerald-100 flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[22px]">groups</span>
+                  </div>
+                </div>
+                <div
+                  class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 tilt-card motion-card transition-shadow relative flex items-start justify-between gap-4">
+                  <div class="flex-1"><span class="text-lg font-mono font-bold text-[#16a34a] block mb-1"
+                      style="color: rgb(0, 86, 150);">02</span>
+                    <h4 class="font-display font-bold text-sm sm:text-base text-[#0B192C] mb-2">Diverse Product
+                      Portfolio</h4>
+                    <p class="text-xs text-gray-600 leading-relaxed">From solar pumping systems and controllers to
+                      inverters, UPS products and electrical drives, our portfolio addresses a wide range of energy and
+                      power requirements.</p>
+                  </div>
+                  <div
+                    class="w-11 h-11 rounded-full bg-emerald-50 text-[#16a34a] border border-emerald-100 flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[22px]">solar_power</span>
+                  </div>
+                </div>
+              </div>
+              <div class="lg:col-span-4">
+                <div
+                  class="rounded-2xl overflow-hidden shadow-lg border-2 border-white group relative h-[360px] sm:h-[420px]">
+                  <img decoding="async" alt="Solar pumping system installation and agricultural technician in field"
+                    class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 rounded-2xl"
+                    loading="lazy" src="images/solar-pump-field.webp">
+                  <div class="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent"></div>
+                </div>
+              </div>
+              <div class="lg:col-span-4 flex flex-col gap-6">
+                <div
+                  class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 tilt-card motion-card transition-shadow relative flex items-start justify-between gap-4">
+                  <div class="flex-1"><span class="text-lg font-mono font-bold text-[#16a34a] block mb-1"
+                      style="color: rgb(247, 148, 29);">03</span>
+                    <h4 class="font-display font-bold text-sm sm:text-base text-[#0B192C] mb-2">Project &amp;
+                      Application Experience</h4>
+                    <p class="text-xs text-gray-600 leading-relaxed">Our experience across agricultural solar pumping
+                      projects and other power applications helps us understand practical operating requirements and
+                      project needs.</p>
+                  </div>
+                  <div
+                    class="w-11 h-11 rounded-full bg-emerald-50 text-[#16a34a] border border-emerald-100 flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[22px]">shield</span>
+                  </div>
+                </div>
+                <div
+                  class="bg-white rounded-2xl p-6 shadow-sm border border-gray-100 tilt-card motion-card transition-shadow relative flex items-start justify-between gap-4">
+                  <div class="flex-1"><span class="text-lg font-mono font-bold text-[#16a34a] block mb-1"
+                      style="color: rgb(124, 179, 66);">04</span>
+                    <h4 class="font-display font-bold text-sm sm:text-base text-[#0B192C] mb-2">Customer-Focused Support
+                    </h4>
+                    <p class="text-xs text-gray-600 leading-relaxed">We focus on responsive assistance, product guidance
+                      and technical support to help customers throughout their product and application journey.</p>
+                  </div>
+                  <div
+                    class="w-11 h-11 rounded-full bg-emerald-50 text-[#16a34a] border border-emerald-100 flex items-center justify-center shrink-0">
+                    <span class="material-symbols-outlined text-[22px]">support_agent</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="text-center mt-8 pt-6 border-t border-emerald-200/60">
+              <p class="text-xs sm:text-sm lg:text-base font-bold tracking-wide text-[#034EA2] uppercase">ULTECH POWER —
+                Technology That Moves Progress Forward.</p>
+            </div>
+          </div>
+        </div>
+    </section>
+    <!-- 6. OUR PRODUCT VERTICALS (REDESIGNED BASED ON COMPETITOR REFERENCE) -->
+    <section class="w-full py-16 lg:py-24 bg-[#F8FAFC]" id="products">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+        <!-- Centered Header & Segmented Tab Switcher with Emblem -->
+        <div class="text-center max-w-4xl mx-auto mb-14">
+          <h2
+            class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[42px] text-[#0B192C] tracking-tight mb-7">
+            Engineered for Resilience: Clean Energy &amp; Power Solutions for Every Scale</h2>
+          <!-- Segmented Tab Switcher with Leaf/Sun Emblem Center -->
+          <div class="inline-flex flex-wrap justify-center items-center bg-white p-1.5 rounded-2xl sm:rounded-full border border-gray-200 shadow-sm gap-1.5 sm:gap-2 max-w-full">
+            <button type="button" aria-selected="true"
+              class="px-5 sm:px-7 py-2 sm:py-2.5 rounded-full font-display text-xs sm:text-sm font-bold transition-all duration-200 bg-[#4CAF50] text-white shadow-sm flex items-center gap-2 cursor-pointer"
+              id="tab-btn-application" onclick="switchCatalogView('application')" role="tab"><span
+                class="material-symbols-outlined text-[18px] text-white">solar_power</span><span>By
+                Application</span></button>
+            <div
+              class="w-7 h-7 rounded-full bg-emerald-50 text-[#16a34a] flex items-center justify-center shrink-0 border border-emerald-100">
+              <span class="material-symbols-outlined text-[16px]">eco</span>
+            </div><button type="button" aria-selected="false"
+              class="px-5 sm:px-7 py-2 sm:py-2.5 rounded-full font-display text-xs sm:text-sm font-semibold transition-all duration-200 text-on-surface-variant hover:text-[#003878] hover:bg-surface-dim flex items-center gap-2 cursor-pointer"
+              id="tab-btn-product" onclick="switchCatalogView('product')" role="tab"><span
+                class="material-symbols-outlined text-[18px] text-gray-500">precision_manufacturing</span><span>By
+                Product</span></button>
+          </div>
+        </div>
+        <!-- VIEW 1: BY APPLICATION (DEFAULT ACTIVE VIEW) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start" id="view-content-application">
+          <!-- Left Column: Copy, CTAs, Carousel Navigation -->
+          <div class="lg:col-span-4 flex flex-col justify-between h-full pr-0 lg:pr-4 py-2">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-[#4CAF50] block mb-2">
+                By Application
+              </span>
+              <h3
+                class="font-display font-extrabold text-2xl sm:text-3xl text-[#0B192C] tracking-tight leading-snug mb-4">
+                Custom engineered clean energy for farm &amp; industry
+              </h3>
+              <p class="text-sm sm:text-base text-on-surface-variant leading-relaxed mb-8">
+                Explore the full spectrum of solar power generation and power electronics with ULTECH POWER. From
+                concept to commissioning, our end-to-end solutions empower you to build reliable, high-yield energy
+                systems.
+              </p>
+              <!-- Dual Action Buttons -->
+              <div class="flex flex-wrap items-center gap-3 mb-10">
+                <a class="inline-flex items-center gap-2 font-display text-sm font-bold px-6 py-3 rounded-full bg-[#4CAF50] hover:bg-[#388E3C] text-white shadow-md shadow-[#4CAF50]/20 transition-all duration-200"
+                  href="#schemes">
+                  <span>View All Solutions&nbsp;</span>
+                  <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                </a>
+                <a class="inline-flex items-center gap-2 font-display text-sm font-bold px-6 py-3 rounded-full border-2 border-[#4CAF50] text-[#2E7D32] hover:bg-emerald-50 transition-all duration-200"
+                  href="#contact">
+                  <span>Get In Touch</span>
+                  <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <!-- Circular Carousel Arrows (Round Green Outline) -->
+            <div class="flex items-center gap-3 pt-4">
+              <button type="button" onclick="switchCatalogView('product')" aria-label="Switch to By Product view"
+                class="w-11 h-11 rounded-full border-2 border-[#4CAF50] text-[#2E7D32] hover:bg-[#4CAF50] hover:text-white flex items-center justify-center transition-all duration-200 cursor-pointer">
+                <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+              </button>
+              <button type="button" onclick="switchCatalogView('product')" aria-label="Switch to By Product view"
+                class="w-11 h-11 rounded-full border-2 border-[#4CAF50] text-[#2E7D32] hover:bg-[#4CAF50] hover:text-white flex items-center justify-center transition-all duration-200 cursor-pointer">
+                <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+              </button>
+            </div>
+          </div>
+          <!-- Right Column: 3 Clean Visual Cards in a Row -->
+          <div class="lg:col-span-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <!-- Card 1: Ground Mounted & Solar Pumps (Active / Mint Tint Card) -->
+              <div
+                class="bg-gradient-to-b from-[#F0FDF4] to-white rounded-2xl overflow-hidden border-2 border-emerald-400/40 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                  <div class="h-48 overflow-hidden relative"><img decoding="async" src="images/heavy-duty-solar-pump.webp"
+                      alt="Ground Mounted Solar Farm &amp; Solar Pumps"
+                      class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500"
+                      loading="lazy"></div>
+                  <div class="p-6">
+                    <h4 class="font-display font-bold text-lg sm:text-xl text-[#0B192C] mb-2 leading-tight">
+                      Ground Mounted &amp; Solar Pumps
+                    </h4>
+                    <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                      Large-scale, efficient solar power that maximises space and water yield.
+                    </p>
+                  </div>
+                </div>
+                <div class="p-6 pt-0">
+                  <a class="inline-flex items-center gap-1.5 font-display text-xs font-bold px-4 py-2 rounded-full bg-[#4CAF50] hover:bg-[#388E3C] text-white transition-colors duration-200"
+                    href="#schemes">
+                    <span>Know More</span>
+                    <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+              <!-- Card 2: Rooftop Solar -->
+              <div
+                class="bg-white rounded-2xl overflow-hidden border border-surface-variant shadow-sm tilt-card motion-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                  <div class="h-48 overflow-hidden relative"><img decoding="async" src="images/rooftop-ci-modern.webp"
+                      alt="Commercial &amp; Industrial Rooftop Solar"
+                      class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500"
+                      loading="lazy"></div>
+                  <div class="p-6">
+                    <h4 class="font-display font-bold text-lg sm:text-xl text-[#0B192C] mb-2 leading-tight">
+                      Rooftop Solar
+                    </h4>
+                    <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                      Make idle roof areas a smart source of clean and renewable industrial energy.
+                    </p>
+                  </div>
+                </div>
+                <div class="p-6 pt-0">
+                  <a class="inline-flex items-center gap-1.5 font-display text-xs font-bold px-4 py-2 rounded-full bg-[#4CAF50] hover:bg-[#388E3C] text-white transition-colors duration-200"
+                    href="#contact">
+                    <span>Know More</span>
+                    <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+              <!-- Card 3: Floating & Agri Solar -->
+              <div
+                class="bg-white rounded-2xl overflow-hidden border border-surface-variant shadow-sm tilt-card motion-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                  <div class="h-48 overflow-hidden relative"><img decoding="async" src="images/floating-solar-reservoir.webp"
+                      alt="Floating &amp; Agri Solar Installation"
+                      class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500"
+                      loading="lazy"></div>
+                  <div class="p-6">
+                    <h4 class="font-display font-bold text-lg sm:text-xl text-[#0B192C] mb-2 leading-tight">
+                      Floating &amp; Agri Solar
+                    </h4>
+                    <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                      Turn water bodies and canals into high-efficiency clean solar power generation.
+                    </p>
+                  </div>
+                </div>
+                <div class="p-6 pt-0">
+                  <a class="inline-flex items-center gap-1.5 font-display text-xs font-bold px-4 py-2 rounded-full bg-[#4CAF50] hover:bg-[#388E3C] text-white transition-colors duration-200"
+                    href="#contact">
+                    <span>Know More</span>
+                    <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+        <!-- VIEW 2: BY PRODUCT (MATCHING AUTHENTIC CATEGORIES) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start hidden" id="view-content-product">
+          <!-- Left Column: Copy, CTAs, Carousel Navigation -->
+          <div class="lg:col-span-4 flex flex-col justify-between h-full pr-0 lg:pr-4 py-2">
+            <div>
+              <span class="text-xs font-bold uppercase tracking-wider text-[#003878] block mb-2">
+                By Product Category
+              </span>
+              <h3
+                class="font-display font-extrabold text-2xl sm:text-3xl text-[#0B192C] tracking-tight leading-snug mb-4">
+                Engineered hardware &amp; high-precision electronics
+              </h3>
+              <p class="text-sm sm:text-base text-on-surface-variant leading-relaxed mb-8">
+                Fabricated and bench-tested at our Pune manufacturing unit. Our controllers, solar pumps, and distribution boards are designed specifically for rugged grid tolerance and harsh field environments.
+              </p>
+              <!-- Dual Action Buttons -->
+              <div class="flex flex-wrap items-center gap-3 mb-10">
+                <a class="inline-flex items-center gap-2 font-display text-sm font-bold px-6 py-3 rounded-full bg-[#4CAF50] hover:bg-[#388E3C] text-white shadow-md shadow-[#4CAF50]/20 transition-all duration-200"
+                  href="products.html"
+                  style="background-color: rgb(22, 163, 74); box-shadow: rgba(22, 163, 74, 0.35) 0px 4px 14px;">
+                  <span>View All Products</span>
+                  <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                </a>
+                <a class="inline-flex items-center gap-2 font-display text-sm font-bold px-6 py-3 rounded-full border-2 border-[#4CAF50] text-[#2E7D32] hover:bg-emerald-50 transition-all duration-200"
+                  href="products.html#get-in-touch" style="border-color: rgb(22, 163, 74); color: rgb(22, 163, 74);">
+                  <span>Request Specs</span>
+                  <span class="material-symbols-outlined text-[18px]">arrow_forward</span>
+                </a>
+              </div>
+            </div>
+            <!-- Circular Carousel Arrows (Round Green Outline) -->
+            <div class="flex items-center gap-3 pt-4">
+              <a href="products.html" aria-label="Previous product"
+                class="w-11 h-11 rounded-full border-2 border-[#4CAF50] text-[#2E7D32] hover:bg-[#4CAF50] hover:text-white flex items-center justify-center transition-all duration-200">
+                <span class="material-symbols-outlined text-[20px]">arrow_back</span>
+              </a>
+              <a href="products.html" aria-label="Next product"
+                class="w-11 h-11 rounded-full border-2 border-[#4CAF50] text-[#2E7D32] hover:bg-[#4CAF50] hover:text-white flex items-center justify-center transition-all duration-200">
+                <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+          <!-- Right Column: 3 Clean Visual Cards in a Row Matching Genuine Categories -->
+          <div class="lg:col-span-8">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+              <!-- Card 1: Solar Pump Controllers -->
+              <div
+                class="bg-gradient-to-b from-[#F0FDF4] to-white rounded-2xl overflow-hidden border-2 border-emerald-400/40 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                  <div class="h-48 overflow-hidden relative bg-slate-50 p-4 flex items-center justify-center border-b border-slate-100">
+                    <span class="absolute top-2.5 left-2.5 bg-emerald-100 text-[#16a34a] border border-emerald-200 text-[10px] font-bold px-2 py-0.5 rounded uppercase">Hybrid MPPT</span>
+                    <img decoding="async" alt="Solar Pump Card Based Controller Hybrid Provision"
+                      class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy" src="images/products/controller-card-2.webp">
+                  </div>
+                  <div class="p-6">
+                    <div class="text-[11px] font-bold text-[#034ea2] uppercase tracking-wider mb-1">Three Phase &bull; 1–10 HP</div>
+                    <h4 class="font-display font-bold text-lg sm:text-xl text-[#0B192C] mb-2 leading-tight group-hover:text-[#4CAF50] transition-colors">
+                      Solar Pump Controllers
+                    </h4>
+                    <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                      Card-based MPPT controllers with dual solar DC + grid/generator hybrid provision and dry-run safety.
+                    </p>
+                  </div>
+                </div>
+                <div class="p-6 pt-0">
+                  <a class="inline-flex items-center gap-1.5 font-display text-xs font-bold px-4 py-2 rounded-full bg-[#4CAF50] hover:bg-[#388E3C] text-white transition-colors duration-200 shadow-sm"
+                    href="solar-pump-controllers.html" style="background-color: rgb(22, 163, 74); color: rgb(255, 255, 255);">
+                    <span>Know More</span>
+                    <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Card 2: Solar Pumps & Pump Sets -->
+              <div
+                class="bg-white rounded-2xl overflow-hidden border border-surface-variant shadow-sm tilt-card motion-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                  <div class="h-48 overflow-hidden relative bg-slate-50 p-4 flex items-center justify-center border-b border-slate-100">
+                    <span class="absolute top-2.5 left-2.5 bg-blue-100 text-[#034ea2] border border-blue-200 text-[10px] font-bold px-2 py-0.5 rounded uppercase">100% SS-304</span>
+                    <img decoding="async" alt="DC Solar Submersible and Surface Pump Sets"
+                      class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy" src="images/products/pump-3hp-submersible-ss.webp">
+                  </div>
+                  <div class="p-6">
+                    <div class="text-[11px] font-bold text-[#034ea2] uppercase tracking-wider mb-1">2 HP &bull; 3 HP &bull; 5 HP</div>
+                    <h4 class="font-display font-bold text-lg sm:text-xl text-[#0B192C] mb-2 leading-tight group-hover:text-[#4CAF50] transition-colors">
+                      Solar Pumps &amp; Pump Sets
+                    </h4>
+                    <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                      Submersible and surface DC solar water pump complete sets crafted from 100% stainless steel.
+                    </p>
+                  </div>
+                </div>
+                <div class="p-6 pt-0">
+                  <a class="inline-flex items-center gap-1.5 font-display text-xs font-bold px-4 py-2 rounded-full bg-[#4CAF50] hover:bg-[#388E3C] text-white transition-colors duration-200 shadow-sm"
+                    href="solar-pumps.html" style="background-color: rgb(22, 163, 74); color: rgb(255, 255, 255);">
+                    <span>Know More</span>
+                    <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Card 3: Distribution Boards (ACDB / DCDB) -->
+              <div
+                class="bg-white rounded-2xl overflow-hidden border border-surface-variant shadow-sm tilt-card motion-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
+                <div>
+                  <div class="h-48 overflow-hidden relative bg-slate-50 p-4 flex items-center justify-center border-b border-slate-100">
+                    <span class="absolute top-2.5 left-2.5 bg-amber-100 text-amber-800 border border-amber-200 text-[10px] font-bold px-2 py-0.5 rounded uppercase">IP65 Rated</span>
+                    <img decoding="async" alt="Solar ACDB and DCDB Distribution Boards"
+                      class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy" src="images/products/dcdb-2.webp">
+                  </div>
+                  <div class="p-6">
+                    <div class="text-[11px] font-bold text-[#034ea2] uppercase tracking-wider mb-1">ACDB 1000V &bull; DCDB 240V</div>
+                    <h4 class="font-display font-bold text-lg sm:text-xl text-[#0B192C] mb-2 leading-tight group-hover:text-[#4CAF50] transition-colors">
+                      Distribution Boards
+                    </h4>
+                    <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
+                      Solar ACDB (1000V/52A/RCCB) and DCDB with Type-II SPD, high-voltage fuses, and IP65 weatherproof casing.
+                    </p>
+                  </div>
+                </div>
+                <div class="p-6 pt-0">
+                  <a class="inline-flex items-center gap-1.5 font-display text-xs font-bold px-4 py-2 rounded-full bg-[#4CAF50] hover:bg-[#388E3C] text-white transition-colors duration-200 shadow-sm"
+                    href="distribution-boards.html" style="background-color: rgb(22, 163, 74); color: rgb(255, 255, 255);">
+                    <span>Know More</span>
+                    <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 7. GOVERNMENT SCHEMES & SUBSIDIES (HIGH CONVERSION) -->
+    <section class="w-full py-16 lg:py-24 bg-surface" id="our-solutions">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="mb-8 sm:mb-12 lg:mb-16">
+          <div class="flex items-center gap-2 mb-2 sm:mb-3"><span
+              class="w-5 h-0.5 inline-block bg-[#16a34a]"></span><span
+              class="text-xs font-bold uppercase tracking-widest text-[#16a34a]">OUR SOLUTIONS</span></div>
+          <div data-motion="fade-up">
+            <h2
+              class="font-display font-extrabold text-2xl sm:text-4xl lg:text-[46px] text-[#102B50] tracking-tight leading-tight">
+              End-to-End Solar Execution</h2>
+          </div>
+        </div>
+        <div class="flex flex-col lg:grid lg:grid-cols-12 gap-8 lg:gap-12 items-stretch">
+          <div class="lg:col-span-6 flex flex-col justify-between order-1">
+            <div class="flex flex-col space-y-3" id="solutions-accordion-list">
+              <!-- Item 01: Rooftop Solar (Active by default) -->
+              <div
+                class="solution-item group rounded-xl border border-gray-200/80 bg-white shadow-sm overflow-hidden transition-all duration-200 cursor-pointer"
+                data-solution="01" data-img-src="images/rooftop-ci-modern.webp" data-badge="Commercial &amp; Industrial"
+                data-title="Rooftop Solar"
+                data-desc="Transform industrial, commercial, and institutional rooftops into high-yield, captive clean power assets with zero land footprint, net metering integration, and rapid payback."
+                onclick="selectSolution('01')">
+                <div
+                  class="solution-header flex items-center gap-4 sm:gap-5 py-4 px-4 sm:px-5 select-none hover:bg-gray-50/80 transition-colors">
+                  <span class="text-xs sm:text-sm font-mono font-bold tracking-wider shrink-0 text-[#4CAF50]">01</span>
+                  <span class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Rooftop
+                    Solar</span>
+                  <span
+                    class="material-symbols-outlined solution-chevron text-[20px] ml-auto transition-transform duration-200 text-gray-400">expand_more</span>
+                </div>
+                <div class="solution-body px-4 sm:px-5 pb-5 pt-1 border-t border-gray-100 hidden">
+                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-4">Transform industrial,
+                    commercial, and institutional rooftops into high-yield, captive clean power assets with zero land
+                    footprint, net metering integration, and rapid payback.</p>
+                  <div class="lg:hidden rounded-xl overflow-hidden mb-3 h-48 sm:h-64 relative">
+                    <img decoding="async" alt="Commercial and Industrial Rooftop Solar PV Installation"
+                      class="w-full h-full object-cover" loading="lazy" src="images/rooftop-ci-modern.webp">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 02: Ground-Mounted -->
+              <div
+                class="solution-item group rounded-xl border border-gray-200/80 bg-white shadow-sm overflow-hidden transition-all duration-200 cursor-pointer"
+                data-solution="02" data-img-src="images/solar-farm.webp" data-badge="Megawatt &amp; Agrivoltaic"
+                data-title="Ground-Mounted Solar"
+                data-desc="Utilize your barren or open industrial land to capture the sun at utility scale with robust heavy-duty pile foundations, high-efficiency tracking, and seamless grid export."
+                onclick="selectSolution('02')">
+                <div
+                  class="solution-header flex items-center gap-4 sm:gap-5 py-4 px-4 sm:px-5 select-none hover:bg-gray-50/80 transition-colors">
+                  <span class="text-xs sm:text-sm font-mono font-bold tracking-wider shrink-0 text-[#4CAF50]">02</span>
+                  <span
+                    class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Ground-Mounted</span>
+                  <span
+                    class="material-symbols-outlined solution-chevron text-[20px] ml-auto transition-transform duration-200 text-gray-400">expand_more</span>
+                </div>
+                <div class="solution-body px-4 sm:px-5 pb-5 pt-1 border-t border-gray-100 hidden">
+                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-4">Utilize your barren or
+                    open industrial land to capture the sun at utility scale with robust heavy-duty pile foundations,
+                    high-efficiency tracking, and seamless grid export.</p>
+                  <div class="lg:hidden rounded-xl overflow-hidden mb-3 h-48 sm:h-64 relative">
+                    <img decoding="async" alt="Ground Mounted Utility Scale Solar Farm" class="w-full h-full object-cover" loading="lazy"
+                      src="images/solar-farm.webp">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 03: Floating Solar -->
+              <div
+                class="solution-item group rounded-xl border border-gray-200/80 bg-white shadow-sm overflow-hidden transition-all duration-200 cursor-pointer border-l-4 border-l-[#034EA2]"
+                data-solution="03" data-img-src="images/floating-solar-reservoir.webp"
+                data-badge="Canal &amp; Reservoir PV" data-title="Floating Solar"
+                data-desc="Convert water reservoirs, agricultural ponds, and industrial irrigation canals into energy generation hubs while conserving water evaporation and improving panel efficiency via natural cooling."
+                onclick="selectSolution('03')">
+                <div
+                  class="solution-header flex items-center gap-4 sm:gap-5 py-4 px-4 sm:px-5 select-none hover:bg-gray-50/80 transition-colors">
+                  <span class="text-xs sm:text-sm font-mono font-bold tracking-wider shrink-0 text-[#034EA2]">03</span>
+                  <span class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Floating
+                    Solar</span>
+                  <span
+                    class="material-symbols-outlined solution-chevron text-[20px] ml-auto transition-transform duration-200 rotate-180 text-[#034EA2]">expand_more</span>
+                </div>
+                <div class="solution-body px-4 sm:px-5 pb-5 pt-1 border-t border-gray-100 block">
+                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-4">Convert water
+                    reservoirs, agricultural ponds, and industrial irrigation canals into energy generation hubs while
+                    conserving water evaporation and improving panel efficiency via natural cooling.</p>
+                  <div class="lg:hidden rounded-xl overflow-hidden mb-3 h-48 sm:h-64 relative">
+                    <img decoding="async" alt="Floating Solar PV Installation on Reservoir" class="w-full h-full object-cover"
+                      loading="lazy" src="images/floating-solar-reservoir.webp">
+                  </div>
+                </div>
+              </div>
+
+              <!-- Item 04: Solar Carport -->
+              <div
+                class="solution-item group rounded-xl border border-gray-200/80 bg-white shadow-sm overflow-hidden transition-all duration-200 cursor-pointer"
+                data-solution="04" data-img-src="images/solar-carport.webp" data-badge="Architectural &amp; EV Ready"
+                data-title="Solar Carport"
+                data-desc="Dual-benefit elevated PV canopies providing weather protection and vehicle shade while generating clean commercial power and integrating smart EV charging stations."
+                onclick="selectSolution('04')">
+                <div
+                  class="solution-header flex items-center gap-4 sm:gap-5 py-4 px-4 sm:px-5 select-none hover:bg-gray-50/80 transition-colors">
+                  <span class="text-xs sm:text-sm font-mono font-bold tracking-wider shrink-0 text-[#4CAF50]">04</span>
+                  <span class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Solar
+                    Carport</span>
+                  <span
+                    class="material-symbols-outlined solution-chevron text-[20px] ml-auto transition-transform duration-200 text-gray-400">expand_more</span>
+                </div>
+                <div class="solution-body px-4 sm:px-5 pb-5 pt-1 border-t border-gray-100 hidden">
+                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-4">Dual-benefit elevated
+                    PV canopies providing weather protection and vehicle shade while generating clean commercial power
+                    and integrating smart EV charging stations.</p>
+                  <div class="lg:hidden rounded-xl overflow-hidden mb-3 h-48 sm:h-64 relative">
+                    <img decoding="async" alt="Solar Carport Canopy with Integrated EV Chargers" class="w-full h-full object-cover"
+                      loading="lazy" src="images/solar-carport.webp">
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div class="pt-6 sm:pt-8 mt-2"><a
+                class="inline-flex items-center gap-2 font-display text-sm font-bold text-[#034EA2] hover:text-[#003878] transition-colors py-2 px-1 rounded group"
+                href="#contact"><span>View All Projects</span><span
+                  class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span></a>
+            </div>
+          </div>
+          <div class="lg:col-span-6 order-2 w-full flex">
+            <div
+              class="relative w-full h-80 sm:h-96 lg:h-full min-h-[320px] lg:min-h-[460px] rounded-2xl shadow-xl overflow-hidden group bg-slate-card">
+              <img decoding="async" id="solution-preview-img" src="images/floating-solar-reservoir.webp"
+                alt="Floating Solar PV Installation on Reservoir" class="w-full h-full object-cover rounded-2xl"
+                loading="lazy">
+              <div
+                class="absolute inset-0 bg-gradient-to-t from-[#0B192C]/90 via-[#0B192C]/30 to-transparent pointer-events-none rounded-2xl">
+              </div>
+              <div
+                class="absolute bottom-4 sm:bottom-6 left-4 sm:left-6 right-4 sm:right-6 z-10 flex flex-col justify-end gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <div class="flex items-center gap-2">
+                    <span class="text-[11px] font-mono uppercase tracking-wider text-emerald-400 font-bold block"
+                      id="solution-preview-number">Solution 01</span>
+                    <span class="text-white/40">•</span>
+                    <span
+                      class="text-[10px] sm:text-[11px] font-bold uppercase tracking-wider text-[#91f78e] bg-white/10 px-2 py-0.5 rounded backdrop-blur-md"
+                      id="solution-preview-badge">Commercial &amp; Industrial</span>
+                  </div>
+                  <span
+                    class="inline-flex items-center gap-1.5 text-[10px] sm:text-xs font-semibold uppercase tracking-wider text-white bg-white/20 backdrop-blur-md px-2.5 py-1 rounded-full border border-white/30 shrink-0"><span
+                      class="w-2 h-2 rounded-full bg-[#4CAF50] animate-pulse"></span>Active View</span>
+                </div>
+                <h3
+                  class="font-display font-bold text-xl sm:text-2xl text-white tracking-wide drop-shadow-md leading-tight"
+                  id="solution-preview-title">Floating Solar</h3>
+
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 8. TECHNOLOGY ADVANTAGE (DARK NAVY SECTION) -->
+    <section class="w-full py-16 lg:py-24 bg-dark-navy text-white relative overflow-hidden">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+        <div class="text-center max-w-3xl mx-auto mb-16">
+          <span class="text-xs font-bold uppercase tracking-wider text-solar-amber block mb-2"
+            style="color: rgb(247, 148, 29);">
+            Engineered Without Compromise
+          </span>
+          <h2 class="font-display font-extrabold text-2xl sm:text-4xl text-white tracking-tight mb-4">
+            The Ultech Power Engineering Advantage
+          </h2>
+          <p class="text-sm sm:text-base text-white/80 leading-relaxed">
+            Every controller, pump, and inverter is built for demanding field conditions, backed by heavy thermal
+            reserves and intelligent digital control.
+          </p>
+        </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <!-- Block 1 -->
+          <div
+            class="bg-slate-card/70 border border-white/10 rounded-2xl p-7 hover:border-emerald-400/50 transition-all duration-300 group">
+            <div
+              class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-[28px]">cell_tower</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-2.5">Smart IoT Integration</h3>
+            <p class="text-xs sm:text-sm text-white/70 leading-relaxed">
+              Inbuilt 4G/2G RMS telemetry for live pump status, flow rate tracking, remote start/stop, and immediate
+              dry-run alarm notifications via Android app.
+            </p>
+          </div>
+          <!-- Block 2 -->
+          <div
+            class="bg-slate-card/70 border border-white/10 rounded-2xl p-7 hover:border-solar-amber/50 transition-all duration-300 group">
+            <div
+              class="w-12 h-12 rounded-xl bg-amber-500/10 text-solar-amber flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-[28px]">tune</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-2.5">Advanced MPPT Tracking</h3>
+            <p class="text-xs sm:text-sm text-white/70 leading-relaxed">
+              Patented maximum power tracking yielding 99.2% dynamic efficiency. Ensures pump operation starts at weak
+              dawn light and runs late into twilight.
+            </p>
+          </div>
+          <!-- Block 3 -->
+          <div
+            class="bg-slate-card/70 border border-white/10 rounded-2xl p-7 hover:border-emerald-400/50 transition-all duration-300 group">
+            <div
+              class="w-12 h-12 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-[28px]">shield</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-2.5">Stringent QA &amp; Testing</h3>
+            <p class="text-xs sm:text-sm text-white/70 leading-relaxed">
+              IP65 ingress sealed aluminum die-cast housings, 6 kV lightning surge protection, and climate chamber
+              burn-in tests at up to 60°C ambient temperatures.
+            </p>
+          </div>
+          <!-- Block 4 -->
+          <div
+            class="bg-slate-card/70 border border-white/10 rounded-2xl p-7 hover:border-solar-amber/50 transition-all duration-300 group">
+            <div
+              class="w-12 h-12 rounded-xl bg-amber-500/10 text-solar-amber flex items-center justify-center mb-5 group-hover:scale-110 transition-transform">
+              <span class="material-symbols-outlined text-[28px]">support_agent</span>
+            </div>
+            <h3 class="font-display font-bold text-lg text-white mb-2.5">Pan-India Service Network</h3>
+            <p class="text-xs sm:text-sm text-white/70 leading-relaxed">
+              Dedicated field service technicians stationed across agricultural hubs in Maharashtra, Gujarat, MP, and
+              Karnataka for swift 48-hour turnarounds.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- 9. IMPACT & SCALE COUNTERS -->
+
+    <!-- 8B. TESTIMONIALS & PROJECT GALLERY SECTION -->
+
+    <section class="w-full py-16 lg:py-24 bg-gray-50/80 border-t border-gray-200/70 relative select-none"
+      id="testimonials-gallery">
+      <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8"><!-- TESTIMONIALS SUBSECTION -->
+        <div class="mb-16" id="testimonials-editorial-root">
+          <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex flex-col items-center text-center mb-10">
+              <div
+                class="inline-flex items-center justify-center rounded-full border border-gray-200 bg-white/80 px-5 py-1.5 text-xs font-semibold uppercase tracking-wider text-gray-700 shadow-sm">
+                Testimonials</div>
+              <h2 class="text-3xl md:text-5xl font-extrabold text-[#0B192C] tracking-tight text-center mt-4">Trusted by
+                farmers and leaders</h2>
+              <p class="text-gray-500 font-medium text-base md:text-xl text-center mt-2 mb-2 max-w-3xl">across
+                agricultural heartlands and renewable energy sectors</p>
+            </div>
+            <div
+              class="grid grid-cols-2 sm:grid-cols-4 lg:grid-cols-7 gap-3 md:gap-4 items-center justify-center mb-14 overflow-hidden py-2">
+              <div class="h-56 sm:h-64 lg:h-72 rounded-2xl md:rounded-3xl overflow-hidden shadow-sm group">
+                <img decoding="async" src="images/solar-pump-field.webp" alt="Indian Farmer in farmland"
+                  class="w-full h-full object-cover rounded-2xl md:rounded-3xl group-hover:scale-105 transition-transform duration-300"
+                  loading="lazy">
+              </div>
+              <div class="h-56 sm:h-64 lg:h-72 rounded-2xl md:rounded-3xl overflow-hidden shadow-sm group">
+                <img decoding="async" src="images/heavy-duty-solar-pump.webp" alt="Agricultural Solar Water Pumping System"
+                  class="w-full h-full object-cover rounded-2xl md:rounded-3xl group-hover:scale-105 transition-transform duration-300"
+                  loading="lazy">
+              </div>
+              <div class="h-64 sm:h-72 lg:h-80 rounded-2xl md:rounded-3xl overflow-hidden shadow-sm group">
+                <img decoding="async" src="images/solar-farm.webp" alt="Expansive Solar Panel Array Farm"
+                  class="w-full h-full object-cover rounded-2xl md:rounded-3xl group-hover:scale-105 transition-transform duration-300"
+                  loading="lazy">
+              </div>
+              <div
+                class="h-72 sm:h-80 lg:h-96 border-2 border-emerald-400/40 shadow-lg rounded-2xl md:rounded-3xl overflow-hidden shadow-sm group">
+                <img decoding="async" src="images/pune-manufacturing-facility.webp" alt="Ultech Power Precision Manufacturing Facility"
+                  class="w-full h-full object-cover rounded-2xl md:rounded-3xl group-hover:scale-105 transition-transform duration-300"
+                  loading="lazy">
+              </div>
+              <div class="h-64 sm:h-72 lg:h-80 rounded-2xl md:rounded-3xl overflow-hidden shadow-sm group">
+                <img decoding="async" src="images/solar-engineering.webp" alt="Solar Electrical Junction Panels and Breakers"
+                  class="w-full h-full object-cover rounded-2xl md:rounded-3xl group-hover:scale-105 transition-transform duration-300"
+                  loading="lazy">
+              </div>
+              <div class="h-56 sm:h-64 lg:h-72 rounded-2xl md:rounded-3xl overflow-hidden shadow-sm group">
+                <img decoding="async" src="images/rooftop-ci-modern.webp" alt="Commercial Rooftop Solar Energy"
+                  class="w-full h-full object-cover rounded-2xl md:rounded-3xl group-hover:scale-105 transition-transform duration-300"
+                  loading="lazy">
+              </div>
+              <div class="h-56 sm:h-64 lg:h-72 rounded-2xl md:rounded-3xl overflow-hidden shadow-sm group">
+                <img decoding="async" src="images/floating-solar-reservoir.webp" alt="Floating Solar Reservoir Deployment"
+                  class="w-full h-full object-cover rounded-2xl md:rounded-3xl group-hover:scale-105 transition-transform duration-300"
+                  loading="lazy">
+              </div>
+            </div>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6 lg:gap-8">
+              <div
+                class="bg-white rounded-2xl p-6 sm:p-7 shadow-sm border border-gray-100 flex flex-col justify-between hover:shadow-md transition-shadow">
+                <div class="mb-6">
+                  <div class="flex items-center text-amber-400 text-sm mb-3 gap-1" style="color: rgb(247, 148, 29);">
+                    <span class="material-symbols-outlined text-[18px]">star</span><span
+                      class="material-symbols-outlined text-[18px]">star</span><span
+                      class="material-symbols-outlined text-[18px]">star</span><span
+                      class="material-symbols-outlined text-[18px]">star</span><span
+                      class="material-symbols-outlined text-[18px]">star</span>
+                  </div>
+                  <p class="text-sm text-gray-700 leading-relaxed font-normal">“ULTECH POWER makes solar water pumping
+                    effortless and dependable. Our yields increased significantly and we eliminated diesel pump bills
+                    entirely.”</p>
+                </div>
+                <div class="flex items-center pt-4 border-t border-gray-100"><img decoding="async" alt="Shankar Patil"
+                    class="w-12 h-12 rounded-full object-cover mr-3.5 border border-gray-200 shrink-0" loading="lazy"
+                    src="images/avatar-1.png">
+                  <div class="flex flex-col"><span class="font-display font-bold text-sm text-[#0B192C]">Shankar
+                      Patil</span><span class="text-xs text-gray-500 font-medium">Farmer &amp; Co-op Leader</span><span
+                      class="text-[11px] text-[#16a34a] font-medium">Satara, Maharashtra</span></div>
+                </div>
+              </div>
+              <div
+                class="bg-white rounded-2xl p-6 sm:p-7 shadow-sm border border-gray-100 flex flex-col justify-between hover:shadow-md transition-shadow">
+                <div class="mb-6">
+                  <div class="flex items-center text-amber-400 text-sm mb-3 gap-1" style="color: rgb(247, 148, 29);">
+                    <span class="material-symbols-outlined text-[18px]">star</span><span
+                      class="material-symbols-outlined text-[18px]">star</span><span
+                      class="material-symbols-outlined text-[18px]">star</span><span
+                      class="material-symbols-outlined text-[18px]">star</span><span
+                      class="material-symbols-outlined text-[18px]">star</span>
+                  </div>
+                  <p class="text-sm text-gray-700 leading-relaxed font-normal">“Their MPPT controllers and inverters
+                    deliver consistent performance even in erratic grid conditions. Outstanding technical support and
+                    robust Pune engineering.”</p>
+                </div>
+                <div class="flex items-center pt-4 border-t border-gray-100"><img decoding="async" alt="Rohit Deshmukh"
+                    class="w-12 h-12 rounded-full object-cover mr-3.5 border border-gray-200 shrink-0" loading="lazy"
+                    src="images/avatar-2.png">
+                  <div class="flex flex-col"><span class="font-display font-bold text-sm text-[#0B192C]">Rohit
+                      Deshmukh</span><span class="text-xs text-gray-500 font-medium">Renewable Project EPC
+                      Partner</span><span class="text-[11px] text-[#034EA2] font-medium">Pune, Maharashtra</span></div>
+                </div>
+              </div>
+              <div
+                class="bg-white rounded-2xl p-6 sm:p-7 shadow-sm border border-gray-100 flex flex-col justify-between hover:shadow-md transition-shadow">
+                <div class="mb-6">
+                  <div class="flex items-center text-amber-400 text-sm mb-3 gap-1" style="color: rgb(247, 148, 29);">
+                    <span class="material-symbols-outlined text-[18px]">star</span><span
+                      class="material-symbols-outlined text-[18px]">star</span><span
+                      class="material-symbols-outlined text-[18px]">star</span><span
+                      class="material-symbols-outlined text-[18px]">star</span><span
+                      class="material-symbols-outlined text-[18px]">star</span>
+                  </div>
+                  <p class="text-sm text-gray-700 leading-relaxed font-normal">“The solar pump installation runs
+                    smoothly from dawn to dusk. Zero maintenance hassles and prompt local service make ULTECH our most
+                    trusted partner.”</p>
+                </div>
+                <div class="flex items-center pt-4 border-t border-gray-100"><img decoding="async" alt="Vijay More"
+                    class="w-12 h-12 rounded-full object-cover mr-3.5 border border-gray-200 shrink-0" loading="lazy"
+                    src="images/avatar-3.png">
+                  <div class="flex flex-col"><span class="font-display font-bold text-sm text-[#0B192C]">Vijay
+                      More</span><span class="text-xs text-gray-500 font-medium">Progressive Agronomist</span><span
+                      class="text-[11px] text-[#16a34a] font-medium">Solapur, Maharashtra</span></div>
+                </div>
+              </div>
+            </div>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-6 mt-10 pt-2">
+              <div class="flex items-center gap-3"><button type="button" aria-label="Previous review"
+                  class="w-11 h-11 rounded-full border border-gray-200 bg-white hover:bg-emerald-50 hover:border-emerald-200 text-[#102B50] hover:text-[#4CAF50] shadow-sm flex items-center justify-center transition-all duration-200 cursor-pointer group"><span
+                    class="material-symbols-outlined text-[20px] group-hover:-translate-x-0.5 transition-transform">arrow_back</span></button>
+                <div class="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white border border-gray-200 shadow-sm">
+                  <button type="button" aria-label="Slide 1"
+                    class="w-7 h-2 rounded-full bg-[#4CAF50] transition-all cursor-pointer"
+                    style="background-color: rgb(22, 163, 74);"></button><button type="button" aria-label="Slide 2"
+                    class="w-2 h-2 rounded-full bg-gray-300 hover:bg-gray-400 transition-all cursor-pointer"></button><button
+                    type="button" aria-label="Slide 3"
+                    class="w-2 h-2 rounded-full bg-gray-300 hover:bg-gray-400 transition-all cursor-pointer"></button>
+                </div><button type="button" aria-label="Next review"
+                  class="w-11 h-11 rounded-full border border-gray-200 bg-white hover:bg-emerald-50 hover:border-emerald-200 text-[#102B50] hover:text-[#4CAF50] shadow-sm flex items-center justify-center transition-all duration-200 cursor-pointer group"><span
+                    class="material-symbols-outlined text-[20px] group-hover:translate-x-0.5 transition-transform">arrow_forward</span></button>
+              </div>
+            </div>
+          </div>
+        </div><!-- PROJECT GALLERY SUBSECTION -->
+      </div>
+    </section>
+  </main>
+  </main>
+  <!-- CONTACT & ENQUIRY SECTION -->
+  <section
+    class="relative w-full overflow-hidden bg-gradient-to-r from-[#f4f8fd] via-[#ebf3fc] to-[#e4eef9] pt-16 pb-24 lg:pt-20 lg:pb-32"
+    id="get-in-touch">
+    <div class="absolute inset-0 z-0 pointer-events-none overflow-hidden">
+      <img decoding="async" loading="lazy" src="images/solar-farm.webp" alt="Solar Farm Landscape"
+        class="w-full h-full object-cover object-right lg:object-center opacity-25 select-none">
+      <div class="absolute inset-0 bg-gradient-to-r from-[#f7f9fc] via-[#f7f9fc]/90 to-transparent lg:w-3/5"></div>
+      <div class="absolute inset-0 bg-gradient-to-t from-[#f7f9fc] via-transparent to-[#f7f9fc]/60"></div>
+      <div
+        class="absolute bottom-0 left-0 right-0 h-14 bg-gradient-to-r from-[#003878] via-[#006e1c] to-[#16a34a] opacity-90 transform -skew-y-1 origin-bottom-right">
+      </div>
+    </div>
+
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
+        <!-- Contact Info -->
+        <div class="lg:col-span-5 flex flex-col justify-center pr-0 lg:pr-6">
+          <div class="w-12 h-1.5 bg-[#16a34a] rounded-full mb-4"></div>
+          <h2
+            class="font-display font-extrabold text-4xl sm:text-5xl lg:text-[54px] tracking-tight leading-none mb-4 text-[#003878]">
+            Get In <span class="text-[#16a34a]">Touch</span>
+          </h2>
+          <p class="text-sm sm:text-base text-gray-600 leading-relaxed max-w-md mb-8">
+            Have a solar pumping, rooftop, or power electronics requirement? Connect with our Pune engineering team for
+            immediate technical consultation and customized sizing.
+          </p>
+          <div class="space-y-4">
+            <div class="flex items-center gap-4 pb-4 border-b border-gray-200/70">
+              <div
+                class="w-12 h-12 rounded-xl bg-emerald-50 text-[#16a34a] flex items-center justify-center shrink-0 border border-emerald-100/60 shadow-sm">
+                <span class="material-symbols-outlined text-[24px]">call</span>
+              </div>
+              <div>
+                <div class="font-display font-bold text-base text-[#102B50]">Call Us Toll-Free</div>
+                <a href="tel:18001201999"
+                  class="text-sm text-gray-700 font-semibold hover:text-[#003878] transition-colors">1800-120-1999 / +91
+                  20 1234 5678</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-4 pb-4 border-b border-gray-200/70">
+              <div
+                class="w-12 h-12 rounded-xl bg-emerald-50 text-[#16a34a] flex items-center justify-center shrink-0 border border-emerald-100/60 shadow-sm">
+                <span class="material-symbols-outlined text-[24px]">mail</span>
+              </div>
+              <div>
+                <div class="font-display font-bold text-base text-[#102B50]">Email Us</div>
+                <a href="mailto:sales@ultechpower.com"
+                  class="text-sm text-gray-700 font-semibold hover:text-[#003878] transition-colors">sales@ultechpower.com</a>
+              </div>
+            </div>
+            <div class="flex items-center gap-4">
+              <div
+                class="w-12 h-12 rounded-xl bg-emerald-50 text-[#16a34a] flex items-center justify-center shrink-0 border border-emerald-100/60 shadow-sm">
+                <span class="material-symbols-outlined text-[24px]">location_on</span>
+              </div>
+              <div>
+                <div class="font-display font-bold text-base text-[#102B50]">Head Office &amp; Works</div>
+                <div class="text-sm text-gray-700 font-semibold">MIDC Industrial Area, Bhosari / Chakan, Pune,
+                  Maharashtra 411026</div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Contact Form with Interactive Feedback -->
+        <div class="lg:col-span-7 flex justify-start lg:justify-center">
+          <div
+            class="bg-white rounded-3xl shadow-2xl p-6 sm:p-9 border border-gray-100 w-full max-w-[620px] backdrop-blur-md">
+            <form class="space-y-4" onsubmit="handleFormSubmit(event)" >
+    <!-- Honeypot anti-spam field: hidden from real users, bots fill it and get rejected -->
+    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none !important" aria-hidden="true">
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Name <span
+                      class="text-[#034EA2]">*</span></label>
+                  <input
+                    class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] focus:ring-2 focus:ring-[#034EA2]/20 focus:ring-2 focus:ring-[#034EA2]/20 text-gray-700 placeholder-gray-400 transition-colors"
+                    placeholder="Enter your full name" required type="text" autocomplete="name" autocomplete="name" autocomplete="name" autocomplete="name">
+                </div>
+                <div>
+                  <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Email <span
+                      class="text-[#034EA2]">*</span></label>
+                  <input
+                    class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] focus:ring-2 focus:ring-[#034EA2]/20 focus:ring-2 focus:ring-[#034EA2]/20 text-gray-700 placeholder-gray-400 transition-colors"
+                    placeholder="Enter your email" required type="email" autocomplete="email">
+                </div>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Contact Number <span
+                      class="text-[#034EA2]">*</span></label>
+                  <input
+                    class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] focus:ring-2 focus:ring-[#034EA2]/20 focus:ring-2 focus:ring-[#034EA2]/20 text-gray-700 placeholder-gray-400 transition-colors"
+                    placeholder="Enter mobile number" required type="tel" autocomplete="tel">
+                </div>
+                <div>
+                  <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Pincode / Location</label>
+                  <input
+                    class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] focus:ring-2 focus:ring-[#034EA2]/20 focus:ring-2 focus:ring-[#034EA2]/20 text-gray-700 placeholder-gray-400 transition-colors"
+                    placeholder="Enter 6-digit pincode" type="text">
+                </div>
+              </div>
+              <div>
+                <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Enquiry About</label>
+                <div class="relative">
+                  <select
+                    class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] focus:ring-2 focus:ring-[#034EA2]/20 focus:ring-2 focus:ring-[#034EA2]/20 text-gray-700 bg-white cursor-pointer appearance-none transition-colors">
+                    <option value="">Select an option</option>
+                    <option value="solar-pumps">Solar Water Pumps &amp; Sets (1HP - 10HP+)</option>
+                    <option value="pump-controllers">Solar Pump Controllers &amp; VFDs</option>
+                    <option value="rooftop-solar">Commercial &amp; Industrial Rooftop Solar</option>
+                    <option value="energy-storage">Battery Energy Storage Systems (BESS)</option>
+                    <option value="kusum-subsidy">PM-KUSUM Subsidy Guidance</option>
+                    <option value="dealership">Dealership &amp; Distribution Inquiries</option>
+                    <option value="other">Other Engineering Requirements</option>
+                  </select>
+                  <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-[#16a34a]">
+                    <span class="material-symbols-outlined text-[20px]">expand_more</span>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Details of Enquiry</label>
+                <textarea
+                  class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] focus:ring-2 focus:ring-[#034EA2]/20 focus:ring-2 focus:ring-[#034EA2]/20 text-gray-700 placeholder-gray-400 transition-colors resize-none"
+                  placeholder="Provide details like pump HP, water depth, rooftop area, or farm acreage..."
+                  rows="3"></textarea>
+              </div>
+              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+                <label class="flex items-center gap-2 cursor-pointer select-none">
+                  <input class="w-4 h-4 rounded text-[#22c55e] focus:ring-[#22c55e] border-gray-300" type="checkbox"
+                    required>
+                  <span class="text-xs text-gray-600">I agree to the <a
+                      class="text-[#22c55e] hover:underline font-semibold" href="#">Privacy Policy</a></span>
+                </label>
+                <button
+                  class="font-display font-bold text-sm text-white px-7 py-3 rounded-full bg-[#16a34a] hover:bg-[#15803d] shadow-lg shadow-emerald-600/30 transition-all duration-200 flex items-center justify-center gap-2 group shrink-0"
+                  type="submit">
+                  <span>Send Enquiry</span>
+                  <span
+                    class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+                </button>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- MAIN FOOTER -->
+  <!-- MAIN FOOTER -->
+<footer class="w-full bg-[#0B131F] text-white border-t border-white/10" id="contact">
+  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12">
+    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-12">
+      
+      <!-- Column 1: Brand & Registration -->
+      <div class="space-y-4">
+        <div class="flex items-center gap-3">
+          <div class="w-10 h-10 rounded-lg bg-white p-1 flex items-center justify-center shrink-0 shadow-sm">
+            <img decoding="async" loading="lazy" src="images/logo.webp" alt="Ultech Power Limited" class="w-full h-full object-contain">
+          </div>
+          <span class="font-display font-extrabold text-lg text-white">
+            <span class="text-[#acc7ff]">ULTECH</span> <span class="text-[#7cb342]">POWER</span> <span class="text-xs font-semibold text-gray-400">LIMITED</span>
+          </span>
+        </div>
+        <p class="text-xs text-white/60 leading-relaxed">
+          Ultimate Technology for a Sustainable Tomorrow. Indigenous manufacturer of high-reliability solar pumping systems, VFD drives, and power conversion electronics.
+        </p>
+        <div class="pt-2 text-[11px] font-mono text-white/70 space-y-1.5 border-t border-white/10">
+          <div><strong class="text-white/90">CIN:</strong> U40106DL2021PLC384210</div>
+          <div><strong class="text-white/90">GSTIN:</strong> 07AABCU9603R1ZM</div>
+          <div><strong class="text-white/90">HQ:</strong> Pune, Maharashtra, India</div>
+        </div>
+      </div>
+
+      <!-- Column 2: Quick Links -->
+      <div>
+        <h4 class="font-display font-bold text-xs uppercase tracking-wider text-[#F59E0B] mb-4">Quick Links</h4>
+        <ul class="space-y-2 text-xs text-white/70">
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="index.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Home</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5 font-semibold text-emerald-300" href="products.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Products &amp; Equipment</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="solutions.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Solutions Overview</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="solar-agriculture-pump.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Solar Agricultural Pumps</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="rooftop-solar.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Rooftop Solar Solutions</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="energy-storage.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Energy Storage (BESS)</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="industrial-power.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Industrial Power Solutions</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="remote-monitoring.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Remote Monitoring (RMS)</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="vision-mission.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Vision &amp; Mission</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="awards-certificates.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Awards &amp; Certificates</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="life-at-ultech.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Life at Ultech</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="careers.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Careers at Ultech</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="blog.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Blog &amp; Insights</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="gallery.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Image Gallery</a></li>
+          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="contact.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Contact Us</a></li>
+        </ul>
+      </div>
+
+      <!-- Column 3: Contact Information -->
+      <div>
+        <h4 class="font-display font-bold text-xs uppercase tracking-wider text-[#F59E0B] mb-4">Pune Works &amp; Contact</h4>
+        <div class="space-y-3 text-xs text-white/70">
+          <div class="flex items-start gap-2">
+            <span class="material-symbols-outlined text-[#F59E0B] text-[16px] shrink-0 mt-0.5">location_on</span>
+            <span>Ultech Precision Power Labs, Industrial MIDC Zone, Bhosari / Chakan, Pune, Maharashtra 411026</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#F59E0B] text-[16px] shrink-0">call</span>
+            <span>Toll-Free: 1800-120-1999 / +91-20-1234-5678</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#F59E0B] text-[16px] shrink-0">mail</span>
+            <span>sales@ultechpower.com</span>
+          </div>
+          <div class="flex items-center gap-2">
+            <span class="material-symbols-outlined text-[#F59E0B] text-[16px] shrink-0">build</span>
+            <span>service@ultechpower.com</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Column 4: Map & Facility Hours -->
+      <div>
+        <h4 class="font-display font-bold text-xs uppercase tracking-wider text-[#F59E0B] mb-4">Head Office &amp; Works</h4>
+        <p class="text-xs text-white/70 mb-3 leading-relaxed">Industrial MIDC Zone, Bhosari / Chakan, Pune, Maharashtra 411026</p>
+        <div class="relative rounded-xl overflow-hidden border border-white/15 bg-slate-card/70 shadow-lg group mb-3">
+          <div class="h-40 w-full relative overflow-hidden bg-[#1E293B]">
+            <iframe class="w-full h-full border-0 filter invert contrast-125 opacity-80 group-hover:opacity-100 transition-opacity duration-300 pointer-events-auto" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d60492.68065095365!2d73.81643447545892!3d18.63229765870954!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2b8613144a1eb%3A0xb695e0c5d57b2b0!2sMIDC%20Bhosari%2C%20Pimpri-Chinchwad%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1709124000000!5m2!1sen!2sin" title="Ultech Power Head Office Location"></iframe>
+            <div class="absolute top-2 left-2 z-10 bg-[#0B192C]/90 backdrop-blur-md px-2.5 py-1 rounded text-[10px] font-semibold text-white/90 border border-white/10 flex items-center gap-1.5 shadow-sm pointer-events-none">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+              <span>Bhosari MIDC, Pune</span>
+            </div>
+          </div>
+          <div class="p-3 bg-[#0B131F]/90 border-t border-white/10 flex items-center justify-between gap-2">
+            <a class="inline-flex items-center gap-1.5 text-xs font-bold text-[#F59E0B] hover:text-white transition-colors" href="https://maps.google.com/?q=MIDC+Bhosari+Pune+Maharashtra" rel="noopener noreferrer" target="_blank">
+              <span>Get Directions</span>
+              <span class="material-symbols-outlined text-[16px]">near_me</span>
+            </a>
+            <a class="text-[11px] text-white/60 hover:text-white transition-colors flex items-center gap-1" href="https://maps.google.com/?q=MIDC+Bhosari+Pune+Maharashtra" rel="noopener noreferrer" target="_blank">
+              <span>Open Maps</span>
+              <span class="material-symbols-outlined text-[13px]">open_in_new</span>
+            </a>
+          </div>
+        </div>
+        <div class="flex items-center gap-2 text-white/60 text-xs">
+          <span class="material-symbols-outlined text-[18px] text-emerald-400">verified</span>
+          <span class="text-[11px]">Facility Open: Mon - Sat (9 AM - 6 PM)</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Bar -->
+    <div class="pt-8 border-t border-white/10 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-white/60">
+      <div>© 2026 Ultech Power Limited. All Rights Reserved.</div>
+      <div class="flex items-center gap-6">
+        <a class="hover:text-white transition-colors" href="#">Privacy Policy</a>
+        <a class="hover:text-white transition-colors" href="#">Terms &amp; Conditions</a>
+        <a class="hover:text-white transition-colors" href="sitemap.xml">Sitemap</a>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- Floating Back to Top Button -->
+<button id="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})" class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-[#003878] hover:bg-[#034ea2] text-white shadow-xl flex items-center justify-center transition-all opacity-0 pointer-events-none hover:scale-110 active:scale-95" aria-label="Back to top">
+  <span class="material-symbols-outlined text-[24px]">arrow_upward</span>
+</button>
+
+<!-- Toast Notification Container -->
+<div id="toast-notification" class="fixed top-24 right-6 z-50 transform translate-x-full opacity-0 transition-all duration-300 bg-emerald-900 text-white px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 border border-emerald-500/40">
+  <div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0">
+    <span class="material-symbols-outlined text-[20px]">check</span>
+  </div>
+  <div>
+    <div class="font-bold text-sm" id="toast-title">Enquiry Received!</div>
+    <div class="text-xs text-emerald-200" id="toast-desc">Our Pune engineering team will reach out within 24 hours.</div>
+  </div>
+</div>
+
+  <!-- Floating Back to Top Button -->
+  <button id="back-to-top-btn" onclick="window.scrollTo({top: 0, behavior: 'smooth'})"
+    class="fixed bottom-6 right-6 z-40 w-12 h-12 rounded-full bg-[#003878] hover:bg-[#034ea2] text-white shadow-xl flex items-center justify-center transition-all opacity-0 pointer-events-none hover:scale-110 active:scale-95"
+    aria-label="Back to top">
+    <span class="material-symbols-outlined text-[24px]">arrow_upward</span>
+  </button>
+
+  <!-- Toast Notification Container -->
+  <div id="toast-notification"
+    class="fixed top-24 right-6 z-50 transform translate-x-full opacity-0 transition-all duration-300 bg-emerald-900 text-white px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 border border-emerald-500/40">
+    <div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0">
+      <span class="material-symbols-outlined text-[20px]">check</span>
+    </div>
+    <div>
+      <div class="font-bold text-sm" id="toast-title">Enquiry Received!</div>
+      <div class="text-xs text-emerald-200" id="toast-desc">Our Pune engineering team will reach out within 24 hours.
+      </div>
+    </div>
+  </div>
+
+  <script>
+    // 1. Mega Menu Tab Switcher (By Product vs By Application)
+    function setMegaMenuTab(type) {
+      const tabProd = document.getElementById('mega-tab-by-product');
+      const tabApp = document.getElementById('mega-tab-by-application');
+      const contentProd = document.getElementById('mega-content-product');
+      const contentApp = document.getElementById('mega-content-application');
+      if (!tabProd || !tabApp || !contentProd || !contentApp) return;
+
+      if (type === 'product') {
+        tabProd.className = 'px-5 py-2 rounded-md font-display text-xs font-bold transition-all duration-200 bg-[#4CAF50] text-white shadow-sm flex items-center gap-1.5 cursor-pointer';
+        tabApp.className = 'px-5 py-2 rounded-md font-display text-xs font-semibold transition-all duration-200 text-gray-600 hover:text-[#034EA2] hover:bg-gray-100 flex items-center gap-1.5 cursor-pointer';
+        contentProd.classList.remove('hidden');
+        contentApp.classList.add('hidden');
+      } else {
+        tabApp.className = 'px-5 py-2 rounded-md font-display text-xs font-bold transition-all duration-200 bg-[#4CAF50] text-white shadow-sm flex items-center gap-1.5 cursor-pointer';
+        tabProd.className = 'px-5 py-2 rounded-md font-display text-xs font-semibold transition-all duration-200 text-gray-600 hover:text-[#034EA2] hover:bg-gray-100 flex items-center gap-1.5 cursor-pointer';
+        contentApp.classList.remove('hidden');
+        contentProd.classList.add('hidden');
+      }
+    }
+
+    // 2. Mobile Slide-in Drawer Toggle
+    function toggleMobileMenu(show) {
+      const drawer = document.getElementById('mobile-menu-drawer');
+      if (!drawer) return;
+      if (show) {
+        drawer.classList.remove('hidden');
+        document.body.style.overflow = 'hidden';
+      } else {
+        drawer.classList.add('hidden');
+        document.body.style.overflow = '';
+      }
+    }
+
+    // 3. Form Submit with Toast Feedback
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      form.reset();
+      showToast("Enquiry Received!", "Our Pune engineering team will connect with you within 24 hours.");
+    }
+
+    function showToast(title, desc) {
+      const toast = document.getElementById('toast-notification');
+      const titleEl = document.getElementById('toast-title');
+      const descEl = document.getElementById('toast-desc');
+      if (!toast) return;
+      if (title && titleEl) titleEl.textContent = title;
+      if (desc && descEl) descEl.textContent = desc;
+
+      toast.classList.remove('translate-x-full', 'opacity-0');
+      toast.classList.add('translate-x-0', 'opacity-100');
+
+      setTimeout(() => {
+        toast.classList.remove('translate-x-0', 'opacity-100');
+        toast.classList.add('translate-x-full', 'opacity-0');
+      }, 4500);
+    }
+
+    // 4. Back to Top Button Visibility
+    window.addEventListener('scroll', () => {
+      const btn = document.getElementById('back-to-top-btn');
+      if (!btn) return;
+      if (window.scrollY > 400) {
+        btn.classList.remove('opacity-0', 'pointer-events-none');
+        btn.classList.add('opacity-100');
+      } else {
+        btn.classList.remove('opacity-100');
+        btn.classList.add('opacity-0', 'pointer-events-none');
+      }
+    });
+
+    // 5. Global Escape key handler
+    document.addEventListener('keydown', (e) => {
+      if (e.key === 'Escape') {
+        toggleMobileMenu(false);
+        if (typeof closeLeaderBio === 'function') closeLeaderBio();
+      }
+    });
+  </script>
+  <!-- Interactive Scripts for Mega Menu, Search Modal & Mobile Drawer & Hero Slideshow -->
+  <script>
+    // Ultech Hero Slider Data & Controls
+    const heroSlideData = [
+      {
+        eyebrow: "ULTECH POWER SOLUTIONS",
+        title: "Powering India's<br>Solar Future",
+        products: "Smart Solar Pumps • High-Precision Controllers • Turnkey PM-KUSUM Systems",
+        ctaText: "EXPLORE PRODUCTS",
+        ctaLink: "products.html",
+        showContent: true,
+        showCapacityBtn: true
+      },
+      {
+        eyebrow: "OUR PRODUCT RANGE",
+        title: "End-to-End<br>Solar Solutions",
+        products: "Solar Pump Controllers • Submersible Pumpsets • Solar Inverters • ACDB &amp; DCDB • PM-KUSUM",
+        ctaText: "EXPLORE PRODUCTS",
+        ctaLink: "products.html",
+        showContent: true,
+        showCapacityBtn: false
+      },
+      {
+        eyebrow: "",
+        title: "",
+        products: "",
+        ctaText: "EXPLORE PRODUCTS",
+        ctaLink: "products.html",
+        showContent: false,
+        showCapacityBtn: false
+      }
+    ];
+
+    let currentHeroSlide = 0;
+    let heroTimer = null;
+    let isHeroPlaying = true;
+    let isHeroMuted = true;
+    const slideDuration = 6000;
+
+    function updateHeroSlides(index) {
+      currentHeroSlide = index;
+      const slides = document.querySelectorAll('[data-hero-slide]');
+      const textContainer = document.getElementById('hero-text-content');
+      const eyebrowElem = document.getElementById('hero-slide-eyebrow');
+      const titleElem = document.getElementById('hero-slide-title');
+      const productsElem = document.getElementById('hero-slide-products');
+      const capacityCtaElem = document.getElementById('hero-capacity-cta');
+      const ctaElem = document.getElementById('hero-slide-cta');
+      const ctaTextElem = document.getElementById('hero-slide-cta-text');
+      const barFills = document.querySelectorAll('.hero-bar-fill');
+
+      // Update slide crossfade & Ken-Burns classes
+      slides.forEach((slide, idx) => {
+        if (idx === index) {
+          slide.classList.remove('inactive');
+          slide.classList.add('active');
+        } else {
+          slide.classList.remove('active');
+          slide.classList.add('inactive');
+        }
+      });
+
+      // Update content & visibility (Slide 1 has Our Capacity + Explore Products; Slides 2 & 3 have Explore Products only)
+      const data = heroSlideData[index];
+      if (data) {
+        if (!data.showContent) {
+          if (textContainer) {
+            textContainer.classList.add('hidden');
+          }
+        } else {
+          if (textContainer) {
+            textContainer.classList.remove('hidden');
+          }
+          if (eyebrowElem) eyebrowElem.textContent = data.eyebrow;
+          if (titleElem) titleElem.innerHTML = data.title;
+          if (productsElem) productsElem.innerHTML = data.products;
+        }
+        if (capacityCtaElem) {
+          capacityCtaElem.style.display = data.showCapacityBtn ? 'inline-flex' : 'none';
+        }
+        if (ctaTextElem && data.ctaText) ctaTextElem.textContent = data.ctaText;
+        if (ctaElem && data.ctaLink) ctaElem.href = data.ctaLink;
+      }
+
+      // Sync Slide 1 video playback and mute state
+      const heroVideo = document.getElementById('hero-slide-video');
+      if (heroVideo) {
+        heroVideo.muted = isHeroMuted;
+        if (index === 0) {
+          try { heroVideo.currentTime = 0; } catch (e) {}
+          if (isHeroPlaying) {
+            heroVideo.play().catch(() => {});
+          }
+        } else {
+          heroVideo.pause();
+        }
+      }
+
+      // Update horizontal segment progress bars
+      barFills.forEach((fill, idx) => {
+        if (idx === index) {
+          fill.style.width = '100%';
+        } else if (idx < index) {
+          fill.style.width = '100%';
+        } else {
+          fill.style.width = '0%';
+        }
+      });
+    }
+
+    function toggleHeroSound() {
+      isHeroMuted = !isHeroMuted;
+      const icon = document.getElementById('hero-sound-icon');
+      const text = document.getElementById('hero-sound-text');
+      const heroVideo = document.getElementById('hero-slide-video');
+      if (!isHeroMuted) {
+        if (icon) icon.textContent = 'volume_up';
+        if (text) text.textContent = 'MUTE';
+        if (heroVideo) {
+          heroVideo.muted = false;
+          heroVideo.volume = 1;
+          if (currentHeroSlide === 0 && isHeroPlaying) {
+            heroVideo.play().catch(() => {});
+          }
+        }
+      } else {
+        if (icon) icon.textContent = 'volume_off';
+        if (text) text.textContent = 'UNMUTE';
+        if (heroVideo) {
+          heroVideo.muted = true;
+        }
+      }
+    }
+
+    function startHeroTimer() {
+      clearInterval(heroTimer);
+      if (!isHeroPlaying) return;
+      heroTimer = setInterval(() => {
+        let nextIndex = (currentHeroSlide + 1) % heroSlideData.length;
+        updateHeroSlides(nextIndex);
+      }, slideDuration);
+    }
+
+    function goToHeroSlide(index) {
+      updateHeroSlides(index);
+      startHeroTimer();
+    }
+
+    function nextHeroSlide() {
+      let nextIndex = (currentHeroSlide + 1) % heroSlideData.length;
+      goToHeroSlide(nextIndex);
+    }
+
+    function prevHeroSlide() {
+      let prevIndex = (currentHeroSlide - 1 + heroSlideData.length) % heroSlideData.length;
+      goToHeroSlide(prevIndex);
+    }
+
+    function toggleHeroAutoplay() {
+      isHeroPlaying = !isHeroPlaying;
+      const icon = document.getElementById('hero-pause-icon');
+      const text = document.getElementById('hero-pause-text');
+      const heroVideo = document.getElementById('hero-slide-video');
+      if (isHeroPlaying) {
+        if (icon) icon.textContent = 'pause';
+        if (text) text.textContent = 'PAUSE SLIDES';
+        if (heroVideo && currentHeroSlide === 0) {
+          heroVideo.play().catch(() => {});
+        }
+        startHeroTimer();
+      } else {
+        if (icon) icon.textContent = 'play_arrow';
+        if (text) text.textContent = 'PLAY SLIDES';
+        if (heroVideo) {
+          heroVideo.pause();
+        }
+        clearInterval(heroTimer);
+      }
+    }
+
+    // Initialize Hero on DOM load
+    document.addEventListener('DOMContentLoaded', () => {
+      updateHeroSlides(0);
+      startHeroTimer();
+
+      // Swipe support for touch devices
+      let touchStartX = 0;
+      let touchEndX = 0;
+      const heroSection = document.getElementById('hero-slider-section');
+      if (heroSection) {
+        heroSection.addEventListener('touchstart', e => {
+          touchStartX = e.changedTouches[0].screenX;
+        }, { passive: true });
+        heroSection.addEventListener('touchend', e => {
+          touchEndX = e.changedTouches[0].screenX;
+          if (touchStartX - touchEndX > 50) {
+            nextHeroSlide();
+          } else if (touchEndX - touchStartX > 50) {
+            prevHeroSlide();
+          }
+        }, { passive: true });
+      }
+
+      // Keyboard arrow keys (Left / Right)
+      window.addEventListener('keydown', e => {
+        if (e.target.tagName === 'INPUT' || e.target.tagName === 'TEXTAREA') return;
+        if (e.key === 'ArrowLeft') prevHeroSlide();
+        if (e.key === 'ArrowRight') nextHeroSlide();
+      });
+    });
+  </script>
+
+
+
+
+  <script>
+    function activateSolutionItem(id) {
+      var items = document.querySelectorAll('#solutions-accordion-list .solution-item');
+      var targetItem = document.querySelector('#solutions-accordion-list .solution-item[data-solution="' + id + '"]');
+      if (!targetItem) return;
+
+      // 1 & 2. Get img url from data-img-src or inner img
+      var imgSrc = targetItem.getAttribute('data-img-src');
+      if (!imgSrc) {
+        var innerImg = targetItem.querySelector('.solution-body img');
+        if (innerImg) imgSrc = innerImg.src;
+      }
+
+      // 3. Update preview img
+      var previewImg = document.getElementById('solution-preview-img');
+      if (previewImg && imgSrc) {
+        previewImg.src = imgSrc;
+      }
+
+      // 4. Update preview titles and tags
+      var titleElem = targetItem.querySelector('.solution-title');
+      var previewTitle = document.getElementById('solution-preview-title');
+      if (titleElem && previewTitle) {
+        previewTitle.textContent = titleElem.textContent.trim();
+      }
+      var previewSubtitle = document.getElementById('solution-preview-subtitle');
+      if (previewSubtitle) {
+        previewSubtitle.textContent = 'Solution ' + id;
+      }
+      var previewTag = document.getElementById('solution-preview-tag');
+      if (previewTag) {
+        previewTag.innerHTML = '<span class="w-2 h-2 rounded-full bg-[#4CAF50] animate-pulse"></span>Active View';
+      }
+
+      // 5 & 6. Open clicked item body, close other items bodies, update borders and rotate chevrons
+      items.forEach(function (item) {
+        var body = item.querySelector('.solution-body');
+        var chevron = item.querySelector('.solution-chevron');
+        var numberBadge = item.querySelector('.solution-header span:first-child');
+
+        if (item === targetItem) {
+          if (body) {
+            body.classList.remove('hidden');
+            body.classList.add('block');
+          }
+          item.classList.add('border-l-4', 'border-l-[#034EA2]');
+          if (chevron) {
+            chevron.classList.add('rotate-180', 'text-[#034EA2]');
+            chevron.classList.remove('text-gray-400');
+          }
+          if (numberBadge) {
+            numberBadge.classList.add('text-[#034EA2]');
+            numberBadge.classList.remove('text-[#4CAF50]');
+          }
+        } else {
+          if (body) {
+            body.classList.remove('block');
+            body.classList.add('hidden');
+          }
+          item.classList.remove('border-l-4', 'border-l-[#034EA2]');
+          if (chevron) {
+            chevron.classList.remove('rotate-180', 'text-[#034EA2]');
+            chevron.classList.add('text-gray-400');
+          }
+          if (numberBadge) {
+            numberBadge.classList.remove('text-[#034EA2]');
+            numberBadge.classList.add('text-[#4CAF50]');
+          }
+        }
+      });
+    }
+  </script>
+
+
+
+
+
+
+
+
+
+
+
+  <script>window.selectSolution = function (id) { if (typeof activateSolutionItem === 'function') { activateSolutionItem(id); } };</script>
+
+
+
+
+
+
+
+
+
+
+
+  <script>
+    (function () {
+      const container = document.getElementById('kinetic-manifesto-container') || document.getElementById('about');
+      const textEl = document.getElementById('kinetic-manifesto-text');
+      const vLine = document.getElementById('sungrow-vertical-line');
+      if (!container || !textEl) return;
+
+      // Split paragraph into word-wrapped character spans for Sungrow-style smooth sweep
+      const rawText = textEl.textContent.replace(/\s+/g, ' ').trim();
+      textEl.textContent = '';
+      const charSpans = [];
+      const words = rawText.split(' ');
+      words.forEach((word, wIdx) => {
+        const wordWrap = document.createElement('span');
+        wordWrap.className = 'inline-block whitespace-nowrap';
+        for (let i = 0; i < word.length; i++) {
+          const ch = document.createElement('span');
+          ch.className = 'char-reveal';
+          ch.textContent = word[i];
+          wordWrap.appendChild(ch);
+          charSpans.push(ch);
+        }
+        textEl.appendChild(wordWrap);
+        if (wIdx < words.length - 1) {
+          textEl.appendChild(document.createTextNode(' '));
+        }
+      });
+
+      let rafPending = false;
+      function updateScroll() {
+        rafPending = false;
+        const rect = container.getBoundingClientRect();
+        const windowHeight = window.innerHeight || document.documentElement.clientHeight;
+
+        // Vertical line grows early as section enters viewport
+        const lineStart = windowHeight * 0.92;
+        const lineEnd = windowHeight * 0.45;
+        const lineProgress = Math.min(Math.max((lineStart - rect.top) / (lineStart - lineEnd), 0.15), 1);
+        if (vLine) {
+          vLine.style.transform = 'scaleY(' + lineProgress.toFixed(3) + ')';
+        }
+
+        // Character-by-character scroll reveal across the manifesto paragraph
+        const textRect = textEl.getBoundingClientRect();
+        const start = windowHeight * 0.88;
+        const end = windowHeight * 0.25;
+        const progress = Math.min(Math.max((start - textRect.top) / (start - end), 0), 1);
+        const activeCount = Math.floor(progress * charSpans.length);
+
+        for (let i = 0; i < charSpans.length; i++) {
+          if (i < activeCount && progress > 0.02) {
+            charSpans[i].classList.add('revealed');
+          } else {
+            charSpans[i].classList.remove('revealed');
+          }
+        }
+      }
+
+      function onScroll() {
+        if (!rafPending) {
+          rafPending = true;
+          requestAnimationFrame(updateScroll);
+        }
+      }
+
+      window.addEventListener('scroll', onScroll, { passive: true });
+      window.addEventListener('resize', onScroll, { passive: true });
+      updateScroll();
+    })();
+  </script>
+
+  <script>
+    function switchCatalogView(view) {
+      const btnApp = document.getElementById('tab-btn-application');
+      const btnProd = document.getElementById('tab-btn-product');
+      const viewApp = document.getElementById('view-content-application');
+      const viewProd = document.getElementById('view-content-product');
+      if (!btnApp || !btnProd || !viewApp || !viewProd) return;
+
+      const activeBtnClass = 'px-5 sm:px-7 py-2 sm:py-2.5 rounded-full font-display text-xs sm:text-sm font-bold transition-all duration-200 bg-[#4CAF50] text-white shadow-sm flex items-center gap-2 cursor-pointer';
+      const inactiveBtnClass = 'px-5 sm:px-7 py-2 sm:py-2.5 rounded-full font-display text-xs sm:text-sm font-semibold transition-all duration-200 text-on-surface-variant hover:text-[#003878] hover:bg-surface-dim flex items-center gap-2 cursor-pointer';
+
+      const appIcon = btnApp.querySelector('.material-symbols-outlined');
+      const prodIcon = btnProd.querySelector('.material-symbols-outlined');
+
+      if (view === 'product') {
+        btnProd.className = activeBtnClass;
+        btnProd.setAttribute('aria-selected', 'true');
+        btnApp.className = inactiveBtnClass;
+        btnApp.setAttribute('aria-selected', 'false');
+        if (prodIcon) { prodIcon.classList.remove('text-gray-500'); prodIcon.classList.add('text-white'); }
+        if (appIcon) { appIcon.classList.remove('text-white'); appIcon.classList.add('text-gray-500'); }
+        viewApp.classList.add('hidden');
+        viewProd.classList.remove('hidden');
+      } else {
+        btnApp.className = activeBtnClass;
+        btnApp.setAttribute('aria-selected', 'true');
+        btnProd.className = inactiveBtnClass;
+        btnProd.setAttribute('aria-selected', 'false');
+        if (appIcon) { appIcon.classList.remove('text-gray-500'); appIcon.classList.add('text-white'); }
+        if (prodIcon) { prodIcon.classList.remove('text-white'); prodIcon.classList.add('text-gray-500'); }
+        viewProd.classList.add('hidden');
+        viewApp.classList.remove('hidden');
+      }
+    }
+  </script>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+</body>
+
+</html>

@@ -1,0 +1,16 @@
+# robots.txt — Ultech Power Limited
+# https://www.ultechpower.com
+# Generated: Phase 1 Website Audit Implementation
+
+User-agent: *
+# Allow all public pages
+Allow: /
+
+# Block internal build scripts and reference folders
+Disallow: /Assets/
+Disallow: /Redme/
+Disallow: /*.py$
+Disallow: /scratch/
+
+# Sitemap location
+Sitemap: https://www.ultechpower.com/sitemap.xml

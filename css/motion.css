@@ -1,0 +1,200 @@
+/* ==============================================================================
+   ULTECH POWER - MOTION GRAPHICS & DYNAMIC UI STYLESHEET
+   High-performance, hardware-accelerated micro-interactions and animations
+   ============================================================================== */
+
+/* --- 1. Ambient Solar Glow & Light Beams --- */
+@keyframes ambient-drift {
+  0%, 100% {
+    transform: translate(0, 0) scale(1);
+    opacity: 0.35;
+  }
+  50% {
+    transform: translate(30px, -20px) scale(1.15);
+    opacity: 0.65;
+  }
+}
+
+@keyframes solar-pulse {
+  0%, 100% {
+    transform: scale(1);
+    filter: drop-shadow(0 0 15px rgba(76, 175, 80, 0.4));
+  }
+  50% {
+    transform: scale(1.04);
+    filter: drop-shadow(0 0 30px rgba(76, 175, 80, 0.8));
+  }
+}
+
+@keyframes orbit-float-1 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-10px) rotate(2deg); }
+}
+
+@keyframes orbit-float-2 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(12px) rotate(-2deg); }
+}
+
+@keyframes orbit-float-3 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(-8px) rotate(-1.5deg); }
+}
+
+@keyframes orbit-float-4 {
+  0%, 100% { transform: translateY(0px) rotate(0deg); }
+  50% { transform: translateY(10px) rotate(2deg); }
+}
+
+.motion-orbit-1 { animation: orbit-float-1 6s ease-in-out infinite; }
+.motion-orbit-2 { animation: orbit-float-2 7s ease-in-out infinite 1s; }
+.motion-orbit-3 { animation: orbit-float-3 6.5s ease-in-out infinite 2s; }
+.motion-orbit-4 { animation: orbit-float-4 7.5s ease-in-out infinite 0.5s; }
+
+/* --- 2. Button Shimmer & Micro-Glaze --- */
+@keyframes button-shimmer {
+  0% { transform: translateX(-150%) skewX(-20deg); }
+  100% { transform: translateX(250%) skewX(-20deg); }
+}
+
+.btn-shimmer-wrap {
+  position: relative;
+  overflow: hidden;
+}
+
+.btn-shimmer-wrap::after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 40%;
+  height: 100%;
+  background: linear-gradient(
+    90deg,
+    transparent 0%,
+    rgba(255, 255, 255, 0.35) 50%,
+    transparent 100%
+  );
+  transform: translateX(-150%) skewX(-20deg);
+  pointer-events: none;
+}
+
+.btn-shimmer-wrap:hover::after {
+  animation: button-shimmer 1.1s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+/* --- 3. Electrical Energy & Water Flow Stream --- */
+@keyframes electric-dash {
+  0% { stroke-dashoffset: 100; }
+  100% { stroke-dashoffset: 0; }
+}
+
+@keyframes flow-gradient {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.energy-line-flow {
+  background: linear-gradient(90deg, #4CAF50, #034EA2, #91F78E, #4CAF50);
+  background-size: 300% 300%;
+  animation: flow-gradient 4s ease infinite;
+}
+
+/* --- 4. Sonar Radar Pulse (India Map & Works) --- */
+@keyframes sonar-wave {
+  0% {
+    transform: scale(0.6);
+    opacity: 0.9;
+  }
+  100% {
+    transform: scale(3.2);
+    opacity: 0;
+  }
+}
+
+.sonar-circle-1 {
+  animation: sonar-wave 2.8s cubic-bezier(0.215, 0.61, 0.355, 1) infinite;
+}
+.sonar-circle-2 {
+  animation: sonar-wave 2.8s cubic-bezier(0.215, 0.61, 0.355, 1) infinite 0.9s;
+}
+.sonar-circle-3 {
+  animation: sonar-wave 2.8s cubic-bezier(0.215, 0.61, 0.355, 1) infinite 1.8s;
+}
+
+/* --- 5. Interactive Card Lift & Hover Physics --- */
+.motion-card {
+  transition: transform 0.35s cubic-bezier(0.16, 1, 0.3, 1), box-shadow 0.35s cubic-bezier(0.16, 1, 0.3, 1), border-color 0.35s ease;
+  will-change: transform, box-shadow;
+}
+
+.motion-card:hover {
+  transform: translateY(-6px) scale(1.015);
+  box-shadow: 0 20px 30px -10px rgba(16, 43, 80, 0.12), 0 8px 12px -6px rgba(16, 43, 80, 0.08);
+}
+
+.motion-card-dark:hover {
+  transform: translateY(-6px) scale(1.015);
+  box-shadow: 0 20px 35px -8px rgba(76, 175, 80, 0.2), 0 0 20px rgba(3, 78, 162, 0.3);
+  border-color: rgba(76, 175, 80, 0.6) !important;
+}
+
+/* --- 6. Scroll Reveal Animations --- */
+[data-motion] {
+  opacity: 0;
+  transition-property: opacity, transform;
+  transition-duration: 0.85s;
+  transition-timing-function: cubic-bezier(0.16, 1, 0.3, 1);
+  will-change: opacity, transform;
+}
+
+[data-motion="fade-up"] {
+  transform: translate3d(0, 36px, 0);
+}
+
+[data-motion="fade-down"] {
+  transform: translate3d(0, -36px, 0);
+}
+
+[data-motion="fade-left"] {
+  transform: translate3d(36px, 0, 0);
+}
+
+[data-motion="fade-right"] {
+  transform: translate3d(-36px, 0, 0);
+}
+
+[data-motion="zoom-in"] {
+  transform: scale(0.92);
+}
+
+[data-motion].motion-visible {
+  opacity: 1;
+  transform: translate3d(0, 0, 0) scale(1);
+}
+
+/* Stagger Delays */
+[data-motion-delay="100"] { transition-delay: 0.1s; }
+[data-motion-delay="200"] { transition-delay: 0.2s; }
+[data-motion-delay="300"] { transition-delay: 0.3s; }
+[data-motion-delay="400"] { transition-delay: 0.4s; }
+[data-motion-delay="500"] { transition-delay: 0.5s; }
+
+/* --- 7. Floating Animated Energy Particles (Canvas / SVG) --- */
+.hero-glow-blob {
+  position: absolute;
+  width: 500px;
+  height: 500px;
+  border-radius: 50%;
+  background: radial-gradient(circle, rgba(76, 175, 80, 0.18) 0%, rgba(3, 78, 162, 0.12) 50%, transparent 70%);
+  filter: blur(50px);
+  pointer-events: none;
+  animation: ambient-drift 12s ease-in-out infinite;
+}
+
+/* --- 8. Timeline Progress Glow --- */
+.timeline-fill-bar {
+  transform-origin: top;
+  transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+}
