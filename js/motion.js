@@ -66,13 +66,13 @@ function initSmoothWheelScroll() {
     lastTs = ts;
 
     // Frame-rate independent exponential smoothing
-    const lerp = 1 - Math.exp(-0.0135 * dt);
+    const lerp = 1 - Math.exp(-0.017 * dt);
     const diff = targetY - currentY;
 
     if (Math.abs(diff) <= 0.6) {
       currentY = targetY;
       isProgrammaticStep = true;
-      window.scrollTo({ top: currentY, behavior: 'instant' });
+      window.scrollTo(0, Math.round(currentY));
       isProgrammaticStep = false;
       rafId = null;
       lastTs = 0;
@@ -81,7 +81,7 @@ function initSmoothWheelScroll() {
 
     currentY += diff * lerp;
     isProgrammaticStep = true;
-    window.scrollTo({ top: currentY, behavior: 'instant' });
+    window.scrollTo(0, currentY);
     isProgrammaticStep = false;
     rafId = requestAnimationFrame(step);
   }
@@ -94,23 +94,31 @@ function initSmoothWheelScroll() {
   }
 
   window.addEventListener('wheel', (e) => {
-    if (e.ctrlKey || e.metaKey || e.defaultPrevented) return;
-    if (isOverlayScrollLocked()) return;
-    if (Math.abs(e.deltaX) > Math.abs(e.deltaY) && Math.abs(e.deltaY) < 4) return;
-    if (hasVerticallyScrollableParent(e.target)) return;
+    try {
+      if (e.ctrlKey || e.metaKey || e.defaultPrevented) return;
+      if (isOverlayScrollLocked()) return;
+      if (Math.abs(e.deltaX) > Math.abs(e.deltaY) && Math.abs(e.deltaY) < 4) return;
+      if (hasVerticallyScrollableParent(e.target)) return;
 
-    e.preventDefault();
+      const maxScroll = getMaxScroll();
+      if (maxScroll <= 0) return;
 
-    let dy = e.deltaY;
-    if (e.deltaMode === 1) dy *= 34;
-    else if (e.deltaMode === 2) dy *= window.innerHeight * 0.85;
+      let dy = e.deltaY;
+      if (e.deltaMode === 1) dy *= 34;
+      else if (e.deltaMode === 2) dy *= window.innerHeight * 0.85;
+      if (!Number.isFinite(dy) || dy === 0) return;
 
-    if (!rafId) {
-      currentY = window.scrollY;
-      targetY = currentY;
+      e.preventDefault();
+
+      if (!rafId) {
+        currentY = window.scrollY;
+        targetY = currentY;
+      }
+      targetY = Math.max(0, Math.min(maxScroll, targetY + dy));
+      startLoop();
+    } catch (err) {
+      // Never block native scrolling if anything unexpected occurs
     }
-    targetY = Math.max(0, Math.min(getMaxScroll(), targetY + dy));
-    startLoop();
   }, { passive: false });
 
   // Sync smoothly if user drags scrollbar or uses keyboard arrows/PageDown
