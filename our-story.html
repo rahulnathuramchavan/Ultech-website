@@ -155,8 +155,8 @@
   </style>
 
   <!-- Motion Graphics & Micro-interactions -->
-  <link rel="stylesheet" href="css/motion.css?v=3">
-  <script src="js/motion.js?v=4" defer></script>
+  <link rel="stylesheet" href="css/motion.css?v=5">
+  <script src="js/motion.js?v=5" defer></script>
 
 
   <!-- Dedicated Bulletproof Slide-over Drawer Styles -->
@@ -2144,7 +2144,7 @@
     const panel = document.getElementById('leaderBioDrawerPanel');
 
     if (overlay && panel) {
-      // Direct inline style overrides guaranteeing visibility
+      overlay.classList.remove('hidden');
       overlay.style.display = 'flex';
       overlay.style.pointerEvents = 'auto';
       
@@ -2174,6 +2174,7 @@
       
       setTimeout(() => {
         if (!overlay.classList.contains('open')) {
+          overlay.classList.add('hidden');
           overlay.style.display = 'none';
         }
       }, 350);
@@ -2227,7 +2228,7 @@
   }, { passive: true });
 </script>
 <!-- BIOGRAPHICAL DRAWER / SLIDE-OVER OVERLAY (Viewport Level) -->
-<div class="fixed inset-0 bg-black/60 backdrop-blur-sm flex justify-end" id="leaderBioDrawerOverlay" onclick="if(event.target===this) closeLeaderBio()">
+<div class="fixed inset-0 bg-black/60 backdrop-blur-sm hidden justify-end z-[9999]" id="leaderBioDrawerOverlay" style="display: none;" onclick="if(event.target===this) closeLeaderBio()">
   <div class="relative w-full max-w-2xl bg-white h-full overflow-y-auto shadow-2xl flex flex-col" id="leaderBioDrawerPanel">
     
     <!-- Sticky Drawer Header -->

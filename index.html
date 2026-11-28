@@ -199,8 +199,8 @@
   </style>
 
   <!-- Motion Graphics & Micro-interactions -->
-  <link rel="stylesheet" href="css/motion.css?v=3">
-  <script src="js/motion.js?v=4" defer></script>
+  <link rel="stylesheet" href="css/motion.css?v=5">
+  <script src="js/motion.js?v=5" defer></script>
 
   <!-- ═══ SEO BLOCK (Phase 1) ══════════════════════════════════════ -->
   <!-- Page Title (unique per page) -->
@@ -1338,17 +1338,17 @@
           <div aria-hidden="true" class="hidden lg:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[820px] xl:w-[980px] h-[540px] rounded-full border border-slate-200/50 pointer-events-none"></div>
           <div aria-hidden="true" class="hidden lg:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[1080px] xl:w-[1240px] h-[680px] rounded-full border border-slate-200/35 pointer-events-none"></div>
 
-          <!-- 4 Small Crucial Framing Images (Desktop Outer Perimeter — Always Visible & Cleanly Separated from Center Text) -->
-          <div class="hidden lg:block absolute left-2 xl:left-6 top-20 xl:top-16 z-10 w-24 h-20 xl:w-28 xl:h-24 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-white hover:scale-105 transition-transform duration-300">
+          <!-- 4 Small Circular Floating Framing Images (Desktop Outer Perimeter Orbit) -->
+          <div class="hidden lg:block absolute left-4 xl:left-8 top-20 xl:top-16 z-10 w-20 h-20 xl:w-24 xl:h-24 2xl:w-28 2xl:h-28 rounded-full aspect-square overflow-hidden shadow-md border-2 border-white ring-1 ring-slate-200/80 bg-white animate-orbit-float-1 hover:scale-110 transition-transform duration-300">
             <img src="images/rooftop-ci-modern.webp" alt="Commercial Rooftop Solar Plant" loading="eager" decoding="async" class="w-full h-full object-cover">
           </div>
-          <div class="hidden lg:block absolute left-8 xl:left-16 bottom-24 z-10 w-24 h-20 xl:w-28 xl:h-24 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-white hover:scale-105 transition-transform duration-300">
+          <div class="hidden lg:block absolute left-8 xl:left-16 bottom-24 z-10 w-20 h-20 xl:w-24 xl:h-24 2xl:w-28 2xl:h-28 rounded-full aspect-square overflow-hidden shadow-md border-2 border-white ring-1 ring-slate-200/80 bg-white animate-orbit-float-2 hover:scale-110 transition-transform duration-300">
             <img src="images/solar-pump-field.webp" alt="Agricultural Solar Water Pumping" loading="eager" decoding="async" class="w-full h-full object-cover">
           </div>
-          <div class="hidden lg:block absolute right-2 xl:right-6 top-24 xl:top-20 z-10 w-24 h-20 xl:w-28 xl:h-24 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-white hover:scale-105 transition-transform duration-300">
+          <div class="hidden lg:block absolute right-4 xl:right-8 top-24 xl:top-20 z-10 w-20 h-20 xl:w-24 xl:h-24 2xl:w-28 2xl:h-28 rounded-full aspect-square overflow-hidden shadow-md border-2 border-white ring-1 ring-slate-200/80 bg-white animate-orbit-float-3 hover:scale-110 transition-transform duration-300">
             <img src="images/pune-manufacturing-facility.webp" alt="Pune Automated Solar Manufacturing" loading="eager" decoding="async" class="w-full h-full object-cover">
           </div>
-          <div class="hidden lg:block absolute right-8 xl:right-16 bottom-20 z-10 w-24 h-20 xl:w-28 xl:h-24 rounded-2xl overflow-hidden shadow-md border-2 border-white bg-white hover:scale-105 transition-transform duration-300">
+          <div class="hidden lg:block absolute right-8 xl:right-16 bottom-20 z-10 w-20 h-20 xl:w-24 xl:h-24 2xl:w-28 2xl:h-28 rounded-full aspect-square overflow-hidden shadow-md border-2 border-white ring-1 ring-slate-200/80 bg-white animate-orbit-float-4 hover:scale-110 transition-transform duration-300">
             <img src="images/floating-solar-reservoir.webp" alt="Floating Solar Power Infrastructure" loading="eager" decoding="async" class="w-full h-full object-cover">
           </div>
 
@@ -1370,18 +1370,18 @@
               At Ultech Power Limited, we are committed to engineering indigenous solar pumping systems, precision hybrid controllers, and clean energy solutions across agriculture, commercial, and industrial sectors. Our mission is to accelerate clean energy adoption and empower sustainable progress.
             </p>
 
-            <!-- Compact 4-Thumbnail Strip on Mobile & Tablet (< 1024px) -->
-            <div class="lg:hidden grid grid-cols-4 gap-2 sm:gap-3.5 w-full max-w-sm sm:max-w-lg mx-auto mt-6">
-              <div class="aspect-[5/4] rounded-xl overflow-hidden shadow-sm border border-slate-100 bg-white">
+            <!-- Compact 4-Thumbnail Circular Strip on Mobile & Tablet (< 1024px) -->
+            <div class="lg:hidden grid grid-cols-4 gap-2 sm:gap-3.5 w-full max-w-xs sm:max-w-md mx-auto mt-6">
+              <div class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full aspect-square overflow-hidden shadow-sm border-2 border-white ring-1 ring-slate-200/70 bg-white">
                 <img src="images/rooftop-ci-modern.webp" alt="Commercial Rooftop Solar Plant" loading="lazy" decoding="async" class="w-full h-full object-cover">
               </div>
-              <div class="aspect-[5/4] rounded-xl overflow-hidden shadow-sm border border-slate-100 bg-white">
+              <div class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full aspect-square overflow-hidden shadow-sm border-2 border-white ring-1 ring-slate-200/70 bg-white">
                 <img src="images/solar-pump-field.webp" alt="Agricultural Solar Water Pumping" loading="lazy" decoding="async" class="w-full h-full object-cover">
               </div>
-              <div class="aspect-[5/4] rounded-xl overflow-hidden shadow-sm border border-slate-100 bg-white">
+              <div class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full aspect-square overflow-hidden shadow-sm border-2 border-white ring-1 ring-slate-200/70 bg-white">
                 <img src="images/pune-manufacturing-facility.webp" alt="Pune Automated Solar Manufacturing" loading="lazy" decoding="async" class="w-full h-full object-cover">
               </div>
-              <div class="aspect-[5/4] rounded-xl overflow-hidden shadow-sm border border-slate-100 bg-white">
+              <div class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full aspect-square overflow-hidden shadow-sm border-2 border-white ring-1 ring-slate-200/70 bg-white">
                 <img src="images/floating-solar-reservoir.webp" alt="Floating Solar Power Infrastructure" loading="lazy" decoding="async" class="w-full h-full object-cover">
               </div>
             </div>

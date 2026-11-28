@@ -197,3 +197,89 @@
   transform-origin: top;
   transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
+
+/* --- 9. Circular Orbital Floating Motions (Clean Power Section) --- */
+@keyframes orbitFloat1 {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(-4px, -8px, 0) scale(1.02);
+  }
+  66% {
+    transform: translate3d(3px, -4px, 0) scale(0.99);
+  }
+}
+
+@keyframes orbitFloat2 {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(5px, -6px, 0) scale(0.98);
+  }
+  66% {
+    transform: translate3d(-3px, -9px, 0) scale(1.02);
+  }
+}
+
+@keyframes orbitFloat3 {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(-5px, 6px, 0) scale(1.02);
+  }
+  66% {
+    transform: translate3d(4px, -5px, 0) scale(0.99);
+  }
+}
+
+@keyframes orbitFloat4 {
+  0%, 100% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  33% {
+    transform: translate3d(4px, 7px, 0) scale(0.98);
+  }
+  66% {
+    transform: translate3d(-4px, -6px, 0) scale(1.02);
+  }
+}
+
+.animate-orbit-float-1 {
+  animation: orbitFloat1 6.5s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-orbit-float-2 {
+  animation: orbitFloat2 7.2s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-orbit-float-3 {
+  animation: orbitFloat3 6.8s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-orbit-float-4 {
+  animation: orbitFloat4 7.6s ease-in-out infinite;
+  will-change: transform;
+}
+
+.animate-orbit-float-1:hover,
+.animate-orbit-float-2:hover,
+.animate-orbit-float-3:hover,
+.animate-orbit-float-4:hover {
+  animation-play-state: paused;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-orbit-float-1,
+  .animate-orbit-float-2,
+  .animate-orbit-float-3,
+  .animate-orbit-float-4 {
+    animation: none !important;
+  }
+}
+
