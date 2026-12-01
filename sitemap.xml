@@ -153,9 +153,29 @@
   <!-- 7. CONTACT US -->
   <url>
     <loc>https://www.ultechpower.com/contact.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.85</priority>
+  </url>
+
+  <!-- 8. LEGAL & POLICIES -->
+  <url>
+    <loc>https://www.ultechpower.com/privacy-policy.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.40</priority>
+  </url>
+  <url>
+    <loc>https://www.ultechpower.com/terms-of-use.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.40</priority>
+  </url>
+  <url>
+    <loc>https://www.ultechpower.com/cookie-policy.html</loc>
+    <lastmod>2026-12-01</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.40</priority>
   </url>
 
 </urlset>
