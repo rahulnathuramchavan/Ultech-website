@@ -18,13 +18,6 @@
    * 1. FLOATING WHATSAPP BUTTON (BOTTOM-RIGHT WITH MOTION)
    * ------------------------------------------------------------------------ */
   function initWhatsAppButton() {
-    // Shift existing Back-To-Top button cleanly above the WhatsApp button
-    const backToTop = document.getElementById('back-to-top-btn');
-    if (backToTop) {
-      backToTop.classList.remove('bottom-6');
-      backToTop.classList.add('bottom-24');
-    }
-
     if (document.getElementById('ultech-whatsapp-float')) return;
 
     const waBtn = document.createElement('a');
