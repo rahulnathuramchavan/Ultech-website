@@ -2,6 +2,13 @@
  * ULTECH POWER — GLOBAL WIDGETS (Animated WhatsApp Button & Cookie Consent Banner)
  */
 (function () {
+  if (window.__ultechWidgetsInitialized) return;
+  window.__ultechWidgetsInitialized = true;
+
+  const CONSENT_KEY = 'ultech_cookie_consent';
+  const SESSION_DISMISS_KEY = 'ultech_cookie_dismissed';
+  const WIN_PREFIX = 'ULTECH_CONSENT:';
+
   function initUltechWidgets() {
     initWhatsAppButton();
     initCookieConsentBanner();
@@ -48,31 +55,108 @@
 
   /* ---------------------------------------------------------------------------
    * 2. COOKIE CONSENT BANNER ("We use cookies" with Ultech Emoji Logo)
+   * Multi-layer persistence: HTTP Cookie + localStorage + sessionStorage + window.name
    * ------------------------------------------------------------------------ */
-  const CONSENT_KEY = 'ultech_cookie_consent';
-  const SESSION_DISMISS_KEY = 'ultech_cookie_dismissed';
 
-  function getSavedConsent() {
+  function readCookie(name) {
     try {
-      const raw = localStorage.getItem(CONSENT_KEY);
-      return raw ? JSON.parse(raw) : null;
+      const match = document.cookie.match(new RegExp('(?:^|;\\s*)' + name + '=([^;]*)'));
+      return match ? decodeURIComponent(match[1]) : null;
     } catch (e) {
       return null;
     }
   }
 
-  function saveConsent(status) {
+  function writeCookie(name, value, maxAgeSeconds) {
     try {
-      localStorage.setItem(
-        CONSENT_KEY,
-        JSON.stringify({ status: status, updatedAt: new Date().toISOString() })
-      );
+      document.cookie =
+        name +
+        '=' +
+        encodeURIComponent(value) +
+        '; path=/; max-age=' +
+        maxAgeSeconds +
+        '; SameSite=Lax';
     } catch (e) {}
+  }
+
+  function readWindowNameConsent() {
+    try {
+      if (typeof window.name === 'string' && window.name.indexOf(WIN_PREFIX) !== -1) {
+        const part = window.name.split(WIN_PREFIX)[1].split(';')[0];
+        if (part === 'accepted' || part === 'rejected') return part;
+      }
+    } catch (e) {}
+    return null;
+  }
+
+  function writeWindowNameConsent(status) {
+    try {
+      const clean =
+        typeof window.name === 'string'
+          ? window.name.replace(new RegExp(WIN_PREFIX + '[^;]*;?'), '')
+          : '';
+      window.name = clean + WIN_PREFIX + status + ';';
+    } catch (e) {}
+  }
+
+  function getSavedConsent() {
+    // 1. Check localStorage
+    try {
+      const raw = localStorage.getItem(CONSENT_KEY);
+      if (raw) {
+        if (raw === 'accepted' || raw === 'rejected') return { status: raw };
+        const parsed = JSON.parse(raw);
+        if (parsed && parsed.status) return parsed;
+      }
+    } catch (e) {}
+
+    // 2. Check browser HTTP cookie
+    const cookieVal = readCookie(CONSENT_KEY);
+    if (cookieVal === 'accepted' || cookieVal === 'rejected') {
+      return { status: cookieVal };
+    }
+
+    // 3. Check sessionStorage
+    try {
+      const sRaw = sessionStorage.getItem(CONSENT_KEY);
+      if (sRaw === 'accepted' || sRaw === 'rejected') return { status: sRaw };
+    } catch (e) {}
+
+    // 4. Check window.name (covers file:// navigation in the same tab)
+    const winVal = readWindowNameConsent();
+    if (winVal) return { status: winVal };
+
+    return null;
+  }
+
+  function isSessionDismissed() {
+    try {
+      if (sessionStorage.getItem(SESSION_DISMISS_KEY) === '1') return true;
+    } catch (e) {}
+    try {
+      if (typeof window.name === 'string' && window.name.indexOf(WIN_PREFIX + 'dismissed') !== -1) {
+        return true;
+      }
+    } catch (e) {}
+    return false;
+  }
+
+  function saveConsent(status) {
+    const payload = JSON.stringify({ status: status, updatedAt: new Date().toISOString() });
+    try {
+      localStorage.setItem(CONSENT_KEY, payload);
+    } catch (e) {}
+    try {
+      sessionStorage.setItem(CONSENT_KEY, status);
+    } catch (e) {}
+    writeCookie(CONSENT_KEY, status, 31536000); // 1 year
+    writeWindowNameConsent(status);
     updatePolicyPageStatus(status);
   }
 
   function hideBanner(banner) {
     if (!banner) return;
+    banner.style.pointerEvents = 'none';
     banner.classList.remove('ultech-cookie-visible');
     banner.classList.add('ultech-cookie-hiding');
     setTimeout(() => {
@@ -80,7 +164,8 @@
     }, 320);
   }
 
-  function createAndShowBanner() {
+  function createAndShowBanner(force) {
+    if (!force && (getSavedConsent() || isSessionDismissed())) return;
     if (document.getElementById('ultech-cookie-banner')) return;
 
     const banner = document.createElement('aside');
@@ -146,18 +231,14 @@
       try {
         sessionStorage.setItem(SESSION_DISMISS_KEY, '1');
       } catch (e) {}
+      writeWindowNameConsent('dismissed');
       hideBanner(banner);
     });
   }
 
   function initCookieConsentBanner() {
-    const saved = getSavedConsent();
-    if (saved && saved.status) return;
-    try {
-      if (sessionStorage.getItem(SESSION_DISMISS_KEY) === '1') return;
-    } catch (e) {}
-
-    setTimeout(createAndShowBanner, 250);
+    if (getSavedConsent() || isSessionDismissed()) return;
+    setTimeout(() => createAndShowBanner(false), 250);
   }
 
   function updatePolicyPageStatus(status) {
@@ -201,6 +282,6 @@
     try {
       sessionStorage.removeItem(SESSION_DISMISS_KEY);
     } catch (e) {}
-    createAndShowBanner();
+    createAndShowBanner(true);
   };
 })();
