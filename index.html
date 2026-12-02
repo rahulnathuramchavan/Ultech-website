@@ -1391,21 +1391,21 @@
           <div class="inline-flex flex-wrap justify-center items-center bg-white p-1.5 rounded-2xl sm:rounded-full border border-gray-200 shadow-sm gap-1.5 sm:gap-2 max-w-full">
             <button type="button" aria-selected="true"
               class="px-5 sm:px-7 py-2 sm:py-2.5 rounded-full font-display text-xs sm:text-sm font-bold transition-all duration-200 bg-[#4CAF50] text-white shadow-sm flex items-center gap-2 cursor-pointer"
-              id="tab-btn-application" onclick="switchCatalogView('application')" role="tab"><span
-                class="material-symbols-outlined text-[18px] text-white">solar_power</span><span>By
-                Application</span></button>
+              id="tab-btn-product" onclick="switchCatalogView('product')" role="tab"><span
+                class="material-symbols-outlined text-[18px] text-white">precision_manufacturing</span><span>By
+                Product</span></button>
             <div
               class="w-7 h-7 rounded-full bg-emerald-50 text-[#16a34a] flex items-center justify-center shrink-0 border border-emerald-100">
               <span class="material-symbols-outlined text-[16px]">eco</span>
             </div><button type="button" aria-selected="false"
               class="px-5 sm:px-7 py-2 sm:py-2.5 rounded-full font-display text-xs sm:text-sm font-semibold transition-all duration-200 text-on-surface-variant hover:text-[#003878] hover:bg-surface-dim flex items-center gap-2 cursor-pointer"
-              id="tab-btn-product" onclick="switchCatalogView('product')" role="tab"><span
-                class="material-symbols-outlined text-[18px] text-gray-500">precision_manufacturing</span><span>By
-                Product</span></button>
+              id="tab-btn-application" onclick="switchCatalogView('application')" role="tab"><span
+                class="material-symbols-outlined text-[18px] text-gray-500">solar_power</span><span>By
+                Application</span></button>
           </div>
         </div>
-        <!-- VIEW 1: BY APPLICATION (DEFAULT ACTIVE VIEW) -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start" id="view-content-application">
+        <!-- VIEW 1: BY APPLICATION (SECONDARY TAB) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start hidden" id="view-content-application">
           <!-- Left Column: Copy, CTAs, Carousel Navigation -->
           <div class="lg:col-span-4 flex flex-col justify-between h-full pr-0 lg:pr-4 py-2">
             <div>
@@ -1528,8 +1528,8 @@
             </div>
           </div>
         </div>
-        <!-- VIEW 2: BY PRODUCT (MATCHING AUTHENTIC CATEGORIES) -->
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start hidden" id="view-content-product">
+        <!-- VIEW 2: BY PRODUCT (DEFAULT ACTIVE VIEW) -->
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start" id="view-content-product">
           <!-- Left Column: Copy, CTAs, Carousel Navigation -->
           <div class="lg:col-span-4 flex flex-col justify-between h-full pr-0 lg:pr-4 py-2">
             <div>
@@ -1560,14 +1560,14 @@
             </div>
             <!-- Circular Carousel Arrows (Round Green Outline) -->
             <div class="flex items-center gap-3 pt-4">
-              <a href="products.html" aria-label="Previous product"
-                class="w-11 h-11 rounded-full border-2 border-[#4CAF50] text-[#2E7D32] hover:bg-[#4CAF50] hover:text-white flex items-center justify-center transition-all duration-200">
+              <button type="button" onclick="switchCatalogView('application')" aria-label="Switch to By Application view"
+                class="w-11 h-11 rounded-full border-2 border-[#4CAF50] text-[#2E7D32] hover:bg-[#4CAF50] hover:text-white flex items-center justify-center transition-all duration-200 cursor-pointer">
                 <span class="material-symbols-outlined text-[20px]">arrow_back</span>
-              </a>
-              <a href="products.html" aria-label="Next product"
-                class="w-11 h-11 rounded-full border-2 border-[#4CAF50] text-[#2E7D32] hover:bg-[#4CAF50] hover:text-white flex items-center justify-center transition-all duration-200">
+              </button>
+              <button type="button" onclick="switchCatalogView('application')" aria-label="Switch to By Application view"
+                class="w-11 h-11 rounded-full border-2 border-[#4CAF50] text-[#2E7D32] hover:bg-[#4CAF50] hover:text-white flex items-center justify-center transition-all duration-200 cursor-pointer">
                 <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
-              </a>
+              </button>
             </div>
           </div>
           <!-- Right Column: 3 Clean Visual Cards in a Row Matching Genuine Categories -->
