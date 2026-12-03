@@ -1273,11 +1273,11 @@
   </div>
 </section>
 
-<!-- SECTION 4: OUR JOURNEY (2015-2026 ROADMAP) -->
-<section class="w-full py-12 lg:py-16 bg-white border-b border-slate-100 overflow-hidden">
+<!-- SECTION 4: OUR JOURNEY (HORIZONTAL RIBBON TIMELINE) -->
+<section class="w-full py-12 lg:py-20 bg-white border-b border-slate-100 overflow-hidden" id="our-journey">
   <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
     <!-- Introduction Header -->
-    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12 pb-6 border-b border-slate-200/80">
+    <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 pb-6 border-b border-slate-200/80">
       <div class="max-w-2xl">
         <h2 class="font-display font-extrabold text-3xl sm:text-4xl lg:text-5xl text-[#102B50] tracking-tight leading-tight">Our Journey</h2>
         <p class="text-sm sm:text-base text-[#034ea2] font-semibold mt-1">A Growing Force in Renewable Energy</p>
@@ -1285,95 +1285,172 @@
       </div>
     </div>
 
-    <!-- Alternating Vertical Timeline Container -->
-    <div class="relative">
-      <!-- Sleek Central Vertical Line -->
-      <div class="hidden md:block absolute left-1/2 top-4 bottom-4 w-[2px] -translate-x-1/2 bg-slate-200 z-0"></div>
+    <!-- Top Interactive Showcase Row (Arrows + Sliding Photo & Milestone Statement) -->
+    <div class="relative flex items-center gap-3 sm:gap-6 mb-10 lg:mb-12">
+      <!-- Left / Right Controls -->
+      <div class="hidden sm:flex items-center gap-1.5 shrink-0 z-10">
+        <button type="button" onclick="prevJourneySlide()" aria-label="Previous milestone"
+          class="w-10 h-10 rounded-full border border-slate-200 bg-white hover:border-[#16a34a] hover:bg-emerald-50 text-[#102B50] hover:text-[#16a34a] flex items-center justify-center transition-all shadow-2xs cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]">chevron_left</span>
+        </button>
+        <button type="button" onclick="nextJourneySlide()" aria-label="Next milestone"
+          class="w-10 h-10 rounded-full border border-slate-200 bg-white hover:border-[#16a34a] hover:bg-emerald-50 text-[#102B50] hover:text-[#16a34a] flex items-center justify-center transition-all shadow-2xs cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]">chevron_right</span>
+        </button>
+      </div>
 
-      <div class="flex flex-col space-y-8 md:space-y-10 relative z-10">
-        <!-- MILESTONE 1: 2015 -->
-        <div class="relative flex flex-col md:flex-row items-center justify-between gap-6 md:gap-10">
-          <div class="w-full md:w-[calc(50%-2rem)] flex flex-col sm:flex-row items-center sm:items-start gap-4 p-5 rounded-2xl bg-slate-50/70 border border-slate-200/80 shadow-2xs hover:border-[#16a34a] hover:shadow-md transition-all md:text-right md:flex-row-reverse">
-            <div class="w-28 h-28 sm:w-36 sm:h-28 rounded-xl overflow-hidden shrink-0 shadow-2xs border border-gray-100 bg-white">
-              <img decoding="async" loading="lazy" alt="Ultech Power foundation" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="images/solar-pump-field.webp">
-            </div>
-            <div class="flex-1 flex flex-col md:items-end">
-              <div class="flex items-center gap-2 mb-1.5 md:flex-row-reverse">
-                <span class="font-display text-[26px] font-bold text-[#034ea2] leading-none">2015</span>
-                <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-[#16a34a] text-[11px] font-bold uppercase tracking-wider border border-emerald-200">Foundation</span>
+      <!-- Sliding Track Window -->
+      <div class="flex-1 min-w-0 overflow-hidden">
+        <div id="journey-showcase-track" class="flex transition-transform duration-500 ease-out will-change-transform" style="transform: translateX(0%);">
+          <!-- Slide 0: 2015 -->
+          <div class="w-full shrink-0 grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-8 lg:gap-10 items-center px-2 sm:px-4 py-1 box-border">
+            <div class="md:col-span-5 lg:col-span-4">
+              <div class="aspect-[16/10] w-full rounded-2xl overflow-hidden border-2 border-[#16a34a]/50 shadow-lg bg-slate-50">
+                <img decoding="async" loading="eager" alt="Ultech Power foundation" class="w-full h-full object-cover" src="images/solar-pump-field.webp">
               </div>
-              <h3 class="font-display text-lg font-bold text-[#102B50] mb-1 leading-snug">The Beginning</h3>
-              <p class="text-xs text-gray-500 leading-relaxed">Started with a focused mission to deliver reliable, solar-based pumping solutions for India's agricultural sector.</p>
+            </div>
+            <div class="md:col-span-7 lg:col-span-8 flex flex-col justify-center pr-2">
+              <div class="inline-flex items-center gap-2 mb-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#16a34a]">2015 &bull; Foundation</span>
+                <span class="text-slate-300">|</span>
+                <span class="text-xs font-bold text-[#102B50]">The Beginning</span>
+              </div>
+              <p class="font-display font-medium text-lg sm:text-2xl lg:text-[26px] leading-snug text-[#034EA2]">
+                Started with a focused mission to deliver reliable, solar-based pumping solutions for India's agricultural sector.
+              </p>
             </div>
           </div>
-          <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-white border-4 border-[#16a34a] items-center justify-center shadow-md z-10">
-            <div class="w-2 h-2 rounded-full bg-[#16a34a]"></div>
-          </div>
-          <div class="hidden md:block w-[calc(50%-2rem)]"></div>
-        </div>
 
-        <!-- MILESTONE 2: 2018 -->
-        <div class="relative flex flex-col md:flex-row items-center justify-between gap-6 md:gap-10">
-          <div class="hidden md:block w-[calc(50%-2rem)]"></div>
-          <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-white border-4 border-[#034ea2] items-center justify-center shadow-md z-10">
-            <div class="w-2 h-2 rounded-full bg-[#034ea2]"></div>
-          </div>
-          <div class="w-full md:w-[calc(50%-2rem)] flex flex-col sm:flex-row items-center sm:items-start gap-4 p-5 rounded-2xl bg-slate-50/70 border border-slate-200/80 shadow-2xs hover:border-[#034ea2] hover:shadow-md transition-all text-left">
-            <div class="w-28 h-28 sm:w-36 sm:h-28 rounded-xl overflow-hidden shrink-0 shadow-2xs border border-gray-100 bg-white">
-              <img decoding="async" loading="lazy" alt="Power electronics expansion" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="images/solar-engineering.webp">
-            </div>
-            <div class="flex-1 flex flex-col items-start">
-              <div class="flex items-center gap-2 mb-1.5">
-                <span class="font-display text-[26px] font-bold text-[#034ea2] leading-none">2018</span>
-                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-[#034ea2] text-[11px] font-bold uppercase tracking-wider border border-blue-200">Expansion</span>
+          <!-- Slide 1: 2018 -->
+          <div class="w-full shrink-0 grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-8 lg:gap-10 items-center px-2 sm:px-4 py-1 box-border">
+            <div class="md:col-span-5 lg:col-span-4">
+              <div class="aspect-[16/10] w-full rounded-2xl overflow-hidden border-2 border-[#16a34a]/50 shadow-lg bg-slate-50">
+                <img decoding="async" loading="eager" alt="Power electronics expansion" class="w-full h-full object-cover" src="images/solar-engineering.webp">
               </div>
-              <h3 class="font-display text-lg font-bold text-[#102B50] mb-1 leading-snug">Portfolio Expansion</h3>
-              <p class="text-xs text-gray-500 leading-relaxed">Expanded product architectures with Solar Pump Controllers, Inverters, VFDs, and power distribution modules.</p>
+            </div>
+            <div class="md:col-span-7 lg:col-span-8 flex flex-col justify-center pr-2">
+              <div class="inline-flex items-center gap-2 mb-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#16a34a]">2018 &bull; Expansion</span>
+                <span class="text-slate-300">|</span>
+                <span class="text-xs font-bold text-[#102B50]">Portfolio Expansion</span>
+              </div>
+              <p class="font-display font-medium text-lg sm:text-2xl lg:text-[26px] leading-snug text-[#034EA2]">
+                Expanded product architectures with Solar Pump Controllers, Inverters, VFDs, and power distribution modules.
+              </p>
             </div>
           </div>
-        </div>
 
-        <!-- MILESTONE 3: 2022 -->
-        <div class="relative flex flex-col md:flex-row items-center justify-between gap-6 md:gap-10">
-          <div class="w-full md:w-[calc(50%-2rem)] flex flex-col sm:flex-row items-center sm:items-start gap-4 p-5 rounded-2xl bg-slate-50/70 border border-slate-200/80 shadow-2xs hover:border-[#16a34a] hover:shadow-md transition-all md:text-right md:flex-row-reverse">
-            <div class="w-28 h-28 sm:w-36 sm:h-28 rounded-xl overflow-hidden shrink-0 shadow-2xs border border-gray-100 bg-white">
-              <img decoding="async" loading="lazy" alt="Large-scale solar pumping" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="images/heavy-duty-solar-pump.webp">
-            </div>
-            <div class="flex-1 flex flex-col md:items-end">
-              <div class="flex items-center gap-2 mb-1.5 md:flex-row-reverse">
-                <span class="font-display text-[26px] font-bold text-[#034ea2] leading-none">2022</span>
-                <span class="px-2.5 py-0.5 rounded-full bg-emerald-50 text-[#16a34a] text-[11px] font-bold uppercase tracking-wider border border-emerald-200">Scale</span>
+          <!-- Slide 2: 2022 -->
+          <div class="w-full shrink-0 grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-8 lg:gap-10 items-center px-2 sm:px-4 py-1 box-border">
+            <div class="md:col-span-5 lg:col-span-4">
+              <div class="aspect-[16/10] w-full rounded-2xl overflow-hidden border-2 border-[#16a34a]/50 shadow-lg bg-slate-50">
+                <img decoding="async" loading="eager" alt="Large-scale solar pumping" class="w-full h-full object-cover" src="images/heavy-duty-solar-pump.webp">
               </div>
-              <h3 class="font-display text-lg font-bold text-[#102B50] mb-1 leading-snug">Growing Project Scale</h3>
-              <p class="text-xs text-gray-500 leading-relaxed">Strengthened multi-state EPC and government scheme tie-ups, powering thousands of farms nationwide.</p>
+            </div>
+            <div class="md:col-span-7 lg:col-span-8 flex flex-col justify-center pr-2">
+              <div class="inline-flex items-center gap-2 mb-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#16a34a]">2022 &bull; Scale</span>
+                <span class="text-slate-300">|</span>
+                <span class="text-xs font-bold text-[#102B50]">Growing Project Scale</span>
+              </div>
+              <p class="font-display font-medium text-lg sm:text-2xl lg:text-[26px] leading-snug text-[#034EA2]">
+                Strengthened multi-state EPC and government scheme tie-ups, powering thousands of farms nationwide.
+              </p>
             </div>
           </div>
-          <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-white border-4 border-[#16a34a] items-center justify-center shadow-md z-10">
-            <div class="w-2 h-2 rounded-full bg-[#16a34a]"></div>
-          </div>
-          <div class="hidden md:block w-[calc(50%-2rem)]"></div>
-        </div>
 
-        <!-- MILESTONE 4: 2026 -->
-        <div class="relative flex flex-col md:flex-row items-center justify-between gap-6 md:gap-10">
-          <div class="hidden md:block w-[calc(50%-2rem)]"></div>
-          <div class="hidden md:flex absolute left-1/2 -translate-x-1/2 w-8 h-8 rounded-full bg-white border-4 border-[#034ea2] items-center justify-center shadow-md z-10">
-            <div class="w-2 h-2 rounded-full bg-[#034ea2]"></div>
-          </div>
-          <div class="w-full md:w-[calc(50%-2rem)] flex flex-col sm:flex-row items-center sm:items-start gap-4 p-5 rounded-2xl bg-slate-50/70 border border-slate-200/80 shadow-2xs hover:border-[#034ea2] hover:shadow-md transition-all text-left">
-            <div class="w-28 h-28 sm:w-36 sm:h-28 rounded-xl overflow-hidden shrink-0 shadow-2xs border border-gray-100 bg-white">
-              <img decoding="async" loading="lazy" alt="Next gen microgrid" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" src="images/corporate-hero-solar.webp">
-            </div>
-            <div class="flex-1 flex flex-col items-start">
-              <div class="flex items-center gap-2 mb-1.5">
-                <span class="font-display text-[26px] font-bold text-[#034ea2] leading-none">2026</span>
-                <span class="px-2.5 py-0.5 rounded-full bg-blue-50 text-[#034ea2] text-[11px] font-bold uppercase tracking-wider border border-blue-200">Horizon</span>
+          <!-- Slide 3: 2026 -->
+          <div class="w-full shrink-0 grid grid-cols-1 md:grid-cols-12 gap-5 md:gap-8 lg:gap-10 items-center px-2 sm:px-4 py-1 box-border">
+            <div class="md:col-span-5 lg:col-span-4">
+              <div class="aspect-[16/10] w-full rounded-2xl overflow-hidden border-2 border-[#16a34a]/50 shadow-lg bg-slate-50">
+                <img decoding="async" loading="eager" alt="Next gen microgrid" class="w-full h-full object-cover" src="images/corporate-hero-solar.webp">
               </div>
-              <h3 class="font-display text-lg font-bold text-[#102B50] mb-1 leading-snug">ULTECH POWER LIMITED</h3>
-              <p class="text-xs text-gray-500 leading-relaxed">Rebranded as a comprehensive clean-tech leader, expanding advanced telemetry and global microgrid operations.</p>
+            </div>
+            <div class="md:col-span-7 lg:col-span-8 flex flex-col justify-center pr-2">
+              <div class="inline-flex items-center gap-2 mb-2">
+                <span class="text-xs font-bold uppercase tracking-wider text-[#16a34a]">2026 &bull; Horizon</span>
+                <span class="text-slate-300">|</span>
+                <span class="text-xs font-bold text-[#102B50]">ULTECH POWER LIMITED</span>
+              </div>
+              <p class="font-display font-medium text-lg sm:text-2xl lg:text-[26px] leading-snug text-[#034EA2]">
+                Rebranded as a comprehensive clean-tech leader, expanding advanced telemetry and global microgrid operations.
+              </p>
             </div>
           </div>
         </div>
+      </div>
+    </div>
+
+    <!-- Mobile Arrows Row (clean below showcase on <640px) -->
+    <div class="flex sm:hidden items-center justify-end gap-2 mb-4">
+      <button type="button" onclick="prevJourneySlide()" aria-label="Previous milestone"
+        class="w-9 h-9 rounded-full border border-slate-200 bg-white text-[#102B50] hover:text-[#16a34a] flex items-center justify-center shadow-2xs cursor-pointer">
+        <span class="material-symbols-outlined text-[18px]">chevron_left</span>
+      </button>
+      <button type="button" onclick="nextJourneySlide()" aria-label="Next milestone"
+        class="w-9 h-9 rounded-full border border-slate-200 bg-white text-[#102B50] hover:text-[#16a34a] flex items-center justify-center shadow-2xs cursor-pointer">
+        <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+      </button>
+    </div>
+
+    <!-- Bottom Interactive Horizontal Timeline Ribbon -->
+    <div class="relative pt-2">
+      <!-- Track Line positioned cleanly through the node dot center row (8+32+8+10 - 1 = 57px) -->
+      <div class="absolute left-0 right-0 top-[57px] h-[2px] bg-emerald-500/20 z-0 pointer-events-none"></div>
+      <div id="journey-progress-bar" class="absolute left-0 top-[57px] h-[2px] bg-gradient-to-r from-[#16a34a] to-[#4CAF50] transition-all duration-500 ease-out z-0 pointer-events-none" style="width: 12px;"></div>
+
+      <div class="grid grid-cols-4 gap-2 sm:gap-6 relative z-10">
+        <!-- Node 0: 2015 -->
+        <button type="button" onclick="selectJourneyMilestone(0)" data-journey-node="0"
+          class="journey-node group flex flex-col items-start text-left focus:outline-none cursor-pointer">
+          <div class="h-8 flex items-end mb-2">
+            <span class="journey-year font-display text-lg sm:text-2xl font-extrabold text-[#16a34a] leading-none transition-all duration-300">2015</span>
+          </div>
+          <div class="h-5 flex items-center mb-3">
+            <span class="journey-dot w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-[#16a34a] ring-4 ring-emerald-200/80 shadow-sm transition-all duration-300"></span>
+          </div>
+          <div class="journey-title font-display text-xs sm:text-base font-bold text-[#102B50] leading-snug mb-1 transition-colors">The Beginning</div>
+          <p class="journey-desc hidden md:block text-xs text-slate-600 leading-relaxed transition-colors">Started with a focused mission to deliver reliable, solar-based pumping solutions for India's agricultural sector.</p>
+        </button>
+
+        <!-- Node 1: 2018 -->
+        <button type="button" onclick="selectJourneyMilestone(1)" data-journey-node="1"
+          class="journey-node group flex flex-col items-start text-left focus:outline-none cursor-pointer">
+          <div class="h-8 flex items-end mb-2">
+            <span class="journey-year font-display text-xs sm:text-sm font-semibold text-slate-500 group-hover:text-[#102B50] leading-none transition-all duration-300">2018</span>
+          </div>
+          <div class="h-5 flex items-center mb-3">
+            <span class="journey-dot w-3 h-3 rounded-full bg-slate-300 group-hover:bg-emerald-400 border-2 border-white shadow-2xs transition-all duration-300"></span>
+          </div>
+          <div class="journey-title font-display text-xs sm:text-base font-semibold text-slate-600 group-hover:text-[#102B50] leading-snug mb-1 transition-colors">Portfolio Expansion</div>
+          <p class="journey-desc hidden md:block text-xs text-slate-400 leading-relaxed transition-colors">Expanded product architectures with Solar Pump Controllers, Inverters, VFDs, and power distribution modules.</p>
+        </button>
+
+        <!-- Node 2: 2022 -->
+        <button type="button" onclick="selectJourneyMilestone(2)" data-journey-node="2"
+          class="journey-node group flex flex-col items-start text-left focus:outline-none cursor-pointer">
+          <div class="h-8 flex items-end mb-2">
+            <span class="journey-year font-display text-xs sm:text-sm font-semibold text-slate-500 group-hover:text-[#102B50] leading-none transition-all duration-300">2022</span>
+          </div>
+          <div class="h-5 flex items-center mb-3">
+            <span class="journey-dot w-3 h-3 rounded-full bg-slate-300 group-hover:bg-emerald-400 border-2 border-white shadow-2xs transition-all duration-300"></span>
+          </div>
+          <div class="journey-title font-display text-xs sm:text-base font-semibold text-slate-600 group-hover:text-[#102B50] leading-snug mb-1 transition-colors">Growing Project Scale</div>
+          <p class="journey-desc hidden md:block text-xs text-slate-400 leading-relaxed transition-colors">Strengthened multi-state EPC and government scheme tie-ups, powering thousands of farms nationwide.</p>
+        </button>
+
+        <!-- Node 3: 2026 -->
+        <button type="button" onclick="selectJourneyMilestone(3)" data-journey-node="3"
+          class="journey-node group flex flex-col items-start text-left focus:outline-none cursor-pointer">
+          <div class="h-8 flex items-end mb-2">
+            <span class="journey-year font-display text-xs sm:text-sm font-semibold text-slate-500 group-hover:text-[#102B50] leading-none transition-all duration-300">2026</span>
+          </div>
+          <div class="h-5 flex items-center mb-3">
+            <span class="journey-dot w-3 h-3 rounded-full bg-slate-300 group-hover:bg-emerald-400 border-2 border-white shadow-2xs transition-all duration-300"></span>
+          </div>
+          <div class="journey-title font-display text-xs sm:text-base font-semibold text-slate-600 group-hover:text-[#102B50] leading-snug mb-1 transition-colors">ULTECH POWER LIMITED</div>
+          <p class="journey-desc hidden md:block text-xs text-slate-400 leading-relaxed transition-colors">Rebranded as a comprehensive clean-tech leader, expanding advanced telemetry and global microgrid operations.</p>
+        </button>
       </div>
     </div>
   </div>
@@ -2128,5 +2205,66 @@
     </div>
   </div>
 </div>
+
+<script>
+  (function () {
+    let activeJourneyIdx = 0;
+    const totalMilestones = 4;
+
+    window.selectJourneyMilestone = function (idx) {
+      if (idx < 0) idx = totalMilestones - 1;
+      if (idx >= totalMilestones) idx = 0;
+      activeJourneyIdx = idx;
+
+      const track = document.getElementById('journey-showcase-track');
+      if (track) {
+        track.style.transform = 'translateX(-' + (idx * 100) + '%)';
+      }
+
+      const progress = document.getElementById('journey-progress-bar');
+      const targetNode = document.querySelector('#our-journey .journey-node[data-journey-node="' + idx + '"]');
+      if (progress && targetNode) {
+        const dot = targetNode.querySelector('.journey-dot');
+        const parentRect = progress.parentElement.getBoundingClientRect();
+        if (dot && parentRect.width > 0) {
+          const dotRect = dot.getBoundingClientRect();
+          const pct = ((dotRect.left - parentRect.left + dotRect.width / 2) / parentRect.width) * 100;
+          progress.style.width = Math.max(1, Math.min(100, pct)).toFixed(2) + '%';
+        }
+      }
+
+      document.querySelectorAll('#our-journey .journey-node').forEach(function (node, nIdx) {
+        const yearEl = node.querySelector('.journey-year');
+        const dotEl = node.querySelector('.journey-dot');
+        const titleEl = node.querySelector('.journey-title');
+        const descEl = node.querySelector('.journey-desc');
+
+        if (nIdx === idx) {
+          if (yearEl) yearEl.className = 'journey-year font-display text-lg sm:text-2xl font-extrabold text-[#16a34a] leading-none transition-all duration-300';
+          if (dotEl) dotEl.className = 'journey-dot w-4 h-4 sm:w-5 sm:h-5 rounded-full bg-[#16a34a] ring-4 ring-emerald-200/80 shadow-sm transition-all duration-300';
+          if (titleEl) titleEl.className = 'journey-title font-display text-xs sm:text-base font-bold text-[#102B50] leading-snug mb-1 transition-colors';
+          if (descEl) descEl.className = 'journey-desc hidden md:block text-xs text-slate-600 leading-relaxed transition-colors';
+        } else {
+          if (yearEl) yearEl.className = 'journey-year font-display text-xs sm:text-sm font-semibold text-slate-500 group-hover:text-[#102B50] leading-none transition-all duration-300';
+          if (dotEl) dotEl.className = 'journey-dot w-3 h-3 rounded-full bg-slate-300 group-hover:bg-emerald-400 border-2 border-white shadow-2xs transition-all duration-300';
+          if (titleEl) titleEl.className = 'journey-title font-display text-xs sm:text-base font-semibold text-slate-600 group-hover:text-[#102B50] leading-snug mb-1 transition-colors';
+          if (descEl) descEl.className = 'journey-desc hidden md:block text-xs text-slate-400 leading-relaxed transition-colors';
+        }
+      });
+    };
+
+    window.nextJourneySlide = function () {
+      window.selectJourneyMilestone((activeJourneyIdx + 1) % totalMilestones);
+    };
+
+    window.prevJourneySlide = function () {
+      window.selectJourneyMilestone((activeJourneyIdx - 1 + totalMilestones) % totalMilestones);
+    };
+
+    window.addEventListener('resize', function () {
+      window.selectJourneyMilestone(activeJourneyIdx);
+    });
+  })();
+</script>
 
 </body></html>
