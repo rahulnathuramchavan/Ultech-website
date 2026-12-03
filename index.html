@@ -199,25 +199,30 @@
   </style>
 
   <!-- Motion Graphics & Micro-interactions -->
-  <link rel="stylesheet" href="css/motion.css?v=5">
+  <link rel="stylesheet" href="css/motion.css?v=6">
   <script src="js/motion.js?v=5" defer></script>
 
   <!-- ═══ SEO BLOCK (Phase 1) ══════════════════════════════════════ -->
   <!-- Page Title (unique per page) -->
   <!-- Note: title tag is already present — description/OG added below -->
-  <meta name="description" content="Ultech Power Limited — MNRE-approved solar pump controllers, solar water pumps & ACDB/DCDB distribution boards manufactured in Pune, Maharashtra. PM-KUSUM ready.">
+  <meta name="description"
+    content="Ultech Power Limited — MNRE-approved solar pump controllers, solar water pumps & ACDB/DCDB distribution boards manufactured in Pune, Maharashtra. PM-KUSUM ready.">
   <link rel="canonical" href="https://www.ultechpower.com/index.html">
   <!-- Open Graph / Social Preview -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Ultech Power Limited">
-  <meta property="og:title" content="Ultech Power Limited | Solar Pump Controllers, Solar Pumps & Renewable Energy Products">
-  <meta property="og:description" content="Ultech Power Limited — MNRE-approved solar pump controllers, solar water pumps & ACDB/DCDB distribution boards manufactured in Pune, Maharashtra. PM-KUSUM ready.">
+  <meta property="og:title"
+    content="Ultech Power Limited | Solar Pump Controllers, Solar Pumps & Renewable Energy Products">
+  <meta property="og:description"
+    content="Ultech Power Limited — MNRE-approved solar pump controllers, solar water pumps & ACDB/DCDB distribution boards manufactured in Pune, Maharashtra. PM-KUSUM ready.">
   <meta property="og:image" content="https://www.ultechpower.com/images/corporate-hero-solar.png">
   <meta property="og:url" content="https://www.ultechpower.com/index.html">
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
-  <meta name="twitter:title" content="Ultech Power Limited | Solar Pump Controllers, Solar Pumps & Renewable Energy Products">
-  <meta name="twitter:description" content="Ultech Power Limited — MNRE-approved solar pump controllers, solar water pumps & ACDB/DCDB distribution boards manufactured in Pune, Maharashtra. PM-KUSUM ready.">
+  <meta name="twitter:title"
+    content="Ultech Power Limited | Solar Pump Controllers, Solar Pumps & Renewable Energy Products">
+  <meta name="twitter:description"
+    content="Ultech Power Limited — MNRE-approved solar pump controllers, solar water pumps & ACDB/DCDB distribution boards manufactured in Pune, Maharashtra. PM-KUSUM ready.">
   <meta name="twitter:image" content="https://www.ultechpower.com/images/corporate-hero-solar.png">
   <!-- ════════════════════════════════════════════════════════════ -->
   <!-- Phase 6: Accessibility & Reduced Motion Styles (WCAG 2.1 AA/AAA) -->
@@ -227,13 +232,22 @@
       outline: 2px solid #034EA2 !important;
       outline-offset: 2px !important;
     }
-    a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible {
+
+    a:focus-visible,
+    button:focus-visible,
+    input:focus-visible,
+    select:focus-visible,
+    textarea:focus-visible {
       outline: 2px solid #034EA2 !important;
       outline-offset: 2px !important;
     }
+
     /* Vestibular safety: eliminate layout shifting animations when reduced motion is preferred */
     @media (prefers-reduced-motion: reduce) {
-      *, ::before, ::after {
+
+      *,
+      ::before,
+      ::after {
         animation-duration: 0.01ms !important;
         animation-iteration-count: 1 !important;
         transition-duration: 0.01ms !important;
@@ -321,8 +335,10 @@
 
 <body class="bg-surface font-sans text-on-surface antialiased min-h-screen flex flex-col relative">
   <a href="#main-content" class="skip-to-content">Skip to main content</a>
-<!-- Accessibility: Skip to main content -->
-<a href="#main-content" class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-[#034EA2] focus:text-white focus:rounded-lg focus:font-bold focus:text-sm focus:shadow-xl">Skip to main content</a>
+  <!-- Accessibility: Skip to main content -->
+  <a href="#main-content"
+    class="sr-only focus:not-sr-only focus:fixed focus:top-4 focus:left-4 focus:z-[9999] focus:px-4 focus:py-2 focus:bg-[#034EA2] focus:text-white focus:rounded-lg focus:font-bold focus:text-sm focus:shadow-xl">Skip
+    to main content</a>
 
   <style id="nav-behavior-css">
     .group.is-open>.absolute,
@@ -343,442 +359,595 @@
   </style>
 
   <!-- 2. PRIMARY NAVIGATION WITH MEGA MENU & MOBILE DRAWER -->
-<header class="sticky top-0 w-full z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 transition-all shadow-sm" id="main-header">
-  <div class="max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-2 sm:gap-4 relative">
-    
-    <!-- Brand Logo -->
-    <a class="flex items-center gap-2 sm:gap-3.5 group shrink-0 min-w-0" href="index.html">
-      <div class="h-10 w-10 sm:h-14 sm:w-14 rounded-xl bg-white p-0.5 shadow-sm border border-gray-100 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
-        <img src="images/logo.webp" width="56" height="56" loading="eager" fetchpriority="high" alt="Ultech Power Limited Logo" class="h-full w-full object-contain">
-      </div>
-      <span class="font-display font-extrabold text-[17px] sm:text-2xl 2xl:text-[26px] tracking-tight leading-tight flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
+  <header
+    class="sticky top-0 w-full z-40 bg-white/95 backdrop-blur-md border-b border-gray-100 transition-all shadow-sm"
+    id="main-header">
+    <div
+      class="max-w-[1440px] mx-auto px-3 sm:px-6 lg:px-8 h-16 md:h-20 flex items-center justify-between gap-2 sm:gap-4 relative">
+
+      <!-- Brand Logo -->
+      <a class="flex items-center gap-2 sm:gap-3.5 group shrink-0 min-w-0" href="index.html">
+        <div
+          class="h-10 w-10 sm:h-14 sm:w-14 rounded-xl bg-white p-0.5 shadow-sm border border-gray-100 flex items-center justify-center shrink-0 group-hover:scale-105 transition-transform">
+          <img src="images/logo.webp" width="56" height="56" loading="eager" fetchpriority="high"
+            alt="Ultech Power Limited Logo" class="h-full w-full object-contain">
+        </div>
+        <span
+          class="font-display font-extrabold text-[17px] sm:text-2xl 2xl:text-[26px] tracking-tight leading-tight flex items-center gap-1 sm:gap-1.5 whitespace-nowrap">
           <span class="text-[#003878]">ULTECH</span>
           <span class="text-[#4CAF50]">POWER</span>
         </span>
-    </a>
+      </a>
 
-    <!-- Main Nav Items -->
-    <nav class="hidden xl:flex items-stretch h-full gap-4 2xl:gap-7 text-[13.5px] 2xl:text-[14.5px] font-semibold text-[#102B50] whitespace-nowrap">
-      <!-- 1. Home -->
-      <a class="text-[#034EA2] font-bold border-b-2 border-[#034EA2] transition-all flex items-center" href="index.html">Home</a>
+      <!-- Main Nav Items -->
+      <nav
+        class="hidden xl:flex items-stretch h-full gap-4 2xl:gap-7 text-[13.5px] 2xl:text-[14.5px] font-semibold text-[#102B50] whitespace-nowrap">
+        <!-- 1. Home -->
+        <a class="text-[#034EA2] font-bold border-b-2 border-[#034EA2] transition-all flex items-center"
+          href="index.html">Home</a>
 
-      <!-- 2. Who We Are (Dropdown) -->
-      <div class="relative group h-full flex items-center" id="nav-dropdown-whoweare">
-        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1.5 transition-all h-full focus:outline-none whitespace-nowrap shrink-0">
-          <span>Who We Are</span>
-          <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180 shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
-        </button>
-        <!-- Dropdown Card -->
-        <div class="absolute left-0 top-full pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-56 z-50">
-          <!-- Hover Bridge -->
-          <div class="absolute inset-x-0 -top-3 h-3" aria-hidden="true"></div>
-          <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-0.5">
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors" href="our-story.html">
-              <span>Our Story</span>
-            </a>
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#16a34a] transition-colors" href="vision-mission.html">
-              <span>Vision &amp; Mission</span>
-            </a>
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-amber-50/70 hover:text-amber-600 transition-colors" href="awards-certificates.html">
-              <span>Awards &amp; Certificates</span>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 3. Products (2-Column Dropdown - Waaree style) -->
-      <div class="relative group h-full flex items-center" id="nav-dropdown-products">
-        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1.5 transition-all h-full focus:outline-none whitespace-nowrap shrink-0">
-          <span>Products</span>
-          <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180 shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
-        </button>
-        <!-- Dropdown Container (Width ~470px, 2-column layout) -->
-        <div class="absolute left-0 top-full pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-[470px] z-50">
-          <!-- Invisible Mouse Hover Bridge -->
-          <div class="absolute inset-x-0 -top-4 h-4" aria-hidden="true"></div>
-          <div class="bg-white rounded-xl shadow-2xl border border-gray-100 overflow-hidden flex">
-            <!-- Left Column: Categories (By Product, By Application) -->
-            <div class="w-44 bg-gray-50/80 p-2.5 border-r border-gray-100 flex flex-col gap-1 shrink-0">
-              <button type="button" id="mega-tab-by-product" onmouseenter="setMegaMenuTab('product')" onclick="setMegaMenuTab('product')"
-                class="w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-bold transition-all duration-150 bg-white text-[#4CAF50] shadow-2xs text-left cursor-pointer">
-                <span>By Product</span>
-                <svg class="w-3 h-3 text-[#4CAF50] shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-              </button>
-              <button type="button" id="mega-tab-by-application" onmouseenter="setMegaMenuTab('application')" onclick="setMegaMenuTab('application')"
-                class="w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-semibold transition-all duration-150 text-gray-600 hover:text-[#034EA2] hover:bg-white/80 text-left cursor-pointer">
-                <span>By Application</span>
-                <svg class="w-3 h-3 text-gray-400 shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z" clip-rule="evenodd"/></svg>
-              </button>
-              <div class="mt-auto pt-3 border-t border-gray-200/60">
-                <a href="products.html" class="flex items-center gap-1.5 text-[11px] font-bold text-[#034EA2] hover:text-[#4CAF50] transition-colors px-1 py-1">
-                  <span>All Products</span>
-                  <svg class="w-3 h-3 shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd"/></svg>
-                </a>
-              </div>
-            </div>
-
-            <!-- Right Column: Clean Text List (Without Image) -->
-            <div class="flex-1 p-2.5 min-w-0 bg-white">
-              <!-- TAB 1: By Product List -->
-              <div id="mega-content-product" class="space-y-0.5">
-                <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#4CAF50] transition-colors" href="solar-pump-controllers.html">
-                  <span>Solar Pump Controllers</span>
-                </a>
-                <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors" href="solar-pumps.html">
-                  <span>Solar Pumps &amp; Sets</span>
-                </a>
-                <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-amber-50/70 hover:text-amber-600 transition-colors" href="distribution-boards.html">
-                  <span>Distribution Boards</span>
-                </a>
-                <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-purple-50/70 hover:text-purple-700 transition-colors" href="solar-inverter.html">
-                  <span>Solar Inverters</span>
-                </a>
-                <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-sky-50/70 hover:text-sky-600 transition-colors" href="solar-vfd.html">
-                  <span>Solar VFD Drives</span>
-                </a>
-                <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#4CAF50] transition-colors" href="solar-ups.html">
-                  <span>Solar UPS &amp; Backup</span>
-                </a>
-              </div>
-
-              <!-- TAB 2: By Application List (Without Image) -->
-              <div id="mega-content-application" class="space-y-0.5 hidden">
-                <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#4CAF50] transition-colors" href="solar-agriculture-pump.html">
-                  <span>Solar Agricultural Pumping</span>
-                </a>
-                <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors" href="rooftop-solar.html">
-                  <span>Rooftop Solar Solutions</span>
-                </a>
-                <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#4CAF50] transition-colors" href="energy-storage.html">
-                  <span>Energy Storage &amp; BESS</span>
-                </a>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- 4. Solutions (Dropdown) -->
-      <div class="relative group h-full flex items-center" id="nav-dropdown-solutions">
-        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1.5 transition-all h-full focus:outline-none whitespace-nowrap shrink-0">
-          <span>Solutions</span>
-          <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180 shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
-        </button>
-        <div class="absolute left-1/2 -translate-x-1/2 top-full pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-64 z-50">
-          <!-- Hover Bridge -->
-          <div class="absolute inset-x-0 -top-3 h-3" aria-hidden="true"></div>
-          <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-0.5">
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors" href="solutions.html">
-              <span>Solutions Overview</span>
-            </a>
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#16a34a] transition-colors" href="solar-agriculture-pump.html">
-              <span>Solar Agriculture Pump</span>
-            </a>
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors" href="rooftop-solar.html">
-              <span>Solar Rooftop Solutions</span>
-            </a>
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#16a34a] transition-colors" href="energy-storage.html">
-              <span>Energy Storage Solutions</span>
-            </a>
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-purple-50/70 hover:text-purple-700 transition-colors" href="industrial-power.html">
-              <span>Industrial Power Solutions</span>
-            </a>
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-sky-50/70 hover:text-sky-600 transition-colors" href="remote-monitoring.html">
-              <span>Remote Monitoring &amp; RMS</span>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 5. People (Dropdown) -->
-      <div class="relative group h-full flex items-center" id="nav-dropdown-people">
-        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1.5 transition-all h-full focus:outline-none whitespace-nowrap shrink-0">
-          <span>People</span>
-          <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180 shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
-        </button>
-        <div class="absolute left-1/2 -translate-x-1/2 top-full pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-56 z-50">
-          <!-- Hover Bridge -->
-          <div class="absolute inset-x-0 -top-3 h-3" aria-hidden="true"></div>
-          <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-0.5">
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#16a34a] transition-colors" href="life-at-ultech.html">
-              <span>Life at Ultech</span>
-            </a>
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors" href="careers.html">
-              <span>Careers at Ultech</span>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 6. Blog & Media (Dropdown) -->
-      <div class="relative group h-full flex items-center" id="nav-dropdown-media">
-        <button aria-expanded="false" class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1.5 transition-all h-full focus:outline-none whitespace-nowrap shrink-0">
-          <span>Blog &amp; Media</span>
-          <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180 shrink-0" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z" clip-rule="evenodd"/></svg>
-        </button>
-        <div class="absolute right-0 top-full pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-56 z-50">
-          <!-- Hover Bridge -->
-          <div class="absolute inset-x-0 -top-3 h-3" aria-hidden="true"></div>
-          <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-0.5">
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors" href="blog.html">
-              <span>Blogs &amp; Insights</span>
-            </a>
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-amber-50/70 hover:text-amber-600 transition-colors" href="events.html">
-              <span>Company Events</span>
-            </a>
-            <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-purple-50/70 hover:text-purple-700 transition-colors" href="gallery.html">
-              <span>Media &amp; Gallery</span>
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- 7. Contact Us -->
-      <a class="text-[#102B50] hover:text-[#034EA2] transition-all h-full flex items-center whitespace-nowrap shrink-0 font-semibold" href="contact.html">Contact Us</a>
-    </nav>
-
-    <!-- Right Actions: Language Switcher & Talk To Us -->
-    <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
-      <!-- Language Dropdown Button -->
-      <div class="relative group" id="nav-dropdown-language">
-        <button aria-expanded="false" aria-label="Select Language" type="button"
-          class="inline-flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1.5 sm:py-2 rounded-lg border border-gray-200 hover:border-[#034EA2] bg-gray-50/80 hover:bg-white text-[#102B50] hover:text-[#034EA2] text-xs font-bold font-display transition-all duration-200 focus:outline-none cursor-pointer">
-          <span class="material-symbols-outlined text-[16px] text-[#4CAF50]">language</span>
-          <span id="nav-current-lang" class="hidden sm:inline">English</span>
-          <span id="nav-current-lang-short" class="sm:hidden text-[11px]">EN</span>
-          <span class="hidden min-[380px]:inline-block material-symbols-outlined text-[15px] text-gray-400 group-hover:rotate-180 transition-transform duration-200">expand_more</span>
-        </button>
-        <div class="absolute right-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-44 z-50">
-          <div class="bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden">
-            <div class="px-3.5 py-2 border-b border-gray-100 bg-gray-50/70">
-              <span class="text-[10px] font-bold tracking-[0.14em] uppercase text-gray-500">Language</span>
-            </div>
-            <div class="p-1.5 space-y-0.5">
-              <button type="button" onclick="setSiteLanguage('English')" data-lang-option="English"
-                class="w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs font-bold text-[#034EA2] bg-blue-50/70 hover:bg-blue-50 transition-colors cursor-pointer text-left">
-                <span>English</span>
-                <span class="material-symbols-outlined text-[15px] lang-check text-[#4CAF50]">check</span>
-              </button>
-              <button type="button" onclick="setSiteLanguage('हिन्दी')" data-lang-option="हिन्दी"
-                class="w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs font-medium text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors cursor-pointer text-left">
-                <span>हिन्दी (Hindi)</span>
-                <span class="material-symbols-outlined text-[15px] lang-check text-[#4CAF50] hidden">check</span>
-              </button>
-              <button type="button" onclick="setSiteLanguage('मराठी')" data-lang-option="मराठी"
-                class="w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs font-medium text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors cursor-pointer text-left">
-                <span>मराठी (Marathi)</span>
-                <span class="material-symbols-outlined text-[15px] lang-check text-[#4CAF50] hidden">check</span>
-              </button>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <!-- TALK TO US Dropdown -->
-      <div class="relative group hidden min-[480px]:block" id="nav-dropdown-talk">
-        <button aria-expanded="false" aria-label="Talk to us" type="button"
-          class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-lg bg-[#034EA2] hover:bg-[#003878] text-white text-xs font-bold font-display uppercase tracking-wider shadow-sm transition-all duration-200 focus:outline-none cursor-pointer">
-          <span class="material-symbols-outlined text-[16px]">call</span>
-          <span class="hidden sm:inline" data-i18n-talk>TALK TO US</span>
-          <span class="material-symbols-outlined text-[15px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
-        </button>
-        <div class="absolute right-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-64 z-50">
-          <div class="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
-            <div class="px-4 py-2.5 border-b border-gray-100 bg-gray-50/60">
-              <span class="text-[10px] font-bold tracking-[0.15em] uppercase text-gray-500" data-i18n-talk>TALK TO US</span>
-            </div>
-            <div class="divide-y divide-gray-100">
-              <a href="tel:18001203551" class="flex items-center gap-3.5 px-4 py-3 hover:bg-blue-50/60 transition-colors group/talk">
-                <div class="w-9 h-9 rounded-full bg-blue-50 text-[#034EA2] flex items-center justify-center shrink-0 group-hover/talk:scale-105 transition-transform">
-                  <span class="material-symbols-outlined text-[18px]">call</span>
-                </div>
-                <div>
-                  <div class="text-sm font-bold text-[#102B50] leading-tight">Service Support</div>
-                  <div class="text-xs text-gray-500 mt-0.5">Toll-Free: 1800 120 3551</div>
-                </div>
+        <!-- 2. Who We Are (Dropdown) -->
+        <div class="relative group h-full flex items-center" id="nav-dropdown-whoweare">
+          <button aria-expanded="false"
+            class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1.5 transition-all h-full focus:outline-none whitespace-nowrap shrink-0">
+            <span>Who We Are</span>
+            <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180 shrink-0"
+              viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                clip-rule="evenodd" />
+            </svg>
+          </button>
+          <!-- Dropdown Card -->
+          <div
+            class="absolute left-0 top-full pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-56 z-50">
+            <!-- Hover Bridge -->
+            <div class="absolute inset-x-0 -top-3 h-3" aria-hidden="true"></div>
+            <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-0.5">
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors"
+                href="our-story.html">
+                <span>Our Story</span>
               </a>
-              <a href="https://wa.me/919422454693?text=Hello%20Ultech%20Power%2C%20I%20would%20like%20to%20enquire%20about%20your%20solar%20solutions." target="_blank" rel="noopener noreferrer" class="flex items-center gap-3.5 px-4 py-3 hover:bg-emerald-50/60 transition-colors group/talk">
-                <div class="w-9 h-9 rounded-full bg-emerald-50 text-[#16a34a] flex items-center justify-center shrink-0 group-hover/talk:scale-105 transition-transform">
-                  <span class="material-symbols-outlined text-[18px]">chat</span>
-                </div>
-                <div>
-                  <div class="text-sm font-bold text-[#102B50] leading-tight">WhatsApp (Sales)</div>
-                  <div class="text-xs text-gray-500 mt-0.5">+91 94224 54693</div>
-                </div>
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#16a34a] transition-colors"
+                href="vision-mission.html">
+                <span>Vision &amp; Mission</span>
               </a>
-              <a href="contact.html#get-in-touch" class="flex items-center gap-3.5 px-4 py-3 hover:bg-blue-50/60 transition-colors group/talk">
-                <div class="w-9 h-9 rounded-full bg-blue-50 text-[#034EA2] flex items-center justify-center shrink-0 group-hover/talk:scale-105 transition-transform">
-                  <span class="material-symbols-outlined text-[18px]">mail</span>
-                </div>
-                <div>
-                  <div class="text-sm font-bold text-[#102B50] leading-tight">Write to Us</div>
-                  <div class="text-xs text-gray-500 mt-0.5">Send us an enquiry</div>
-                </div>
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-amber-50/70 hover:text-amber-600 transition-colors"
+                href="awards-certificates.html">
+                <span>Awards &amp; Certificates</span>
               </a>
             </div>
           </div>
         </div>
-      </div>
 
-      <button aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu-drawer"
-        class="xl:hidden w-10 h-10 rounded-lg text-gray-700 hover:bg-gray-100 flex items-center justify-center transition-colors"
-        onclick="toggleMobileMenu(true)" type="button">
-        <span class="material-symbols-outlined text-[24px]">menu</span>
-      </button>
-    </div>
-  </div>
-</header>
-
-    <!-- MOBILE SLIDE-IN DRAWER MENU -->
-<div class="fixed inset-0 z-50 bg-black/60 hidden transition-opacity duration-300 backdrop-blur-sm" id="mobile-menu-drawer" onclick="if(event.target===this) toggleMobileMenu(false)">
-  <div class="w-80 max-w-[90vw] bg-white h-full shadow-2xl flex flex-col overflow-y-auto overscroll-contain">
-    <div>
-      <div class="p-5 border-b border-gray-100 flex items-center justify-between">
-        <div class="flex items-center gap-2">
-          <div class="h-10 w-10 rounded-lg bg-white p-0.5 shadow-sm border border-gray-100 flex items-center justify-center">
-            <img src="images/logo.webp" width="48" height="48" loading="eager" fetchpriority="high" alt="Ultech Logo" class="h-full w-full object-contain">
-          </div>
-          <span class="font-display font-extrabold text-lg text-[#003878]">ULTECH <span class="text-[#4CAF50]">POWER</span></span>
-        </div>
-        <button aria-label="Close navigation menu" class="w-11 h-11 rounded-full bg-gray-100 text-gray-600 hover:bg-gray-200 flex items-center justify-center transition-colors" onclick="toggleMobileMenu(false)" type="button">
-          <span class="material-symbols-outlined text-[20px]">close</span>
-        </button>
-      </div>
-
-      <!-- Mobile Nav Links: Accordion-style -->
-      <nav class="p-4 space-y-1" aria-label="Mobile navigation">
-        <!-- Home -->
-        <a class="flex items-center justify-between px-3 py-3 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="index.html" onclick="toggleMobileMenu(false)">
-          <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px] text-[#4CAF50]">home</span>Home</span>
-          <span class="material-symbols-outlined text-[18px] text-gray-400">chevron_right</span>
-        </a>
-
-        <!-- Who We Are -->
-        <div>
-          <button type="button" aria-expanded="false" class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#034EA2] hover:bg-blue-50 transition-colors" onclick="toggleMobileAccordion(this)">
-            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">groups</span>Who We Are</span>
-            <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+        <!-- 3. Products (2-Column Dropdown - Waaree style) -->
+        <div class="relative group h-full flex items-center" id="nav-dropdown-products">
+          <button aria-expanded="false"
+            class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1.5 transition-all h-full focus:outline-none whitespace-nowrap shrink-0">
+            <span>Products</span>
+            <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180 shrink-0"
+              viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                clip-rule="evenodd" />
+            </svg>
           </button>
-          <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="our-story.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">history</span>Our Story
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="vision-mission.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">track_changes</span>Vision &amp; Mission
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="awards-certificates.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">workspace_premium</span>Awards &amp; Certificates
-            </a>
+          <!-- Dropdown Container (Width ~470px, 2-column layout) -->
+          <div
+            class="absolute left-0 top-full pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-[470px] z-50">
+            <!-- Invisible Mouse Hover Bridge -->
+            <div class="absolute inset-x-0 -top-4 h-4" aria-hidden="true"></div>
+            <div class="bg-white rounded-xl shadow-2xl border border-gray-100 overflow-hidden flex">
+              <!-- Left Column: Categories (By Product, By Application) -->
+              <div class="w-44 bg-gray-50/80 p-2.5 border-r border-gray-100 flex flex-col gap-1 shrink-0">
+                <button type="button" id="mega-tab-by-product" onmouseenter="setMegaMenuTab('product')"
+                  onclick="setMegaMenuTab('product')"
+                  class="w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-bold transition-all duration-150 bg-white text-[#4CAF50] shadow-2xs text-left cursor-pointer">
+                  <span>By Product</span>
+                  <svg class="w-3 h-3 text-[#4CAF50] shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd"
+                      d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z"
+                      clip-rule="evenodd" />
+                  </svg>
+                </button>
+                <button type="button" id="mega-tab-by-application" onmouseenter="setMegaMenuTab('application')"
+                  onclick="setMegaMenuTab('application')"
+                  class="w-full flex items-center justify-between px-3 py-2.5 rounded-lg text-xs font-semibold transition-all duration-150 text-gray-600 hover:text-[#034EA2] hover:bg-white/80 text-left cursor-pointer">
+                  <span>By Application</span>
+                  <svg class="w-3 h-3 text-gray-400 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                    <path fill-rule="evenodd"
+                      d="M7.21 14.77a.75.75 0 01.02-1.06L11.168 10 7.23 6.29a.75.75 0 111.04-1.08l4.5 4.25a.75.75 0 010 1.08l-4.5 4.25a.75.75 0 01-1.06-.02z"
+                      clip-rule="evenodd" />
+                  </svg>
+                </button>
+                <div class="mt-auto pt-3 border-t border-gray-200/60">
+                  <a href="products.html"
+                    class="flex items-center gap-1.5 text-[11px] font-bold text-[#034EA2] hover:text-[#4CAF50] transition-colors px-1 py-1">
+                    <span>All Products</span>
+                    <svg class="w-3 h-3 shrink-0" viewBox="0 0 20 20" fill="currentColor">
+                      <path fill-rule="evenodd"
+                        d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z"
+                        clip-rule="evenodd" />
+                    </svg>
+                  </a>
+                </div>
+              </div>
+
+              <!-- Right Column: Clean Text List (Without Image) -->
+              <div class="flex-1 p-2.5 min-w-0 bg-white">
+                <!-- TAB 1: By Product List -->
+                <div id="mega-content-product" class="space-y-0.5">
+                  <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#4CAF50] transition-colors"
+                    href="solar-pump-controllers.html">
+                    <span>Solar Pump Controllers</span>
+                  </a>
+                  <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors"
+                    href="solar-pumps.html">
+                    <span>Solar Pumps &amp; Sets</span>
+                  </a>
+                  <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-amber-50/70 hover:text-amber-600 transition-colors"
+                    href="distribution-boards.html">
+                    <span>Distribution Boards</span>
+                  </a>
+                  <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-purple-50/70 hover:text-purple-700 transition-colors"
+                    href="solar-inverter.html">
+                    <span>Solar Inverters</span>
+                  </a>
+                  <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-sky-50/70 hover:text-sky-600 transition-colors"
+                    href="solar-vfd.html">
+                    <span>Solar VFD Drives</span>
+                  </a>
+                  <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#4CAF50] transition-colors"
+                    href="solar-ups.html">
+                    <span>Solar UPS &amp; Backup</span>
+                  </a>
+                </div>
+
+                <!-- TAB 2: By Application List (Without Image) -->
+                <div id="mega-content-application" class="space-y-0.5 hidden">
+                  <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#4CAF50] transition-colors"
+                    href="solar-agriculture-pump.html">
+                    <span>Solar Agricultural Pumping</span>
+                  </a>
+                  <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors"
+                    href="rooftop-solar.html">
+                    <span>Rooftop Solar Solutions</span>
+                  </a>
+                  <a class="flex items-center px-3 py-2 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#4CAF50] transition-colors"
+                    href="energy-storage.html">
+                    <span>Energy Storage &amp; BESS</span>
+                  </a>
+                </div>
+              </div>
+            </div>
           </div>
         </div>
 
-        <!-- Products -->
-        <div>
-          <button type="button" aria-expanded="false" class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#102B50] hover:bg-blue-50 transition-colors" onclick="toggleMobileAccordion(this)">
-            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">inventory_2</span>Products</span>
-            <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+        <!-- 4. Solutions (Dropdown) -->
+        <div class="relative group h-full flex items-center" id="nav-dropdown-solutions">
+          <button aria-expanded="false"
+            class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1.5 transition-all h-full focus:outline-none whitespace-nowrap shrink-0">
+            <span>Solutions</span>
+            <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180 shrink-0"
+              viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                clip-rule="evenodd" />
+            </svg>
           </button>
-          <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-pump-controllers.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">developer_board</span>Solar Pump Controllers
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-pumps.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">water_drop</span>Solar Pumps
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="distribution-boards.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">electric_meter</span>Distribution Boards
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-inverter.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">bolt</span>Solar Inverters
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-vfd.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">speed</span>Solar VFD
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-ups.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">battery_saver</span>Solar UPS
-            </a>
+          <div
+            class="absolute left-1/2 -translate-x-1/2 top-full pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-64 z-50">
+            <!-- Hover Bridge -->
+            <div class="absolute inset-x-0 -top-3 h-3" aria-hidden="true"></div>
+            <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-0.5">
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors"
+                href="solutions.html">
+                <span>Solutions Overview</span>
+              </a>
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#16a34a] transition-colors"
+                href="solar-agriculture-pump.html">
+                <span>Solar Agriculture Pump</span>
+              </a>
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors"
+                href="rooftop-solar.html">
+                <span>Solar Rooftop Solutions</span>
+              </a>
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#16a34a] transition-colors"
+                href="energy-storage.html">
+                <span>Energy Storage Solutions</span>
+              </a>
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-purple-50/70 hover:text-purple-700 transition-colors"
+                href="industrial-power.html">
+                <span>Industrial Power Solutions</span>
+              </a>
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-sky-50/70 hover:text-sky-600 transition-colors"
+                href="remote-monitoring.html">
+                <span>Remote Monitoring &amp; RMS</span>
+              </a>
+            </div>
           </div>
         </div>
 
-        <!-- Solutions -->
-        <div>
-          <button type="button" aria-expanded="false" class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#102B50] hover:bg-blue-50 transition-colors" onclick="toggleMobileAccordion(this)">
-            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">dashboard</span>Solutions</span>
-            <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+        <!-- 5. People (Dropdown) -->
+        <div class="relative group h-full flex items-center" id="nav-dropdown-people">
+          <button aria-expanded="false"
+            class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1.5 transition-all h-full focus:outline-none whitespace-nowrap shrink-0">
+            <span>People</span>
+            <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180 shrink-0"
+              viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                clip-rule="evenodd" />
+            </svg>
           </button>
-          <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-agriculture-pump.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">water_drop</span>Solar Water Pumping
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="rooftop-solar.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">solar_power</span>Smart Rooftop Solar
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="industrial-power.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">factory</span>Industrial Power Solutions
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="remote-monitoring.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">monitor_heart</span>Smart Monitoring &amp; RMS
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="energy-storage.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">battery_charging_full</span>Energy Storage
-            </a>
+          <div
+            class="absolute left-1/2 -translate-x-1/2 top-full pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-56 z-50">
+            <!-- Hover Bridge -->
+            <div class="absolute inset-x-0 -top-3 h-3" aria-hidden="true"></div>
+            <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-0.5">
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-emerald-50/70 hover:text-[#16a34a] transition-colors"
+                href="life-at-ultech.html">
+                <span>Life at Ultech</span>
+              </a>
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors"
+                href="careers.html">
+                <span>Careers at Ultech</span>
+              </a>
+            </div>
           </div>
         </div>
 
-        <!-- People -->
-        <div>
-          <button type="button" aria-expanded="false" class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#102B50] hover:bg-blue-50 transition-colors" onclick="toggleMobileAccordion(this)">
-            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">diversity_3</span>People</span>
-            <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+        <!-- 6. Blog & Media (Dropdown) -->
+        <div class="relative group h-full flex items-center" id="nav-dropdown-media">
+          <button aria-expanded="false"
+            class="text-[#102B50] hover:text-[#034EA2] flex items-center gap-1.5 transition-all h-full focus:outline-none whitespace-nowrap shrink-0">
+            <span>Blog &amp; Media</span>
+            <svg class="w-3.5 h-3.5 transition-transform duration-200 group-hover:rotate-180 shrink-0"
+              viewBox="0 0 20 20" fill="currentColor">
+              <path fill-rule="evenodd"
+                d="M5.23 7.21a.75.75 0 011.06.02L10 11.168l3.71-3.938a.75.75 0 111.08 1.04l-4.25 4.5a.75.75 0 01-1.08 0l-4.25-4.5a.75.75 0 01.02-1.06z"
+                clip-rule="evenodd" />
+            </svg>
           </button>
-          <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="life-at-ultech.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">diversity_3</span>Life at Ultech
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="careers.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-[#034ea2]">work</span>Careers
-            </a>
+          <div
+            class="absolute right-0 top-full pt-1 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-56 z-50">
+            <!-- Hover Bridge -->
+            <div class="absolute inset-x-0 -top-3 h-3" aria-hidden="true"></div>
+            <div class="bg-white rounded-xl shadow-xl border border-gray-100 p-2 space-y-0.5">
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-blue-50/70 hover:text-[#034EA2] transition-colors"
+                href="blog.html">
+                <span>Blogs &amp; Insights</span>
+              </a>
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-amber-50/70 hover:text-amber-600 transition-colors"
+                href="events.html">
+                <span>Company Events</span>
+              </a>
+              <a class="flex items-center px-3.5 py-2.5 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-purple-50/70 hover:text-purple-700 transition-colors"
+                href="gallery.html">
+                <span>Media &amp; Gallery</span>
+              </a>
+            </div>
           </div>
         </div>
 
-        <!-- Blog & Media -->
-        <div>
-          <button type="button" aria-expanded="false" class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#102B50] hover:bg-blue-50 transition-colors" onclick="toggleMobileAccordion(this)">
-            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">article</span>Blog &amp; Media</span>
-            <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
-          </button>
-          <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="blog.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">article</span>Blogs
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="events.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">event</span>Events
-            </a>
-            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="gallery.html" onclick="toggleMobileMenu(false)">
-              <span class="material-symbols-outlined text-[16px] text-gray-400">photo_library</span>Image Gallery
-            </a>
-          </div>
-        </div>
-
-        <!-- Contact Us -->
-        <a class="flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-white bg-[#034EA2] hover:bg-[#003878] transition-colors mt-2" href="contact.html" onclick="toggleMobileMenu(false)">
-          <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">mail</span>Contact Us</span>
-          <span class="material-symbols-outlined text-[18px]">chevron_right</span>
-        </a>
-
-        <!-- Quick contact strip -->
-        <div class="mt-4 pt-4 border-t border-gray-100 flex items-center gap-3">
-          <a href="tel:18001203551" class="flex-1 flex items-center justify-center gap-2 py-2.5 rounded-lg bg-blue-50 text-[#034EA2] text-xs font-bold hover:bg-blue-100 transition-colors">
-            <span class="material-symbols-outlined text-[18px]">call</span>Call Us
-          </a>
-          <a href="https://wa.me/919422454693?text=Hello%20Ultech%20Power%2C%20I%20would%20like%20to%20enquire%20about%20your%20solar%20solutions." target="_blank" rel="noopener noreferrer" class="flex-1 flex items-center justify-center gap-2 py-2.5 rounded-lg bg-emerald-50 text-[#16a34a] text-xs font-bold hover:bg-emerald-100 transition-colors">
-            <span class="material-symbols-outlined text-[18px]">chat</span>WhatsApp
-          </a>
-        </div>
+        <!-- 7. Contact Us -->
+        <a class="text-[#102B50] hover:text-[#034EA2] transition-all h-full flex items-center whitespace-nowrap shrink-0 font-semibold"
+          href="contact.html">Contact Us</a>
       </nav>
+
+      <!-- Right Actions: Language Switcher & Talk To Us -->
+      <div class="flex items-center gap-1.5 sm:gap-2.5 shrink-0">
+        <!-- Language Dropdown Button -->
+        <div class="relative group" id="nav-dropdown-language">
+          <button aria-expanded="false" aria-label="Select Language" type="button"
+            class="inline-flex items-center gap-1 sm:gap-1.5 px-2 sm:px-3 py-1.5 sm:py-2 rounded-lg border border-gray-200 hover:border-[#034EA2] bg-gray-50/80 hover:bg-white text-[#102B50] hover:text-[#034EA2] text-xs font-bold font-display transition-all duration-200 focus:outline-none cursor-pointer">
+            <span class="material-symbols-outlined text-[16px] text-[#4CAF50]">language</span>
+            <span id="nav-current-lang" class="hidden sm:inline">English</span>
+            <span id="nav-current-lang-short" class="sm:hidden text-[11px]">EN</span>
+            <span
+              class="hidden min-[380px]:inline-block material-symbols-outlined text-[15px] text-gray-400 group-hover:rotate-180 transition-transform duration-200">expand_more</span>
+          </button>
+          <div
+            class="absolute right-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-44 z-50">
+            <div class="bg-white rounded-xl shadow-xl border border-gray-100 overflow-hidden">
+              <div class="px-3.5 py-2 border-b border-gray-100 bg-gray-50/70">
+                <span class="text-[10px] font-bold tracking-[0.14em] uppercase text-gray-500">Language</span>
+              </div>
+              <div class="p-1.5 space-y-0.5">
+                <button type="button" onclick="setSiteLanguage('English')" data-lang-option="English"
+                  class="w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs font-bold text-[#034EA2] bg-blue-50/70 hover:bg-blue-50 transition-colors cursor-pointer text-left">
+                  <span>English</span>
+                  <span class="material-symbols-outlined text-[15px] lang-check text-[#4CAF50]">check</span>
+                </button>
+                <button type="button" onclick="setSiteLanguage('हिन्दी')" data-lang-option="हिन्दी"
+                  class="w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs font-medium text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors cursor-pointer text-left">
+                  <span>हिन्दी (Hindi)</span>
+                  <span class="material-symbols-outlined text-[15px] lang-check text-[#4CAF50] hidden">check</span>
+                </button>
+                <button type="button" onclick="setSiteLanguage('मराठी')" data-lang-option="मराठी"
+                  class="w-full flex items-center justify-between px-3 py-2 rounded-lg text-xs font-medium text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors cursor-pointer text-left">
+                  <span>मराठी (Marathi)</span>
+                  <span class="material-symbols-outlined text-[15px] lang-check text-[#4CAF50] hidden">check</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- TALK TO US Dropdown -->
+        <div class="relative group hidden min-[480px]:block" id="nav-dropdown-talk">
+          <button aria-expanded="false" aria-label="Talk to us" type="button"
+            class="inline-flex items-center gap-1.5 px-3 sm:px-4 py-2 rounded-lg bg-[#034EA2] hover:bg-[#003878] text-white text-xs font-bold font-display uppercase tracking-wider shadow-sm transition-all duration-200 focus:outline-none cursor-pointer">
+            <span class="material-symbols-outlined text-[16px]">call</span>
+            <span class="hidden sm:inline" data-i18n-talk>TALK TO US</span>
+            <span
+              class="material-symbols-outlined text-[15px] group-hover:rotate-180 transition-transform duration-200">expand_more</span>
+          </button>
+          <div
+            class="absolute right-0 top-full pt-2 opacity-0 invisible group-hover:opacity-100 group-hover:visible group-focus-within:opacity-100 group-focus-within:visible transition-all duration-200 w-64 z-50">
+            <div class="bg-white rounded-2xl shadow-xl border border-gray-100 overflow-hidden">
+              <div class="px-4 py-2.5 border-b border-gray-100 bg-gray-50/60">
+                <span class="text-[10px] font-bold tracking-[0.15em] uppercase text-gray-500" data-i18n-talk>TALK TO
+                  US</span>
+              </div>
+              <div class="divide-y divide-gray-100">
+                <a href="tel:18001203551"
+                  class="flex items-center gap-3.5 px-4 py-3 hover:bg-blue-50/60 transition-colors group/talk">
+                  <div
+                    class="w-9 h-9 rounded-full bg-blue-50 text-[#034EA2] flex items-center justify-center shrink-0 group-hover/talk:scale-105 transition-transform">
+                    <span class="material-symbols-outlined text-[18px]">call</span>
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-[#102B50] leading-tight">Service Support</div>
+                    <div class="text-xs text-gray-500 mt-0.5">Toll-Free: 1800 120 3551</div>
+                  </div>
+                </a>
+                <a href="https://wa.me/919422454693?text=Hello%20Ultech%20Power%2C%20I%20would%20like%20to%20enquire%20about%20your%20solar%20solutions."
+                  target="_blank" rel="noopener noreferrer"
+                  class="flex items-center gap-3.5 px-4 py-3 hover:bg-emerald-50/60 transition-colors group/talk">
+                  <div
+                    class="w-9 h-9 rounded-full bg-emerald-50 text-[#16a34a] flex items-center justify-center shrink-0 group-hover/talk:scale-105 transition-transform">
+                    <span class="material-symbols-outlined text-[18px]">chat</span>
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-[#102B50] leading-tight">WhatsApp (Sales)</div>
+                    <div class="text-xs text-gray-500 mt-0.5">+91 94224 54693</div>
+                  </div>
+                </a>
+                <a href="contact.html#get-in-touch"
+                  class="flex items-center gap-3.5 px-4 py-3 hover:bg-blue-50/60 transition-colors group/talk">
+                  <div
+                    class="w-9 h-9 rounded-full bg-blue-50 text-[#034EA2] flex items-center justify-center shrink-0 group-hover/talk:scale-105 transition-transform">
+                    <span class="material-symbols-outlined text-[18px]">mail</span>
+                  </div>
+                  <div>
+                    <div class="text-sm font-bold text-[#102B50] leading-tight">Write to Us</div>
+                    <div class="text-xs text-gray-500 mt-0.5">Send us an enquiry</div>
+                  </div>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <button aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobile-menu-drawer"
+          class="xl:hidden w-10 h-10 rounded-lg text-gray-700 hover:bg-gray-100 flex items-center justify-center transition-colors"
+          onclick="toggleMobileMenu(true)" type="button">
+          <span class="material-symbols-outlined text-[24px]">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- MOBILE SLIDE-IN DRAWER MENU -->
+  <div class="fixed inset-0 z-50 bg-black/60 hidden transition-opacity duration-300 backdrop-blur-sm"
+    id="mobile-menu-drawer" onclick="if(event.target===this) toggleMobileMenu(false)">
+    <div class="w-80 max-w-[90vw] bg-white h-full shadow-2xl flex flex-col overflow-y-auto overscroll-contain">
+      <div>
+        <div class="p-5 border-b border-gray-100 flex items-center justify-between">
+          <div class="flex items-center gap-2">
+            <div
+              class="h-10 w-10 rounded-lg bg-white p-0.5 shadow-sm border border-gray-100 flex items-center justify-center">
+              <img src="images/logo.webp" width="48" height="48" loading="eager" fetchpriority="high" alt="Ultech Logo"
+                class="h-full w-full object-contain">
+            </div>
+            <span class="font-display font-extrabold text-lg text-[#003878]">ULTECH <span
+                class="text-[#4CAF50]">POWER</span></span>
+          </div>
+          <button aria-label="Close navigation menu"
+            class="w-11 h-11 rounded-full bg-gray-100 text-gray-600 hover:bg-gray-200 flex items-center justify-center transition-colors"
+            onclick="toggleMobileMenu(false)" type="button">
+            <span class="material-symbols-outlined text-[20px]">close</span>
+          </button>
+        </div>
+
+        <!-- Mobile Nav Links: Accordion-style -->
+        <nav class="p-4 space-y-1" aria-label="Mobile navigation">
+          <!-- Home -->
+          <a class="flex items-center justify-between px-3 py-3 rounded-lg text-sm font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+            href="index.html" onclick="toggleMobileMenu(false)">
+            <span class="flex items-center gap-2"><span
+                class="material-symbols-outlined text-[18px] text-[#4CAF50]">home</span>Home</span>
+            <span class="material-symbols-outlined text-[18px] text-gray-400">chevron_right</span>
+          </a>
+
+          <!-- Who We Are -->
+          <div>
+            <button type="button" aria-expanded="false"
+              class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#034EA2] hover:bg-blue-50 transition-colors"
+              onclick="toggleMobileAccordion(this)">
+              <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">groups</span>Who
+                We Are</span>
+              <span
+                class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+            </button>
+            <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="our-story.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">history</span>Our Story
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="vision-mission.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">track_changes</span>Vision &amp;
+                Mission
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="awards-certificates.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">workspace_premium</span>Awards &amp;
+                Certificates
+              </a>
+            </div>
+          </div>
+
+          <!-- Products -->
+          <div>
+            <button type="button" aria-expanded="false"
+              class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#102B50] hover:bg-blue-50 transition-colors"
+              onclick="toggleMobileAccordion(this)">
+              <span class="flex items-center gap-2"><span
+                  class="material-symbols-outlined text-[18px]">inventory_2</span>Products</span>
+              <span
+                class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+            </button>
+            <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="solar-pump-controllers.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">developer_board</span>Solar Pump
+                Controllers
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="solar-pumps.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">water_drop</span>Solar Pumps
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="distribution-boards.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">electric_meter</span>Distribution
+                Boards
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="solar-inverter.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">bolt</span>Solar Inverters
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="solar-vfd.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">speed</span>Solar VFD
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="solar-ups.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">battery_saver</span>Solar UPS
+              </a>
+            </div>
+          </div>
+
+          <!-- Solutions -->
+          <div>
+            <button type="button" aria-expanded="false"
+              class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#102B50] hover:bg-blue-50 transition-colors"
+              onclick="toggleMobileAccordion(this)">
+              <span class="flex items-center gap-2"><span
+                  class="material-symbols-outlined text-[18px]">dashboard</span>Solutions</span>
+              <span
+                class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+            </button>
+            <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="solar-agriculture-pump.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">water_drop</span>Solar Water Pumping
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="rooftop-solar.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">solar_power</span>Smart Rooftop Solar
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="industrial-power.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">factory</span>Industrial Power
+                Solutions
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="remote-monitoring.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">monitor_heart</span>Smart Monitoring
+                &amp; RMS
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="energy-storage.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">battery_charging_full</span>Energy
+                Storage
+              </a>
+            </div>
+          </div>
+
+          <!-- People -->
+          <div>
+            <button type="button" aria-expanded="false"
+              class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#102B50] hover:bg-blue-50 transition-colors"
+              onclick="toggleMobileAccordion(this)">
+              <span class="flex items-center gap-2"><span
+                  class="material-symbols-outlined text-[18px]">diversity_3</span>People</span>
+              <span
+                class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+            </button>
+            <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="life-at-ultech.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">diversity_3</span>Life at Ultech
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="careers.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-[#034ea2]">work</span>Careers
+              </a>
+            </div>
+          </div>
+
+          <!-- Blog & Media -->
+          <div>
+            <button type="button" aria-expanded="false"
+              class="mobile-accordion-btn w-full flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-[#102B50] hover:bg-blue-50 transition-colors"
+              onclick="toggleMobileAccordion(this)">
+              <span class="flex items-center gap-2"><span
+                  class="material-symbols-outlined text-[18px]">article</span>Blog &amp; Media</span>
+              <span
+                class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
+            </button>
+            <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="blog.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">article</span>Blogs
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="events.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">event</span>Events
+              </a>
+              <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors"
+                href="gallery.html" onclick="toggleMobileMenu(false)">
+                <span class="material-symbols-outlined text-[16px] text-gray-400">photo_library</span>Image Gallery
+              </a>
+            </div>
+          </div>
+
+          <!-- Contact Us -->
+          <a class="flex items-center justify-between px-3 py-3 rounded-lg text-sm font-bold text-white bg-[#034EA2] hover:bg-[#003878] transition-colors mt-2"
+            href="contact.html" onclick="toggleMobileMenu(false)">
+            <span class="flex items-center gap-2"><span class="material-symbols-outlined text-[18px]">mail</span>Contact
+              Us</span>
+            <span class="material-symbols-outlined text-[18px]">chevron_right</span>
+          </a>
+
+          <!-- Quick contact strip -->
+          <div class="mt-4 pt-4 border-t border-gray-100 flex items-center gap-3">
+            <a href="tel:18001203551"
+              class="flex-1 flex items-center justify-center gap-2 py-2.5 rounded-lg bg-blue-50 text-[#034EA2] text-xs font-bold hover:bg-blue-100 transition-colors">
+              <span class="material-symbols-outlined text-[18px]">call</span>Call Us
+            </a>
+            <a href="https://wa.me/919422454693?text=Hello%20Ultech%20Power%2C%20I%20would%20like%20to%20enquire%20about%20your%20solar%20solutions."
+              target="_blank" rel="noopener noreferrer"
+              class="flex-1 flex items-center justify-center gap-2 py-2.5 rounded-lg bg-emerald-50 text-[#16a34a] text-xs font-bold hover:bg-emerald-100 transition-colors">
+              <span class="material-symbols-outlined text-[18px]">chat</span>WhatsApp
+            </a>
+          </div>
+        </nav>
+      </div>
     </div>
   </div>
-</div>
 
   <script>
     // Mobile menu open/close (Unified Accordion Drawer)
@@ -900,30 +1069,30 @@
     });
 
     // 3. Form Submit with Toast Feedback
-      function handleFormSubmit(e) {
-    e.preventDefault();
-    const form = e.target;
-    // Honeypot check: if the hidden _gotcha field is filled, it's a bot
-    const honeypot = form.querySelector('input[name="_gotcha"]');
-    if (honeypot && honeypot.value) { return; }
-    // ───────────────────────────────────────────────────────────────
-    // FORM ENDPOINT: To activate email delivery, replace the action
-    // attribute on the <form> tag with your Formspree endpoint:
-    //   <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
-    // Until configured, this form collects input but does NOT send data.
-    // ───────────────────────────────────────────────────────────────
-    const hasEndpoint = form.action && !form.action.endsWith('#') && form.action !== window.location.href;
-    if (hasEndpoint) {
-      // Real submission — Formspree/backend handles it
-      return; // let the native form submit proceed
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      const form = e.target;
+      // Honeypot check: if the hidden _gotcha field is filled, it's a bot
+      const honeypot = form.querySelector('input[name="_gotcha"]');
+      if (honeypot && honeypot.value) { return; }
+      // ───────────────────────────────────────────────────────────────
+      // FORM ENDPOINT: To activate email delivery, replace the action
+      // attribute on the <form> tag with your Formspree endpoint:
+      //   <form action="https://formspree.io/f/YOUR_FORM_ID" method="POST">
+      // Until configured, this form collects input but does NOT send data.
+      // ───────────────────────────────────────────────────────────────
+      const hasEndpoint = form.action && !form.action.endsWith('#') && form.action !== window.location.href;
+      if (hasEndpoint) {
+        // Real submission — Formspree/backend handles it
+        return; // let the native form submit proceed
+      }
+      // No endpoint configured — show honest pending notice
+      form.reset();
+      showToast(
+        "Enquiry Received — Setup Pending",
+        "Thank you for your message. Our email endpoint is being configured. For immediate help, WhatsApp +91 94224 54693 or call Service Toll-Free 1800 120 3551."
+      );
     }
-    // No endpoint configured — show honest pending notice
-    form.reset();
-    showToast(
-      "Enquiry Received — Setup Pending",
-      "Thank you for your message. Our email endpoint is being configured. For immediate help, WhatsApp +91 94224 54693 or call Service Toll-Free 1800 120 3551."
-    );
-  }
 
     function showToast(title, desc) {
       const toast = document.getElementById('toast-notification');
@@ -942,186 +1111,200 @@
       }, 4500);
     }
 
-// 5. Global Escape key handler
+    // 5. Global Escape key handler
     document.addEventListener('keydown', (e) => {
       if (e.key === 'Escape') {
         toggleMobileMenu(false);
         if (typeof closeLeaderBio === 'function') closeLeaderBio();
       }
     });
-  
 
-  // Language Switcher (English, हिन्दी, मराठी)
-  const ultechTranslations = {
-    'हिन्दी': {
-      'Home': 'होम',
-      'Who We Are': 'हमारे बारे में',
-      'Products': 'उत्पाद',
-      'Solutions': 'समाधान',
-      'People & Careers': 'करियर',
-      'Media & Updates': 'मीडिया और अपडेट',
-      'TALK TO US': 'संपर्क करें',
-      'Call Us': 'कॉल करें',
-      'WhatsApp': 'व्हाट्सएप',
-      'Chat with our team': 'हमारी टीम से चैट करें',
-      'Write to Us': 'हमें लिखें',
-      'Send us an enquiry': 'पूछताछ भेजें',
-      'OUR CAPACITY': 'हमारी क्षमता',
-      'EXPLORE PRODUCTS': 'उत्पाद देखें'
-    },
-    'मराठी': {
-      'Home': 'मुख्यपृष्ठ',
-      'Who We Are': 'आमच्याबद्दल',
-      'Products': 'उत्पादने',
-      'Solutions': 'सोल्यूशन्स',
-      'People & Careers': 'करिअर',
-      'Media & Updates': 'मीडिया आणि अपडेट्स',
-      'TALK TO US': 'संपर्क साधा',
-      'Call Us': 'कॉल करा',
-      'WhatsApp': 'व्हॉट्सअॅप',
-      'Chat with our team': 'आमच्या टीमशी चॅट करा',
-      'Write to Us': 'आम्हाला लिहा',
-      'Send us an enquiry': 'चौकशी पाठवा',
-      'OUR CAPACITY': 'आमची क्षमता',
-      'EXPLORE PRODUCTS': 'उत्पादने पहा'
-    }
-  };
 
-  function setSiteLanguage(lang, silent) {
-    const shortMap = { 'English': 'EN', 'हिन्दी': 'HI', 'मराठी': 'MR' };
-    const currentLangEl = document.getElementById('nav-current-lang');
-    const currentShortEl = document.getElementById('nav-current-lang-short');
-    if (currentLangEl) currentLangEl.textContent = lang;
-    if (currentShortEl) currentShortEl.textContent = shortMap[lang] || 'EN';
-
-    // Update dropdown options
-    document.querySelectorAll('[data-lang-option]').forEach(btn => {
-      const optLang = btn.getAttribute('data-lang-option');
-      const checkIcon = btn.querySelector('.lang-check');
-      if (optLang === lang) {
-        btn.classList.add('font-bold', 'text-[#034EA2]', 'bg-blue-50/70');
-        btn.classList.remove('font-medium', 'text-[#102B50]');
-        if (checkIcon) checkIcon.classList.remove('hidden');
-      } else {
-        btn.classList.remove('font-bold', 'text-[#034EA2]', 'bg-blue-50/70');
-        btn.classList.add('font-medium', 'text-[#102B50]');
-        if (checkIcon) checkIcon.classList.add('hidden');
+    // Language Switcher (English, हिन्दी, मराठी)
+    const ultechTranslations = {
+      'हिन्दी': {
+        'Home': 'होम',
+        'Who We Are': 'हमारे बारे में',
+        'Products': 'उत्पाद',
+        'Solutions': 'समाधान',
+        'People & Careers': 'करियर',
+        'Media & Updates': 'मीडिया और अपडेट',
+        'TALK TO US': 'संपर्क करें',
+        'Call Us': 'कॉल करें',
+        'WhatsApp': 'व्हाट्सएप',
+        'Chat with our team': 'हमारी टीम से चैट करें',
+        'Write to Us': 'हमें लिखें',
+        'Send us an enquiry': 'पूछताछ भेजें',
+        'OUR CAPACITY': 'हमारी क्षमता',
+        'EXPLORE PRODUCTS': 'उत्पाद देखें'
+      },
+      'मराठी': {
+        'Home': 'मुख्यपृष्ठ',
+        'Who We Are': 'आमच्याबद्दल',
+        'Products': 'उत्पादने',
+        'Solutions': 'सोल्यूशन्स',
+        'People & Careers': 'करिअर',
+        'Media & Updates': 'मीडिया आणि अपडेट्स',
+        'TALK TO US': 'संपर्क साधा',
+        'Call Us': 'कॉल करा',
+        'WhatsApp': 'व्हॉट्सअॅप',
+        'Chat with our team': 'आमच्या टीमशी चॅट करा',
+        'Write to Us': 'आम्हाला लिहा',
+        'Send us an enquiry': 'चौकशी पाठवा',
+        'OUR CAPACITY': 'आमची क्षमता',
+        'EXPLORE PRODUCTS': 'उत्पादने पहा'
       }
-    });
+    };
 
-    // Apply lightweight UI translation for navbar, talk-to-us & hero CTAs
-    const dict = ultechTranslations[lang] || {};
-    const targets = document.querySelectorAll('#main-header nav a, #main-header nav button > span:first-child, #nav-dropdown-talk [data-i18n-talk], #nav-dropdown-talk .text-sm, #nav-dropdown-talk .text-xs, #hero-capacity-cta > span:first-child, #hero-slide-cta-text');
-    targets.forEach(el => {
-      if (!el.dataset.origText) {
-        const directText = Array.from(el.childNodes).filter(n => n.nodeType === 3).map(n => n.textContent).join('').trim();
-        if (directText && el.children.length === 0) {
-          el.dataset.origText = el.textContent.trim();
+    function setSiteLanguage(lang, silent) {
+      const shortMap = { 'English': 'EN', 'हिन्दी': 'HI', 'मराठी': 'MR' };
+      const currentLangEl = document.getElementById('nav-current-lang');
+      const currentShortEl = document.getElementById('nav-current-lang-short');
+      if (currentLangEl) currentLangEl.textContent = lang;
+      if (currentShortEl) currentShortEl.textContent = shortMap[lang] || 'EN';
+
+      // Update dropdown options
+      document.querySelectorAll('[data-lang-option]').forEach(btn => {
+        const optLang = btn.getAttribute('data-lang-option');
+        const checkIcon = btn.querySelector('.lang-check');
+        if (optLang === lang) {
+          btn.classList.add('font-bold', 'text-[#034EA2]', 'bg-blue-50/70');
+          btn.classList.remove('font-medium', 'text-[#102B50]');
+          if (checkIcon) checkIcon.classList.remove('hidden');
+        } else {
+          btn.classList.remove('font-bold', 'text-[#034EA2]', 'bg-blue-50/70');
+          btn.classList.add('font-medium', 'text-[#102B50]');
+          if (checkIcon) checkIcon.classList.add('hidden');
         }
+      });
+
+      // Apply lightweight UI translation for navbar, talk-to-us & hero CTAs
+      const dict = ultechTranslations[lang] || {};
+      const targets = document.querySelectorAll('#main-header nav a, #main-header nav button > span:first-child, #nav-dropdown-talk [data-i18n-talk], #nav-dropdown-talk .text-sm, #nav-dropdown-talk .text-xs, #hero-capacity-cta > span:first-child, #hero-slide-cta-text');
+      targets.forEach(el => {
+        if (!el.dataset.origText) {
+          const directText = Array.from(el.childNodes).filter(n => n.nodeType === 3).map(n => n.textContent).join('').trim();
+          if (directText && el.children.length === 0) {
+            el.dataset.origText = el.textContent.trim();
+          }
+        }
+        const orig = el.dataset.origText;
+        if (orig) {
+          el.textContent = (lang !== 'English' && dict[orig]) ? dict[orig] : orig;
+        }
+      });
+
+      // Close dropdown after click
+      const langGroup = document.getElementById('nav-dropdown-language');
+      if (langGroup) {
+        langGroup.classList.remove('is-open');
+        const btn = langGroup.querySelector('button[aria-expanded]');
+        if (btn) btn.setAttribute('aria-expanded', 'false');
       }
-      const orig = el.dataset.origText;
-      if (orig) {
-        el.textContent = (lang !== 'English' && dict[orig]) ? dict[orig] : orig;
+      if (document.activeElement && document.activeElement.closest && document.activeElement.closest('#nav-dropdown-language')) {
+        document.activeElement.blur();
       }
+
+      try { localStorage.setItem('ultech_lang', lang); } catch (e) { }
+
+      if (!silent && typeof showToast === 'function') {
+        const toastMsg = lang === 'English' ? 'Language set to English' : (lang === 'हिन्दी' ? 'भाषा हिन्दी में बदली गई' : 'भाषा मराठीत बदलली');
+        showToast('Language Updated', toastMsg);
+      }
+    }
+
+    document.addEventListener('DOMContentLoaded', () => {
+      try {
+        const saved = localStorage.getItem('ultech_lang');
+        if (saved && (saved === 'English' || saved === 'हिन्दी' || saved === 'मराठी')) {
+          setSiteLanguage(saved, true);
+        }
+      } catch (e) { }
     });
-
-    // Close dropdown after click
-    const langGroup = document.getElementById('nav-dropdown-language');
-    if (langGroup) {
-      langGroup.classList.remove('is-open');
-      const btn = langGroup.querySelector('button[aria-expanded]');
-      if (btn) btn.setAttribute('aria-expanded', 'false');
-    }
-    if (document.activeElement && document.activeElement.closest && document.activeElement.closest('#nav-dropdown-language')) {
-      document.activeElement.blur();
-    }
-
-    try { localStorage.setItem('ultech_lang', lang); } catch (e) {}
-
-    if (!silent && typeof showToast === 'function') {
-      const toastMsg = lang === 'English' ? 'Language set to English' : (lang === 'हिन्दी' ? 'भाषा हिन्दी में बदली गई' : 'भाषा मराठीत बदलली');
-      showToast('Language Updated', toastMsg);
-    }
-  }
-
-  document.addEventListener('DOMContentLoaded', () => {
-    try {
-      const saved = localStorage.getItem('ultech_lang');
-      if (saved && (saved === 'English' || saved === 'हिन्दी' || saved === 'मराठी')) {
-        setSiteLanguage(saved, true);
-      }
-    } catch (e) {}
-  });
 
   </script>
 
-  <main id="main-content" class="w-full flex-grow"><!-- 3. HERO SECTION (RESPONSIVE VIDEO & 3-SLIDE DYNAMIC CAROUSEL SHOWCASE) -->
+  <main id="main-content" class="w-full flex-grow">
+    <!-- 3. HERO SECTION (RESPONSIVE VIDEO & 3-SLIDE DYNAMIC CAROUSEL SHOWCASE) -->
     <!-- SAATVIK-STYLE CINEMATIC HERO SECTION -->
-    <section class="relative w-full h-[calc(100vh-4rem)] md:h-[calc(100vh-5rem)] min-h-[540px] sm:min-h-[640px] max-h-[940px] flex items-end overflow-hidden bg-[#0A1017] text-white select-none" id="hero-slider-section">
-      
+    <section
+      class="relative w-full h-[calc(100vh-4rem)] md:h-[calc(100vh-5rem)] min-h-[540px] sm:min-h-[640px] max-h-[940px] flex items-end overflow-hidden bg-[#0A1017] text-white select-none"
+      id="hero-slider-section">
+
       <!-- Background Media Container (3 Panoramic Slides with Ken Burns Zoom & Crossfade) -->
       <div class="absolute inset-0 z-0 overflow-hidden" id="hero-media-container">
         <!-- Slide 1: 3-Second Hero Solar Video -->
         <div class="hero-slide absolute inset-0 z-0 active" data-hero-slide="0" style="transform: none;">
-          <video id="hero-slide-video" class="w-full h-full object-cover object-center" autoplay muted loop playsinline preload="auto">
+          <video id="hero-slide-video" class="w-full h-full object-cover object-center" autoplay muted loop playsinline
+            preload="auto">
             <source src="images/Solar%20hero%20slide%201.mp4" type="video/mp4">
           </video>
         </div>
         <!-- Slide 2: Next-Gen Solar Pump Controllers & Clean Energy -->
         <div class="hero-slide absolute inset-0 z-0 inactive" data-hero-slide="1">
-          <img decoding="async" loading="eager" alt="Ultech Precision Power Electronics & Controllers" class="w-full h-full object-cover object-center" src="images/panoramic-renewable.webp">
+          <img decoding="async" loading="eager" alt="Ultech Precision Power Electronics & Controllers"
+            class="w-full h-full object-cover object-center" src="images/panoramic-renewable.webp">
         </div>
         <!-- Slide 3: Commercial & Industrial Solar Array -->
         <div class="hero-slide absolute inset-0 z-0 inactive" data-hero-slide="2">
-          <img decoding="async" loading="eager" alt="Commercial & Industrial Rooftop Solar Solutions" class="w-full h-full object-cover object-center" src="images/rooftop-ci-modern.webp">
+          <img decoding="async" loading="eager" alt="Commercial & Industrial Rooftop Solar Solutions"
+            class="w-full h-full object-cover object-center" src="images/rooftop-ci-modern.webp">
         </div>
 
         <!-- Subtle Low-Opacity Gradient Overlays (Keeps Media Bright While Improving Text Contrast) -->
-        <div class="absolute inset-0 bg-gradient-to-t from-black/45 via-black/15 to-transparent z-[2] pointer-events-none"></div>
-        <div class="absolute inset-0 bg-gradient-to-r from-black/35 via-black/10 to-transparent z-[2] pointer-events-none"></div>
+        <div
+          class="absolute inset-0 bg-gradient-to-t from-black/45 via-black/15 to-transparent z-[2] pointer-events-none">
+        </div>
+        <div
+          class="absolute inset-0 bg-gradient-to-r from-black/35 via-black/10 to-transparent z-[2] pointer-events-none">
+        </div>
       </div>
 
       <!-- Left Screen-Edge Arrow Navigation (Saatvik Style) -->
-      <button type="button" onclick="prevHeroSlide()" aria-label="Previous Slide" class="absolute left-3 sm:left-6 lg:left-8 top-[28%] sm:top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 border border-white/30 hover:border-white bg-black/30 hover:bg-black/70 text-white flex items-center justify-center transition-all duration-200 backdrop-blur-xs cursor-pointer group shadow-lg">
-        <span class="material-symbols-outlined text-[20px] sm:text-[24px] group-hover:-translate-x-0.5 transition-transform">chevron_left</span>
+      <button type="button" onclick="prevHeroSlide()" aria-label="Previous Slide"
+        class="absolute left-3 sm:left-6 lg:left-8 top-[28%] sm:top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 border border-white/30 hover:border-white bg-black/30 hover:bg-black/70 text-white flex items-center justify-center transition-all duration-200 backdrop-blur-xs cursor-pointer group shadow-lg">
+        <span
+          class="material-symbols-outlined text-[20px] sm:text-[24px] group-hover:-translate-x-0.5 transition-transform">chevron_left</span>
       </button>
 
       <!-- Right Screen-Edge Arrow Navigation (Saatvik Style) -->
-      <button type="button" onclick="nextHeroSlide()" aria-label="Next Slide" class="absolute right-3 sm:right-6 lg:right-8 top-[28%] sm:top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 border border-white/30 hover:border-white bg-black/30 hover:bg-black/70 text-white flex items-center justify-center transition-all duration-200 backdrop-blur-xs cursor-pointer group shadow-lg">
-        <span class="material-symbols-outlined text-[20px] sm:text-[24px] group-hover:translate-x-0.5 transition-transform">chevron_right</span>
+      <button type="button" onclick="nextHeroSlide()" aria-label="Next Slide"
+        class="absolute right-3 sm:right-6 lg:right-8 top-[28%] sm:top-1/2 -translate-y-1/2 z-30 w-10 h-10 sm:w-12 sm:h-12 border border-white/30 hover:border-white bg-black/30 hover:bg-black/70 text-white flex items-center justify-center transition-all duration-200 backdrop-blur-xs cursor-pointer group shadow-lg">
+        <span
+          class="material-symbols-outlined text-[20px] sm:text-[24px] group-hover:translate-x-0.5 transition-transform">chevron_right</span>
       </button>
 
       <!-- Bottom-Left Content Container (Saatvik Style) -->
       <div class="relative z-20 max-w-[1440px] mx-auto px-4 sm:px-16 lg:px-24 pb-8 sm:pb-14 lg:pb-16 w-full">
         <!-- Dynamic Slide Text Block (Shown on slide 1 & 2; hidden on slide 3) -->
         <div class="max-w-4xl transition-all duration-300 ease-in-out" id="hero-text-content">
-          
+
           <!-- Eyebrow with High-Contrast Amber Gold Accent Rule -->
-          <div class="flex items-center gap-3 mb-3.5" id="hero-slide-eyebrow-wrap">
-            <span class="w-7 sm:w-10 h-[2.5px] bg-[#FBBF24] shadow-sm"></span>
+          <div class="flex items-center gap-3 mb-3.5 hero-anim-eyebrow hero-animate" id="hero-slide-eyebrow-wrap">
+            <span class="hero-eyebrow-rule w-7 sm:w-10 h-[2.5px] bg-[#FBBF24] shadow-sm"></span>
             <span class="text-xs sm:text-sm lg:text-base font-bold tracking-[0.22em] uppercase text-[#FBBF24] drop-shadow-[0_2px_6px_rgba(0,0,0,0.85)]" id="hero-slide-eyebrow">
               ULTECH POWER SOLUTIONS
             </span>
           </div>
 
           <!-- Bold Display Headline -->
-          <h1 class="font-display font-extrabold text-[34px] sm:text-[52px] lg:text-[64px] xl:text-[72px] text-white tracking-tight leading-[1.08] mb-4 drop-shadow-[0_3px_12px_rgba(0,0,0,0.75)]" id="hero-slide-title">
+          <h1 class="font-display font-extrabold text-[34px] sm:text-[52px] lg:text-[64px] xl:text-[72px] text-white tracking-tight leading-[1.08] mb-4 drop-shadow-[0_3px_12px_rgba(0,0,0,0.75)] hero-anim-title hero-animate" id="hero-slide-title">
             Powering India's<br>Solar Future
           </h1>
 
           <!-- Dot-Separated Products Subtitle -->
-          <p class="text-sm sm:text-base lg:text-lg xl:text-[20px] text-white/95 font-medium tracking-wide mb-7 leading-relaxed drop-shadow-[0_2px_8px_rgba(0,0,0,0.75)] max-w-3xl" id="hero-slide-products">
+          <p class="text-sm sm:text-base lg:text-lg xl:text-[20px] text-white/95 font-medium tracking-wide mb-7 leading-relaxed drop-shadow-[0_2px_8px_rgba(0,0,0,0.75)] max-w-3xl hero-anim-subtitle hero-animate" id="hero-slide-products">
             Smart Solar Pumps &bull; High-Precision Controllers &bull; Turnkey PM-KUSUM Systems
           </p>
         </div>
 
         <!-- Sleek Brand Action Buttons (Shown across Slides 1, 2 & 3) -->
-        <div class="mb-7 flex flex-wrap items-center gap-3.5" id="hero-slide-cta-wrap">
+        <div class="mb-7 flex flex-wrap items-center gap-3.5 hero-anim-cta hero-animate" id="hero-slide-cta-wrap">
           <a id="hero-capacity-cta" href="#about" class="inline-flex items-center gap-2 px-5 sm:px-7 py-3 sm:py-3.5 border border-white/50 hover:border-white bg-black/25 hover:bg-white text-white hover:text-[#0B192C] font-display font-bold text-xs sm:text-sm uppercase tracking-wider backdrop-blur-xs transition-all duration-300 group shadow-lg">
             <span>OUR CAPACITY</span>
             <span class="material-symbols-outlined text-[17px] sm:text-[18px] group-hover:translate-x-1 transition-transform">chevron_right</span>
           </a>
-          <a id="hero-slide-cta" href="products.html" class="inline-flex items-center gap-2 px-5 sm:px-7 py-3 sm:py-3.5 border border-[#4CAF50] bg-[#4CAF50] hover:bg-[#3d9440] hover:border-[#3d9440] text-white font-display font-bold text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 group shadow-lg">
+          <a id="hero-slide-cta" href="products.html" class="btn-shimmer-wrap inline-flex items-center gap-2 px-5 sm:px-7 py-3 sm:py-3.5 border border-[#4CAF50] bg-[#4CAF50] hover:bg-[#3d9440] hover:border-[#3d9440] text-white font-display font-bold text-xs sm:text-sm uppercase tracking-wider transition-all duration-300 group shadow-lg">
             <span id="hero-slide-cta-text">EXPLORE PRODUCTS</span>
             <span class="material-symbols-outlined text-[17px] sm:text-[18px] group-hover:translate-x-1 transition-transform">chevron_right</span>
           </a>
@@ -1131,13 +1314,19 @@
         <div class="flex flex-wrap items-center gap-3 sm:gap-4 pt-1">
           <!-- 3 Horizontal Segment Progress Bars -->
           <div class="flex items-center gap-2" id="hero-progress-bars">
-            <button type="button" onclick="goToHeroSlide(0)" class="hero-bar h-[3px] w-10 sm:w-14 rounded-full bg-white/30 overflow-hidden relative cursor-pointer" aria-label="Slide 1">
+            <button type="button" onclick="goToHeroSlide(0)"
+              class="hero-bar h-[3px] w-10 sm:w-14 rounded-full bg-white/30 overflow-hidden relative cursor-pointer"
+              aria-label="Slide 1">
               <div class="hero-bar-fill h-full bg-[#4CAF50] w-full transition-all duration-300"></div>
             </button>
-            <button type="button" onclick="goToHeroSlide(1)" class="hero-bar h-[3px] w-10 sm:w-14 rounded-full bg-white/30 overflow-hidden relative cursor-pointer" aria-label="Slide 2">
+            <button type="button" onclick="goToHeroSlide(1)"
+              class="hero-bar h-[3px] w-10 sm:w-14 rounded-full bg-white/30 overflow-hidden relative cursor-pointer"
+              aria-label="Slide 2">
               <div class="hero-bar-fill h-full bg-[#4CAF50] w-0 transition-all duration-300"></div>
             </button>
-            <button type="button" onclick="goToHeroSlide(2)" class="hero-bar h-[3px] w-10 sm:w-14 rounded-full bg-white/30 overflow-hidden relative cursor-pointer" aria-label="Slide 3">
+            <button type="button" onclick="goToHeroSlide(2)"
+              class="hero-bar h-[3px] w-10 sm:w-14 rounded-full bg-white/30 overflow-hidden relative cursor-pointer"
+              aria-label="Slide 3">
               <div class="hero-bar-fill h-full bg-[#4CAF50] w-0 transition-all duration-300"></div>
             </button>
           </div>
@@ -1145,13 +1334,17 @@
           <!-- Controls: Pause/Play & Mute/Unmute Side-by-Side -->
           <div class="flex items-center gap-2">
             <!-- PAUSE / PLAY Button -->
-            <button type="button" onclick="toggleHeroAutoplay()" class="flex items-center gap-1.5 px-3 py-1 rounded-full border border-white/30 bg-black/30 hover:bg-black/60 text-white text-[10px] font-bold tracking-wider uppercase backdrop-blur-xs transition-colors cursor-pointer" aria-label="Pause or play slide autoplay">
+            <button type="button" onclick="toggleHeroAutoplay()"
+              class="flex items-center gap-1.5 px-3 py-1 rounded-full border border-white/30 bg-black/30 hover:bg-black/60 text-white text-[10px] font-bold tracking-wider uppercase backdrop-blur-xs transition-colors cursor-pointer"
+              aria-label="Pause or play slide autoplay">
               <span class="material-symbols-outlined text-[14px]" id="hero-pause-icon">pause</span>
               <span id="hero-pause-text">PAUSE SLIDES</span>
             </button>
 
             <!-- MUTE / UNMUTE Button (Saatvik Style) -->
-            <button type="button" onclick="toggleHeroSound()" id="hero-sound-btn" class="flex items-center gap-1.5 px-3 py-1 rounded-full border border-white/30 bg-black/30 hover:bg-black/60 text-white text-[10px] font-bold tracking-wider uppercase backdrop-blur-xs transition-colors cursor-pointer" aria-label="Mute or unmute sound">
+            <button type="button" onclick="toggleHeroSound()" id="hero-sound-btn"
+              class="flex items-center gap-1.5 px-3 py-1 rounded-full border border-white/30 bg-black/30 hover:bg-black/60 text-white text-[10px] font-bold tracking-wider uppercase backdrop-blur-xs transition-colors cursor-pointer"
+              aria-label="Mute or unmute sound">
               <span class="material-symbols-outlined text-[14px]" id="hero-sound-icon">volume_off</span>
               <span id="hero-sound-text">UNMUTE</span>
             </button>
@@ -1166,102 +1359,142 @@
       <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8">
         <div class="relative pt-2 pb-10 sm:pb-12 lg:pb-16 mb-8 overflow-hidden" id="kinetic-manifesto-container">
           <!-- Subtle Orbital Rings Background (Waaree Reference Composition) -->
-          <div aria-hidden="true" class="hidden lg:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[820px] xl:w-[980px] h-[540px] rounded-full border border-slate-200/50 pointer-events-none"></div>
-          <div aria-hidden="true" class="hidden lg:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[1080px] xl:w-[1240px] h-[680px] rounded-full border border-slate-200/35 pointer-events-none"></div>
+          <div aria-hidden="true"
+            class="hidden lg:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[820px] xl:w-[980px] h-[540px] rounded-full border border-slate-200/50 pointer-events-none">
+          </div>
+          <div aria-hidden="true"
+            class="hidden lg:block absolute left-1/2 top-1/2 -translate-x-1/2 -translate-y-1/2 w-[1080px] xl:w-[1240px] h-[680px] rounded-full border border-slate-200/35 pointer-events-none">
+          </div>
 
           <!-- 4 Small Circular Floating Framing Images (Desktop Outer Perimeter Orbit) -->
-          <div class="hidden lg:block absolute left-4 xl:left-8 top-20 xl:top-16 z-10 w-20 h-20 xl:w-24 xl:h-24 2xl:w-28 2xl:h-28 rounded-full aspect-square overflow-hidden shadow-md border-2 border-white ring-1 ring-slate-200/80 bg-white animate-orbit-float-1 hover:scale-110 transition-transform duration-300">
-            <img src="images/rooftop-ci-modern.webp" alt="Commercial Rooftop Solar Plant" loading="eager" decoding="async" class="w-full h-full object-cover">
+          <div
+            class="hidden lg:block absolute left-4 xl:left-8 top-20 xl:top-16 z-10 w-20 h-20 xl:w-24 xl:h-24 2xl:w-28 2xl:h-28 rounded-full aspect-square overflow-hidden shadow-md border-2 border-white ring-1 ring-slate-200/80 bg-white animate-orbit-float-1 hover:scale-110 transition-transform duration-300">
+            <img src="images/rooftop-ci-modern.webp" alt="Commercial Rooftop Solar Plant" loading="eager"
+              decoding="async" class="w-full h-full object-cover">
           </div>
-          <div class="hidden lg:block absolute left-8 xl:left-16 bottom-24 z-10 w-20 h-20 xl:w-24 xl:h-24 2xl:w-28 2xl:h-28 rounded-full aspect-square overflow-hidden shadow-md border-2 border-white ring-1 ring-slate-200/80 bg-white animate-orbit-float-2 hover:scale-110 transition-transform duration-300">
-            <img src="images/solar-pump-field.webp" alt="Agricultural Solar Water Pumping" loading="eager" decoding="async" class="w-full h-full object-cover">
+          <div
+            class="hidden lg:block absolute left-8 xl:left-16 bottom-24 z-10 w-20 h-20 xl:w-24 xl:h-24 2xl:w-28 2xl:h-28 rounded-full aspect-square overflow-hidden shadow-md border-2 border-white ring-1 ring-slate-200/80 bg-white animate-orbit-float-2 hover:scale-110 transition-transform duration-300">
+            <img src="images/solar-pump-field.webp" alt="Agricultural Solar Water Pumping" loading="eager"
+              decoding="async" class="w-full h-full object-cover">
           </div>
-          <div class="hidden lg:block absolute right-4 xl:right-8 top-24 xl:top-20 z-10 w-20 h-20 xl:w-24 xl:h-24 2xl:w-28 2xl:h-28 rounded-full aspect-square overflow-hidden shadow-md border-2 border-white ring-1 ring-slate-200/80 bg-white animate-orbit-float-3 hover:scale-110 transition-transform duration-300">
-            <img src="images/pune-manufacturing-facility.webp" alt="Pune Automated Solar Manufacturing" loading="eager" decoding="async" class="w-full h-full object-cover">
+          <div
+            class="hidden lg:block absolute right-4 xl:right-8 top-24 xl:top-20 z-10 w-20 h-20 xl:w-24 xl:h-24 2xl:w-28 2xl:h-28 rounded-full aspect-square overflow-hidden shadow-md border-2 border-white ring-1 ring-slate-200/80 bg-white animate-orbit-float-3 hover:scale-110 transition-transform duration-300">
+            <img src="images/pune-manufacturing-facility.webp" alt="Pune Automated Solar Manufacturing" loading="eager"
+              decoding="async" class="w-full h-full object-cover">
           </div>
-          <div class="hidden lg:block absolute right-8 xl:right-16 bottom-20 z-10 w-20 h-20 xl:w-24 xl:h-24 2xl:w-28 2xl:h-28 rounded-full aspect-square overflow-hidden shadow-md border-2 border-white ring-1 ring-slate-200/80 bg-white animate-orbit-float-4 hover:scale-110 transition-transform duration-300">
-            <img src="images/floating-solar-reservoir.webp" alt="Floating Solar Power Infrastructure" loading="eager" decoding="async" class="w-full h-full object-cover">
+          <div
+            class="hidden lg:block absolute right-8 xl:right-16 bottom-20 z-10 w-20 h-20 xl:w-24 xl:h-24 2xl:w-28 2xl:h-28 rounded-full aspect-square overflow-hidden shadow-md border-2 border-white ring-1 ring-slate-200/80 bg-white animate-orbit-float-4 hover:scale-110 transition-transform duration-300">
+            <img src="images/floating-solar-reservoir.webp" alt="Floating Solar Power Infrastructure" loading="eager"
+              decoding="async" class="w-full h-full object-cover">
           </div>
 
           <!-- Sungrow-Style Minimalist Centered Composition -->
           <div class="relative z-10 max-w-5xl mx-auto px-4 sm:px-6 text-center flex flex-col items-center">
             <!-- Brand Display Title -->
-            <h2 class="font-display font-medium text-3xl sm:text-4xl lg:text-[42px] tracking-tight leading-tight text-[#034EA2]">
+            <h2
+              class="font-display font-medium text-3xl sm:text-4xl lg:text-[42px] tracking-tight leading-tight text-[#034EA2]">
               Clean Power <span class="text-[#4CAF50]">for All</span>
             </h2>
 
             <!-- Scroll-Animated Vertical Brand Line -->
-            <div class="my-6 sm:my-8 h-20 sm:h-28 lg:h-32 w-[1.5px] bg-slate-200/70 overflow-hidden rounded-full flex justify-center">
+            <div
+              class="my-6 sm:my-8 h-20 sm:h-28 lg:h-32 w-[1.5px] bg-slate-200/70 overflow-hidden rounded-full flex justify-center">
               <div id="sungrow-vertical-line" class="w-full h-full bg-gradient-to-b from-[#034EA2] to-[#4CAF50]"></div>
             </div>
 
             <!-- Character-by-Character Scroll-Reveal Manifesto Text -->
             <p id="kinetic-manifesto-text"
               class="font-display font-medium text-center text-lg sm:text-2xl lg:text-[26px] xl:text-[28px] leading-relaxed sm:leading-[1.6] tracking-normal text-[#d1d5db] max-w-3xl xl:max-w-4xl mx-auto">
-              Ultech Power Limited engineers indigenous solar pumping systems &amp; precision hybrid controllers, powering India's agriculture, commercial &amp; industrial sectors with future-ready clean energy.
+              Ultech Power Limited engineers indigenous solar pumping systems &amp; precision hybrid controllers,
+              powering India's agriculture, commercial &amp; industrial sectors with future-ready clean energy.
             </p>
 
             <!-- Compact 4-Thumbnail Circular Strip on Mobile & Tablet (< 1024px) -->
             <div class="lg:hidden grid grid-cols-4 gap-2 sm:gap-3.5 w-full max-w-xs sm:max-w-md mx-auto mt-6">
-              <div class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full aspect-square overflow-hidden shadow-sm border-2 border-white ring-1 ring-slate-200/70 bg-white">
-                <img src="images/rooftop-ci-modern.webp" alt="Commercial Rooftop Solar Plant" loading="lazy" decoding="async" class="w-full h-full object-cover">
+              <div
+                class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full aspect-square overflow-hidden shadow-sm border-2 border-white ring-1 ring-slate-200/70 bg-white">
+                <img src="images/rooftop-ci-modern.webp" alt="Commercial Rooftop Solar Plant" loading="lazy"
+                  decoding="async" class="w-full h-full object-cover">
               </div>
-              <div class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full aspect-square overflow-hidden shadow-sm border-2 border-white ring-1 ring-slate-200/70 bg-white">
-                <img src="images/solar-pump-field.webp" alt="Agricultural Solar Water Pumping" loading="lazy" decoding="async" class="w-full h-full object-cover">
+              <div
+                class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full aspect-square overflow-hidden shadow-sm border-2 border-white ring-1 ring-slate-200/70 bg-white">
+                <img src="images/solar-pump-field.webp" alt="Agricultural Solar Water Pumping" loading="lazy"
+                  decoding="async" class="w-full h-full object-cover">
               </div>
-              <div class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full aspect-square overflow-hidden shadow-sm border-2 border-white ring-1 ring-slate-200/70 bg-white">
-                <img src="images/pune-manufacturing-facility.webp" alt="Pune Automated Solar Manufacturing" loading="lazy" decoding="async" class="w-full h-full object-cover">
+              <div
+                class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full aspect-square overflow-hidden shadow-sm border-2 border-white ring-1 ring-slate-200/70 bg-white">
+                <img src="images/pune-manufacturing-facility.webp" alt="Pune Automated Solar Manufacturing"
+                  loading="lazy" decoding="async" class="w-full h-full object-cover">
               </div>
-              <div class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full aspect-square overflow-hidden shadow-sm border-2 border-white ring-1 ring-slate-200/70 bg-white">
-                <img src="images/floating-solar-reservoir.webp" alt="Floating Solar Power Infrastructure" loading="lazy" decoding="async" class="w-full h-full object-cover">
+              <div
+                class="w-14 h-14 sm:w-16 sm:h-16 mx-auto rounded-full aspect-square overflow-hidden shadow-sm border-2 border-white ring-1 ring-slate-200/70 bg-white">
+                <img src="images/floating-solar-reservoir.webp" alt="Floating Solar Power Infrastructure" loading="lazy"
+                  decoding="async" class="w-full h-full object-cover">
               </div>
             </div>
 
             <!-- 5 Key Impact Points Strip (Sungrow Layout with Ultech Brand Metrics) -->
-            <div class="w-full max-w-4xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-6 gap-y-8 pt-12 sm:pt-16 pb-6" data-motion="fade-up">
+            <div
+              class="w-full max-w-4xl mx-auto grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-x-6 gap-y-8 pt-12 sm:pt-16 pb-6"
+              data-motion="fade-up">
               <!-- Point 1 -->
               <div class="flex flex-col items-center text-center group">
-                <span class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#034EA2] mb-2.5 group-hover:scale-110 transition-transform font-light">bolt</span>
-                <div class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
+                <span
+                  class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#034EA2] mb-2.5 group-hover:scale-110 transition-transform font-light">bolt</span>
+                <div
+                  class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
                   85K<sup class="text-lg sm:text-xl font-normal text-slate-500 ml-0.5">+</sup>
                 </div>
-                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">Solar Systems Supplied Nationwide</p>
+                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">Solar Systems Supplied
+                  Nationwide</p>
               </div>
 
               <!-- Point 2 -->
               <div class="flex flex-col items-center text-center group">
-                <span class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#4CAF50] mb-2.5 group-hover:scale-110 transition-transform font-light">water_drop</span>
-                <div class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
+                <span
+                  class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#4CAF50] mb-2.5 group-hover:scale-110 transition-transform font-light">water_drop</span>
+                <div
+                  class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
                   75K<sup class="text-lg sm:text-xl font-normal text-slate-500 ml-0.5">+</sup>
                 </div>
-                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">Solar Pumps Deployed in Field</p>
+                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">Solar Pumps Deployed in
+                  Field</p>
               </div>
 
               <!-- Point 3 -->
               <div class="flex flex-col items-center text-center group">
-                <span class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#034EA2] mb-2.5 group-hover:scale-110 transition-transform font-light">energy_savings_leaf</span>
-                <div class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
+                <span
+                  class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#034EA2] mb-2.5 group-hover:scale-110 transition-transform font-light">energy_savings_leaf</span>
+                <div
+                  class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
                   136.7<span class="text-sm sm:text-base font-normal text-slate-500 ml-0.5">M</span>
                 </div>
-                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">kWh Clean Energy Generated</p>
+                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">kWh Clean Energy Generated
+                </p>
               </div>
 
               <!-- Point 4 -->
               <div class="flex flex-col items-center text-center group">
-                <span class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#4CAF50] mb-2.5 group-hover:scale-110 transition-transform font-light">public</span>
-                <div class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
+                <span
+                  class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#4CAF50] mb-2.5 group-hover:scale-110 transition-transform font-light">public</span>
+                <div
+                  class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
                   4<sup class="text-lg sm:text-xl font-normal text-slate-500 ml-0.5">+</sup>
                 </div>
-                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">Countries Supplied Globally</p>
+                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">Countries Supplied Globally
+                </p>
               </div>
 
               <!-- Point 5 -->
               <div class="col-span-2 sm:col-span-1 flex flex-col items-center text-center group">
-                <span class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#034EA2] mb-2.5 group-hover:scale-110 transition-transform font-light">verified</span>
-                <div class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
+                <span
+                  class="material-symbols-outlined text-[28px] sm:text-[32px] text-[#034EA2] mb-2.5 group-hover:scale-110 transition-transform font-light">verified</span>
+                <div
+                  class="font-display font-light text-3xl sm:text-4xl lg:text-[42px] text-slate-700 tracking-tight leading-none mb-2">
                   16<sup class="text-lg sm:text-xl font-normal text-slate-500 ml-0.5">+</sup>
                 </div>
-                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">Years of Pune Manufacturing</p>
+                <p class="text-[11px] sm:text-xs text-slate-500 leading-snug max-w-[140px]">Years of Pune Manufacturing
+                </p>
               </div>
             </div>
 
@@ -1276,13 +1509,18 @@
         </div>
         <div class="bg-[#f4faf6] p-5 sm:p-8 lg:p-12 rounded-3xl border border-emerald-100 shadow-sm">
           <div class="text-center mb-10">
-            <span class="text-xs font-bold px-4 py-1.5 rounded-full inline-block mb-3 tracking-wide uppercase bg-[#d1e4ff] text-[#003878]">Why Choose Us</span>
+            <span
+              class="text-xs font-bold px-4 py-1.5 rounded-full inline-block mb-3 tracking-wide uppercase bg-[#d1e4ff] text-[#003878]">Why
+              Choose Us</span>
             <div data-motion="fade-up">
-              <h3 class="font-display text-2xl sm:text-3xl lg:text-[34px] font-extrabold text-[#191c1e] tracking-tight leading-tight">
+              <h3
+                class="font-display text-2xl sm:text-3xl lg:text-[34px] font-extrabold text-[#191c1e] tracking-tight leading-tight">
                 Trusted Solar Experts Built for Your <span class="text-[#16a34a]">Energy Future</span>
               </h3>
-              <p class="text-slate-700 text-center max-w-2xl mx-auto mt-3 text-sm sm:text-base leading-relaxed font-normal">
-                Engineering depth. Reliable products. Lasting partnerships. We design, build and support power solutions that perform in the field.
+              <p
+                class="text-slate-700 text-center max-w-2xl mx-auto mt-3 text-sm sm:text-base leading-relaxed font-normal">
+                Engineering depth. Reliable products. Lasting partnerships. We design, build and support power solutions
+                that perform in the field.
               </p>
             </div>
           </div>
@@ -1292,28 +1530,36 @@
             <!-- Left Column: Cards 01 & 02 -->
             <div class="lg:col-span-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 lg:grid-rows-2 gap-6 h-full">
               <!-- Card 01 -->
-              <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200/80 tilt-card motion-card transition-all flex flex-col justify-start h-full">
+              <div
+                class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200/80 tilt-card motion-card transition-all flex flex-col justify-start h-full">
                 <div class="flex items-center justify-between gap-3 mb-3.5">
-                  <span class="text-xs sm:text-sm font-mono font-bold text-[#034EA2] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-100">01</span>
-                  <div class="w-10 h-10 rounded-full bg-emerald-50 text-[#16a34a] border border-emerald-100 flex items-center justify-center shrink-0">
+                  <span
+                    class="text-xs sm:text-sm font-mono font-bold text-[#034EA2] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-100">01</span>
+                  <div
+                    class="w-10 h-10 rounded-full bg-emerald-50 text-[#16a34a] border border-emerald-100 flex items-center justify-center shrink-0">
                     <span class="material-symbols-outlined text-[21px]">memory</span>
                   </div>
                 </div>
-                <h4 class="font-display font-bold text-base sm:text-lg text-[#0B192C] mb-2 leading-snug">Engineering Expertise</h4>
+                <h4 class="font-display font-bold text-base sm:text-lg text-[#0B192C] mb-2 leading-snug">Engineering
+                  Expertise</h4>
                 <p class="text-sm text-slate-700 leading-relaxed">
                   We design solar pump controllers, inverters and power electronics built for real-world conditions.
                 </p>
               </div>
 
               <!-- Card 02 -->
-              <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200/80 tilt-card motion-card transition-all flex flex-col justify-start h-full">
+              <div
+                class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200/80 tilt-card motion-card transition-all flex flex-col justify-start h-full">
                 <div class="flex items-center justify-between gap-3 mb-3.5">
-                  <span class="text-xs sm:text-sm font-mono font-bold text-[#034EA2] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-100">02</span>
-                  <div class="w-10 h-10 rounded-full bg-emerald-50 text-[#16a34a] border border-emerald-100 flex items-center justify-center shrink-0">
+                  <span
+                    class="text-xs sm:text-sm font-mono font-bold text-[#034EA2] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-100">02</span>
+                  <div
+                    class="w-10 h-10 rounded-full bg-emerald-50 text-[#16a34a] border border-emerald-100 flex items-center justify-center shrink-0">
                     <span class="material-symbols-outlined text-[21px]">grid_view</span>
                   </div>
                 </div>
-                <h4 class="font-display font-bold text-base sm:text-lg text-[#0B192C] mb-2 leading-snug">Complete Portfolio</h4>
+                <h4 class="font-display font-bold text-base sm:text-lg text-[#0B192C] mb-2 leading-snug">Complete
+                  Portfolio</h4>
                 <p class="text-sm text-slate-700 leading-relaxed">
                   Solar pumping systems, controllers, inverters, UPS and drives. One partner for every power need.
                 </p>
@@ -1322,39 +1568,51 @@
 
             <!-- Center Column: Matching Height Field Photo -->
             <div class="lg:col-span-4 flex">
-              <div class="rounded-2xl overflow-hidden shadow-lg border-2 border-white group relative w-full h-full min-h-[280px] sm:min-h-[340px]">
+              <div
+                class="rounded-2xl overflow-hidden shadow-lg border-2 border-white group relative w-full h-full min-h-[280px] sm:min-h-[340px]">
                 <img decoding="async" alt="Solar pumping system installation and agricultural technician in field"
                   class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   loading="lazy" src="images/solar-pump-field.webp">
-                <div class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none"></div>
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/50 via-transparent to-transparent pointer-events-none">
+                </div>
               </div>
             </div>
 
             <!-- Right Column: Cards 03 & 04 -->
             <div class="lg:col-span-4 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 lg:grid-rows-2 gap-6 h-full">
               <!-- Card 03 -->
-              <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200/80 tilt-card motion-card transition-all flex flex-col justify-start h-full">
+              <div
+                class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200/80 tilt-card motion-card transition-all flex flex-col justify-start h-full">
                 <div class="flex items-center justify-between gap-3 mb-3.5">
-                  <span class="text-xs sm:text-sm font-mono font-bold text-[#034EA2] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-100">03</span>
-                  <div class="w-10 h-10 rounded-full bg-emerald-50 text-[#16a34a] border border-emerald-100 flex items-center justify-center shrink-0">
+                  <span
+                    class="text-xs sm:text-sm font-mono font-bold text-[#034EA2] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-100">03</span>
+                  <div
+                    class="w-10 h-10 rounded-full bg-emerald-50 text-[#16a34a] border border-emerald-100 flex items-center justify-center shrink-0">
                     <span class="material-symbols-outlined text-[21px]">where_to_vote</span>
                   </div>
                 </div>
-                <h4 class="font-display font-bold text-base sm:text-lg text-[#0B192C] mb-2 leading-snug">Proven in the Field</h4>
+                <h4 class="font-display font-bold text-base sm:text-lg text-[#0B192C] mb-2 leading-snug">Proven in the
+                  Field</h4>
                 <p class="text-sm text-slate-700 leading-relaxed">
-                  Hands-on experience across agricultural pumping and power projects, so we build for how systems actually run.
+                  Hands-on experience across agricultural pumping and power projects, so we build for how systems
+                  actually run.
                 </p>
               </div>
 
               <!-- Card 04 -->
-              <div class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200/80 tilt-card motion-card transition-all flex flex-col justify-start h-full">
+              <div
+                class="bg-white rounded-2xl p-5 sm:p-6 shadow-sm border border-slate-200/80 tilt-card motion-card transition-all flex flex-col justify-start h-full">
                 <div class="flex items-center justify-between gap-3 mb-3.5">
-                  <span class="text-xs sm:text-sm font-mono font-bold text-[#034EA2] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-100">04</span>
-                  <div class="w-10 h-10 rounded-full bg-emerald-50 text-[#16a34a] border border-emerald-100 flex items-center justify-center shrink-0">
+                  <span
+                    class="text-xs sm:text-sm font-mono font-bold text-[#034EA2] bg-blue-50 px-2.5 py-1 rounded-md border border-blue-100">04</span>
+                  <div
+                    class="w-10 h-10 rounded-full bg-emerald-50 text-[#16a34a] border border-emerald-100 flex items-center justify-center shrink-0">
                     <span class="material-symbols-outlined text-[21px]">support_agent</span>
                   </div>
                 </div>
-                <h4 class="font-display font-bold text-base sm:text-lg text-[#0B192C] mb-2 leading-snug">Dedicated Support</h4>
+                <h4 class="font-display font-bold text-base sm:text-lg text-[#0B192C] mb-2 leading-snug">Dedicated
+                  Support</h4>
                 <p class="text-sm text-slate-700 leading-relaxed">
                   Fast response, expert guidance and technical help from product selection to service.
                 </p>
@@ -1362,7 +1620,7 @@
             </div>
           </div>
         </div>
-        </div>
+      </div>
     </section>
     <!-- 6. OUR PRODUCT VERTICALS (REDESIGNED BASED ON COMPETITOR REFERENCE) -->
     <section class="w-full py-16 lg:py-24 bg-[#F8FAFC]" id="products">
@@ -1373,7 +1631,8 @@
             class="font-display font-extrabold text-3xl sm:text-4xl lg:text-[42px] text-[#0B192C] tracking-tight mb-7">
             Engineered for Resilience: Clean Energy &amp; Power Solutions for Every Scale</h2>
           <!-- Segmented Tab Switcher with Leaf/Sun Emblem Center -->
-          <div class="inline-flex flex-wrap justify-center items-center bg-white p-1.5 rounded-2xl sm:rounded-full border border-gray-200 shadow-sm gap-1.5 sm:gap-2 max-w-full">
+          <div
+            class="inline-flex flex-wrap justify-center items-center bg-white p-1.5 rounded-2xl sm:rounded-full border border-gray-200 shadow-sm gap-1.5 sm:gap-2 max-w-full">
             <button type="button" aria-selected="true"
               class="px-5 sm:px-7 py-2 sm:py-2.5 rounded-full font-display text-xs sm:text-sm font-bold transition-all duration-200 bg-[#4CAF50] text-white shadow-sm flex items-center gap-2 cursor-pointer"
               id="tab-btn-product" onclick="switchCatalogView('product')" role="tab"><span
@@ -1439,8 +1698,8 @@
               <div
                 class="bg-gradient-to-b from-[#F0FDF4] to-white rounded-2xl overflow-hidden border-2 border-emerald-400/40 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                 <div>
-                  <div class="h-48 overflow-hidden relative"><img decoding="async" src="images/heavy-duty-solar-pump.webp"
-                      alt="Ground Mounted Solar Farm &amp; Solar Pumps"
+                  <div class="h-48 overflow-hidden relative"><img decoding="async"
+                      src="images/heavy-duty-solar-pump.webp" alt="Ground Mounted Solar Farm &amp; Solar Pumps"
                       class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500"
                       loading="lazy"></div>
                   <div class="p-6">
@@ -1489,8 +1748,8 @@
               <div
                 class="bg-white rounded-2xl overflow-hidden border border-surface-variant shadow-sm tilt-card motion-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                 <div>
-                  <div class="h-48 overflow-hidden relative"><img decoding="async" src="images/floating-solar-reservoir.webp"
-                      alt="Floating &amp; Agri Solar Installation"
+                  <div class="h-48 overflow-hidden relative"><img decoding="async"
+                      src="images/floating-solar-reservoir.webp" alt="Floating &amp; Agri Solar Installation"
                       class="w-full h-full object-cover rounded-t-xl group-hover:scale-105 transition-transform duration-500"
                       loading="lazy"></div>
                   <div class="p-6">
@@ -1526,7 +1785,8 @@
                 Engineered hardware &amp; high-precision electronics
               </h3>
               <p class="text-sm sm:text-base text-on-surface-variant leading-relaxed mb-8">
-                Fabricated and bench-tested at our Pune manufacturing unit. Our controllers, solar pumps, and distribution boards are designed specifically for rugged grid tolerance and harsh field environments.
+                Fabricated and bench-tested at our Pune manufacturing unit. Our controllers, solar pumps, and
+                distribution boards are designed specifically for rugged grid tolerance and harsh field environments.
               </p>
               <!-- Dual Action Buttons -->
               <div class="flex flex-wrap items-center gap-3 mb-10">
@@ -1545,11 +1805,13 @@
             </div>
             <!-- Circular Carousel Arrows (Round Green Outline) -->
             <div class="flex items-center gap-3 pt-4">
-              <button type="button" onclick="switchCatalogView('application')" aria-label="Switch to By Application view"
+              <button type="button" onclick="switchCatalogView('application')"
+                aria-label="Switch to By Application view"
                 class="w-11 h-11 rounded-full border-2 border-[#4CAF50] text-[#2E7D32] hover:bg-[#4CAF50] hover:text-white flex items-center justify-center transition-all duration-200 cursor-pointer">
                 <span class="material-symbols-outlined text-[20px]">arrow_back</span>
               </button>
-              <button type="button" onclick="switchCatalogView('application')" aria-label="Switch to By Application view"
+              <button type="button" onclick="switchCatalogView('application')"
+                aria-label="Switch to By Application view"
                 class="w-11 h-11 rounded-full border-2 border-[#4CAF50] text-[#2E7D32] hover:bg-[#4CAF50] hover:text-white flex items-center justify-center transition-all duration-200 cursor-pointer">
                 <span class="material-symbols-outlined text-[20px]">arrow_forward</span>
               </button>
@@ -1562,24 +1824,32 @@
               <div
                 class="bg-gradient-to-b from-[#F0FDF4] to-white rounded-2xl overflow-hidden border-2 border-emerald-400/40 shadow-md hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                 <div>
-                  <div class="h-48 overflow-hidden relative bg-slate-50 p-4 flex items-center justify-center border-b border-slate-100">
-                    <span class="absolute top-2.5 left-2.5 bg-emerald-100 text-[#16a34a] border border-emerald-200 text-[10px] font-bold px-2 py-0.5 rounded uppercase">Hybrid MPPT</span>
+                  <div
+                    class="h-48 overflow-hidden relative bg-slate-50 p-4 flex items-center justify-center border-b border-slate-100">
+                    <span
+                      class="absolute top-2.5 left-2.5 bg-emerald-100 text-[#16a34a] border border-emerald-200 text-[10px] font-bold px-2 py-0.5 rounded uppercase">Hybrid
+                      MPPT</span>
                     <img decoding="async" alt="Solar Pump Card Based Controller Hybrid Provision"
-                      class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy" src="images/products/controller-card-2.webp">
+                      class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                      loading="lazy" src="images/products/controller-card-2.webp">
                   </div>
                   <div class="p-6">
-                    <div class="text-[11px] font-bold text-[#034ea2] uppercase tracking-wider mb-1">Three Phase &bull; 1–10 HP</div>
-                    <h4 class="font-display font-bold text-lg sm:text-xl text-[#0B192C] mb-2 leading-tight group-hover:text-[#4CAF50] transition-colors">
+                    <div class="text-[11px] font-bold text-[#034ea2] uppercase tracking-wider mb-1">Three Phase &bull;
+                      1–10 HP</div>
+                    <h4
+                      class="font-display font-bold text-lg sm:text-xl text-[#0B192C] mb-2 leading-tight group-hover:text-[#4CAF50] transition-colors">
                       Solar Pump Controllers
                     </h4>
                     <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-                      Card-based MPPT controllers with dual solar DC + grid/generator hybrid provision and dry-run safety.
+                      Card-based MPPT controllers with dual solar DC + grid/generator hybrid provision and dry-run
+                      safety.
                     </p>
                   </div>
                 </div>
                 <div class="p-6 pt-0">
                   <a class="inline-flex items-center gap-1.5 font-display text-xs font-bold px-4 py-2 rounded-full bg-[#4CAF50] hover:bg-[#388E3C] text-white transition-colors duration-200 shadow-sm"
-                    href="solar-pump-controllers.html" style="background-color: rgb(22, 163, 74); color: rgb(255, 255, 255);">
+                    href="solar-pump-controllers.html"
+                    style="background-color: rgb(22, 163, 74); color: rgb(255, 255, 255);">
                     <span>Know More</span>
                     <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
                   </a>
@@ -1590,14 +1860,20 @@
               <div
                 class="bg-white rounded-2xl overflow-hidden border border-surface-variant shadow-sm tilt-card motion-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                 <div>
-                  <div class="h-48 overflow-hidden relative bg-slate-50 p-4 flex items-center justify-center border-b border-slate-100">
-                    <span class="absolute top-2.5 left-2.5 bg-blue-100 text-[#034ea2] border border-blue-200 text-[10px] font-bold px-2 py-0.5 rounded uppercase">100% SS-304</span>
+                  <div
+                    class="h-48 overflow-hidden relative bg-slate-50 p-4 flex items-center justify-center border-b border-slate-100">
+                    <span
+                      class="absolute top-2.5 left-2.5 bg-blue-100 text-[#034ea2] border border-blue-200 text-[10px] font-bold px-2 py-0.5 rounded uppercase">100%
+                      SS-304</span>
                     <img decoding="async" alt="DC Solar Submersible and Surface Pump Sets"
-                      class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy" src="images/products/pump-3hp-submersible-ss.webp">
+                      class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                      loading="lazy" src="images/products/pump-3hp-submersible-ss.webp">
                   </div>
                   <div class="p-6">
-                    <div class="text-[11px] font-bold text-[#034ea2] uppercase tracking-wider mb-1">2 HP &bull; 3 HP &bull; 5 HP</div>
-                    <h4 class="font-display font-bold text-lg sm:text-xl text-[#0B192C] mb-2 leading-tight group-hover:text-[#4CAF50] transition-colors">
+                    <div class="text-[11px] font-bold text-[#034ea2] uppercase tracking-wider mb-1">2 HP &bull; 3 HP
+                      &bull; 5 HP</div>
+                    <h4
+                      class="font-display font-bold text-lg sm:text-xl text-[#0B192C] mb-2 leading-tight group-hover:text-[#4CAF50] transition-colors">
                       Solar Pumps &amp; Pump Sets
                     </h4>
                     <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
@@ -1618,24 +1894,32 @@
               <div
                 class="bg-white rounded-2xl overflow-hidden border border-surface-variant shadow-sm tilt-card motion-card hover:shadow-xl hover:-translate-y-1 transition-all duration-300 flex flex-col justify-between group">
                 <div>
-                  <div class="h-48 overflow-hidden relative bg-slate-50 p-4 flex items-center justify-center border-b border-slate-100">
-                    <span class="absolute top-2.5 left-2.5 bg-amber-100 text-amber-800 border border-amber-200 text-[10px] font-bold px-2 py-0.5 rounded uppercase">IP65 Rated</span>
+                  <div
+                    class="h-48 overflow-hidden relative bg-slate-50 p-4 flex items-center justify-center border-b border-slate-100">
+                    <span
+                      class="absolute top-2.5 left-2.5 bg-amber-100 text-amber-800 border border-amber-200 text-[10px] font-bold px-2 py-0.5 rounded uppercase">IP65
+                      Rated</span>
                     <img decoding="async" alt="Solar ACDB and DCDB Distribution Boards"
-                      class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300" loading="lazy" src="images/products/dcdb-2.webp">
+                      class="max-h-full max-w-full object-contain group-hover:scale-105 transition-transform duration-300"
+                      loading="lazy" src="images/products/dcdb-2.webp">
                   </div>
                   <div class="p-6">
-                    <div class="text-[11px] font-bold text-[#034ea2] uppercase tracking-wider mb-1">ACDB 1000V &bull; DCDB 240V</div>
-                    <h4 class="font-display font-bold text-lg sm:text-xl text-[#0B192C] mb-2 leading-tight group-hover:text-[#4CAF50] transition-colors">
+                    <div class="text-[11px] font-bold text-[#034ea2] uppercase tracking-wider mb-1">ACDB 1000V &bull;
+                      DCDB 240V</div>
+                    <h4
+                      class="font-display font-bold text-lg sm:text-xl text-[#0B192C] mb-2 leading-tight group-hover:text-[#4CAF50] transition-colors">
                       Distribution Boards
                     </h4>
                     <p class="text-xs sm:text-sm text-on-surface-variant leading-relaxed">
-                      Solar ACDB (1000V/52A/RCCB) and DCDB with Type-II SPD, high-voltage fuses, and IP65 weatherproof casing.
+                      Solar ACDB (1000V/52A/RCCB) and DCDB with Type-II SPD, high-voltage fuses, and IP65 weatherproof
+                      casing.
                     </p>
                   </div>
                 </div>
                 <div class="p-6 pt-0">
                   <a class="inline-flex items-center gap-1.5 font-display text-xs font-bold px-4 py-2 rounded-full bg-[#4CAF50] hover:bg-[#388E3C] text-white transition-colors duration-200 shadow-sm"
-                    href="distribution-boards.html" style="background-color: rgb(22, 163, 74); color: rgb(255, 255, 255);">
+                    href="distribution-boards.html"
+                    style="background-color: rgb(22, 163, 74); color: rgb(255, 255, 255);">
                     <span>Know More</span>
                     <span class="material-symbols-outlined text-[15px]">arrow_forward</span>
                   </a>
@@ -1665,20 +1949,22 @@
               <!-- Item 01: Solar Agriculture Pump (Active by default) -->
               <div
                 class="solution-item group rounded-xl border border-gray-200/80 bg-white shadow-sm overflow-hidden transition-all duration-200 cursor-pointer border-l-4 border-l-[#034EA2]"
-                data-solution="01" data-img-src="images/heavy-duty-solar-pump.webp"
-                data-title="Solar Agriculture Pump"
+                data-solution="01" data-img-src="images/heavy-duty-solar-pump.webp" data-title="Solar Agriculture Pump"
                 data-href="solar-agriculture-pump.html"
                 data-desc="Submersible and surface DC/AC solar water pumps paired with MPPT hybrid controllers for year-round farm irrigation without relying on erratic rural grid power or expensive diesel generators."
                 onclick="selectSolution('01')">
                 <div
                   class="solution-header flex items-center gap-4 sm:gap-5 py-4 px-4 sm:px-5 select-none hover:bg-gray-50/80 transition-colors">
                   <span class="text-xs sm:text-sm font-mono font-bold tracking-wider shrink-0 text-[#034EA2]">01</span>
-                  <span class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Solar Agriculture Pump</span>
+                  <span class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Solar
+                    Agriculture Pump</span>
                   <span
                     class="material-symbols-outlined solution-chevron text-[20px] ml-auto transition-transform duration-200 rotate-180 text-[#034EA2]">expand_more</span>
                 </div>
                 <div class="solution-body px-4 sm:px-5 pb-5 pt-1 border-t border-gray-100 block">
-                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-3">Submersible and surface DC/AC solar water pumps paired with MPPT hybrid controllers for year-round farm irrigation without relying on erratic rural grid power or expensive diesel generators.</p>
+                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-3">Submersible and
+                    surface DC/AC solar water pumps paired with MPPT hybrid controllers for year-round farm irrigation
+                    without relying on erratic rural grid power or expensive diesel generators.</p>
                   <div class="lg:hidden rounded-xl overflow-hidden mb-3 h-48 sm:h-64 relative">
                     <img decoding="async" alt="Solar Agriculture Pumping System in Field"
                       class="w-full h-full object-cover" loading="lazy" src="images/heavy-duty-solar-pump.webp">
@@ -1694,24 +1980,25 @@
               <!-- Item 02: Solar Rooftop Solutions -->
               <div
                 class="solution-item group rounded-xl border border-gray-200/80 bg-white shadow-sm overflow-hidden transition-all duration-200 cursor-pointer"
-                data-solution="02" data-img-src="images/rooftop-ci-modern.webp"
-                data-title="Solar Rooftop Solutions"
+                data-solution="02" data-img-src="images/rooftop-ci-modern.webp" data-title="Solar Rooftop Solutions"
                 data-href="rooftop-solar.html"
                 data-desc="Turnkey grid-tied and hybrid rooftop solar plants for commercial warehouses, manufacturing sheds, educational campuses, and hospitals to slash operating electricity bills by up to 80%."
                 onclick="selectSolution('02')">
                 <div
                   class="solution-header flex items-center gap-4 sm:gap-5 py-4 px-4 sm:px-5 select-none hover:bg-gray-50/80 transition-colors">
                   <span class="text-xs sm:text-sm font-mono font-bold tracking-wider shrink-0 text-[#4CAF50]">02</span>
-                  <span
-                    class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Solar Rooftop Solutions</span>
+                  <span class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Solar Rooftop
+                    Solutions</span>
                   <span
                     class="material-symbols-outlined solution-chevron text-[20px] ml-auto transition-transform duration-200 text-gray-400">expand_more</span>
                 </div>
                 <div class="solution-body px-4 sm:px-5 pb-5 pt-1 border-t border-gray-100 hidden">
-                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-3">Turnkey grid-tied and hybrid rooftop solar plants for commercial warehouses, manufacturing sheds, educational campuses, and hospitals to slash operating electricity bills by up to 80%.</p>
+                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-3">Turnkey grid-tied and
+                    hybrid rooftop solar plants for commercial warehouses, manufacturing sheds, educational campuses,
+                    and hospitals to slash operating electricity bills by up to 80%.</p>
                   <div class="lg:hidden rounded-xl overflow-hidden mb-3 h-48 sm:h-64 relative">
-                    <img decoding="async" alt="Commercial and Industrial Rooftop Solar PV Installation" class="w-full h-full object-cover" loading="lazy"
-                      src="images/rooftop-ci-modern.webp">
+                    <img decoding="async" alt="Commercial and Industrial Rooftop Solar PV Installation"
+                      class="w-full h-full object-cover" loading="lazy" src="images/rooftop-ci-modern.webp">
                   </div>
                   <a href="rooftop-solar.html" onclick="event.stopPropagation()"
                     class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#034EA2] hover:text-[#16a34a] transition-colors">
@@ -1724,23 +2011,25 @@
               <!-- Item 03: Energy Storage Solutions -->
               <div
                 class="solution-item group rounded-xl border border-gray-200/80 bg-white shadow-sm overflow-hidden transition-all duration-200 cursor-pointer"
-                data-solution="03" data-img-src="images/corporate-hero-solar.webp"
-                data-title="Energy Storage Solutions"
+                data-solution="03" data-img-src="images/corporate-hero-solar.webp" data-title="Energy Storage Solutions"
                 data-href="energy-storage.html"
                 data-desc="Advanced Lithium-Iron-Phosphate (LiFePO4) and tubular battery storage systems integrated with intelligent bi-directional power conversion systems for uninterrupted mission-critical power."
                 onclick="selectSolution('03')">
                 <div
                   class="solution-header flex items-center gap-4 sm:gap-5 py-4 px-4 sm:px-5 select-none hover:bg-gray-50/80 transition-colors">
                   <span class="text-xs sm:text-sm font-mono font-bold tracking-wider shrink-0 text-[#4CAF50]">03</span>
-                  <span class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Energy Storage Solutions</span>
+                  <span class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Energy Storage
+                    Solutions</span>
                   <span
                     class="material-symbols-outlined solution-chevron text-[20px] ml-auto transition-transform duration-200 text-gray-400">expand_more</span>
                 </div>
                 <div class="solution-body px-4 sm:px-5 pb-5 pt-1 border-t border-gray-100 hidden">
-                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-3">Advanced Lithium-Iron-Phosphate (LiFePO4) and tubular battery storage systems integrated with intelligent bi-directional power conversion systems for uninterrupted mission-critical power.</p>
+                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-3">Advanced
+                    Lithium-Iron-Phosphate (LiFePO4) and tubular battery storage systems integrated with intelligent
+                    bi-directional power conversion systems for uninterrupted mission-critical power.</p>
                   <div class="lg:hidden rounded-xl overflow-hidden mb-3 h-48 sm:h-64 relative">
-                    <img decoding="async" alt="Energy Storage Systems and BESS Microgrid" class="w-full h-full object-cover"
-                      loading="lazy" src="images/corporate-hero-solar.webp">
+                    <img decoding="async" alt="Energy Storage Systems and BESS Microgrid"
+                      class="w-full h-full object-cover" loading="lazy" src="images/corporate-hero-solar.webp">
                   </div>
                   <a href="energy-storage.html" onclick="event.stopPropagation()"
                     class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#034EA2] hover:text-[#16a34a] transition-colors">
@@ -1754,22 +2043,24 @@
               <div
                 class="solution-item group rounded-xl border border-gray-200/80 bg-white shadow-sm overflow-hidden transition-all duration-200 cursor-pointer"
                 data-solution="04" data-img-src="images/industrial-servo-stabilizer.webp"
-                data-title="Industrial Power Solutions"
-                data-href="industrial-power.html"
+                data-title="Industrial Power Solutions" data-href="industrial-power.html"
                 data-desc="Heavy-duty solar VFD drives, servo voltage stabilizers, and industrial power conditioning equipment built to protect sensitive machinery from voltage surges, sags, and phase faults."
                 onclick="selectSolution('04')">
                 <div
                   class="solution-header flex items-center gap-4 sm:gap-5 py-4 px-4 sm:px-5 select-none hover:bg-gray-50/80 transition-colors">
                   <span class="text-xs sm:text-sm font-mono font-bold tracking-wider shrink-0 text-[#4CAF50]">04</span>
-                  <span class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Industrial Power Solutions</span>
+                  <span class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Industrial
+                    Power Solutions</span>
                   <span
                     class="material-symbols-outlined solution-chevron text-[20px] ml-auto transition-transform duration-200 text-gray-400">expand_more</span>
                 </div>
                 <div class="solution-body px-4 sm:px-5 pb-5 pt-1 border-t border-gray-100 hidden">
-                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-3">Heavy-duty solar VFD drives, servo voltage stabilizers, and industrial power conditioning equipment built to protect sensitive machinery from voltage surges, sags, and phase faults.</p>
+                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-3">Heavy-duty solar VFD
+                    drives, servo voltage stabilizers, and industrial power conditioning equipment built to protect
+                    sensitive machinery from voltage surges, sags, and phase faults.</p>
                   <div class="lg:hidden rounded-xl overflow-hidden mb-3 h-48 sm:h-64 relative">
-                    <img decoding="async" alt="Industrial Power Conditioning and VFD Solutions" class="w-full h-full object-cover"
-                      loading="lazy" src="images/industrial-servo-stabilizer.webp">
+                    <img decoding="async" alt="Industrial Power Conditioning and VFD Solutions"
+                      class="w-full h-full object-cover" loading="lazy" src="images/industrial-servo-stabilizer.webp">
                   </div>
                   <a href="industrial-power.html" onclick="event.stopPropagation()"
                     class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#034EA2] hover:text-[#16a34a] transition-colors">
@@ -1782,23 +2073,25 @@
               <!-- Item 05: Remote Monitoring & RMS -->
               <div
                 class="solution-item group rounded-xl border border-gray-200/80 bg-white shadow-sm overflow-hidden transition-all duration-200 cursor-pointer"
-                data-solution="05" data-img-src="images/solar-engineering.webp"
-                data-title="Remote Monitoring &amp; RMS"
+                data-solution="05" data-img-src="images/solar-engineering.webp" data-title="Remote Monitoring &amp; RMS"
                 data-href="remote-monitoring.html"
                 data-desc="Integrated 4G/GPRS telemetry modules and cloud IoT dashboard providing live solar pump discharge tracking, health diagnostics, and direct MNRE state nodal agency reporting compliance."
                 onclick="selectSolution('05')">
                 <div
                   class="solution-header flex items-center gap-4 sm:gap-5 py-4 px-4 sm:px-5 select-none hover:bg-gray-50/80 transition-colors">
                   <span class="text-xs sm:text-sm font-mono font-bold tracking-wider shrink-0 text-[#4CAF50]">05</span>
-                  <span class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Remote Monitoring &amp; RMS</span>
+                  <span class="solution-title font-display text-base sm:text-lg font-bold text-[#102B50]">Remote
+                    Monitoring &amp; RMS</span>
                   <span
                     class="material-symbols-outlined solution-chevron text-[20px] ml-auto transition-transform duration-200 text-gray-400">expand_more</span>
                 </div>
                 <div class="solution-body px-4 sm:px-5 pb-5 pt-1 border-t border-gray-100 hidden">
-                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-3">Integrated 4G/GPRS telemetry modules and cloud IoT dashboard providing live solar pump discharge tracking, health diagnostics, and direct MNRE state nodal agency reporting compliance.</p>
+                  <p class="solution-desc text-xs sm:text-sm text-[#475569] leading-relaxed mb-3">Integrated 4G/GPRS
+                    telemetry modules and cloud IoT dashboard providing live solar pump discharge tracking, health
+                    diagnostics, and direct MNRE state nodal agency reporting compliance.</p>
                   <div class="lg:hidden rounded-xl overflow-hidden mb-3 h-48 sm:h-64 relative">
-                    <img decoding="async" alt="Remote Monitoring and IoT RMS Telemetry" class="w-full h-full object-cover"
-                      loading="lazy" src="images/solar-engineering.webp">
+                    <img decoding="async" alt="Remote Monitoring and IoT RMS Telemetry"
+                      class="w-full h-full object-cover" loading="lazy" src="images/solar-engineering.webp">
                   </div>
                   <a href="remote-monitoring.html" onclick="event.stopPropagation()"
                     class="inline-flex items-center gap-1.5 text-xs sm:text-sm font-bold text-[#034EA2] hover:text-[#16a34a] transition-colors">
@@ -1823,8 +2116,7 @@
               <div
                 class="absolute inset-0 bg-gradient-to-t from-[#0B192C]/85 via-[#0B192C]/20 to-transparent pointer-events-none rounded-2xl">
               </div>
-              <div
-                class="absolute bottom-5 sm:bottom-7 left-5 sm:left-7 right-5 sm:right-7 z-10 flex items-end">
+              <div class="absolute bottom-5 sm:bottom-7 left-5 sm:left-7 right-5 sm:right-7 z-10 flex items-end">
                 <h3
                   class="font-display font-bold text-xl sm:text-2xl text-white tracking-wide drop-shadow-md leading-tight"
                   id="solution-preview-title">Solar Agriculture Pump</h3>
@@ -1932,7 +2224,8 @@
                   loading="lazy">
               </div>
               <div class="h-56 sm:h-64 lg:h-72 rounded-2xl md:rounded-3xl overflow-hidden shadow-sm group">
-                <img decoding="async" src="images/heavy-duty-solar-pump.webp" alt="Agricultural Solar Water Pumping System"
+                <img decoding="async" src="images/heavy-duty-solar-pump.webp"
+                  alt="Agricultural Solar Water Pumping System"
                   class="w-full h-full object-cover rounded-2xl md:rounded-3xl group-hover:scale-105 transition-transform duration-300"
                   loading="lazy">
               </div>
@@ -1943,12 +2236,14 @@
               </div>
               <div
                 class="h-72 sm:h-80 lg:h-96 border-2 border-emerald-400/40 shadow-lg rounded-2xl md:rounded-3xl overflow-hidden shadow-sm group">
-                <img decoding="async" src="images/pune-manufacturing-facility.webp" alt="Ultech Power Precision Manufacturing Facility"
+                <img decoding="async" src="images/pune-manufacturing-facility.webp"
+                  alt="Ultech Power Precision Manufacturing Facility"
                   class="w-full h-full object-cover rounded-2xl md:rounded-3xl group-hover:scale-105 transition-transform duration-300"
                   loading="lazy">
               </div>
               <div class="h-64 sm:h-72 lg:h-80 rounded-2xl md:rounded-3xl overflow-hidden shadow-sm group">
-                <img decoding="async" src="images/solar-engineering.webp" alt="Solar Electrical Junction Panels and Breakers"
+                <img decoding="async" src="images/solar-engineering.webp"
+                  alt="Solar Electrical Junction Panels and Breakers"
                   class="w-full h-full object-cover rounded-2xl md:rounded-3xl group-hover:scale-105 transition-transform duration-300"
                   loading="lazy">
               </div>
@@ -1958,7 +2253,8 @@
                   loading="lazy">
               </div>
               <div class="h-56 sm:h-64 lg:h-72 rounded-2xl md:rounded-3xl overflow-hidden shadow-sm group">
-                <img decoding="async" src="images/floating-solar-reservoir.webp" alt="Floating Solar Reservoir Deployment"
+                <img decoding="async" src="images/floating-solar-reservoir.webp"
+                  alt="Floating Solar Reservoir Deployment"
                   class="w-full h-full object-cover rounded-2xl md:rounded-3xl group-hover:scale-105 transition-transform duration-300"
                   loading="lazy">
               </div>
@@ -2098,7 +2394,10 @@
               </div>
               <div>
                 <div class="font-display font-bold text-base text-[#102B50]">Headquarter Office</div>
-                <a href="https://maps.app.goo.gl/BMJQhGdTMj4FPMY98" target="_blank" rel="noopener noreferrer" class="text-sm text-gray-700 font-semibold hover:text-[#003878] transition-colors leading-relaxed block">3rd Floor, Survey No. 78/1, Ward No.6, Dalvi Plaza, Ram Nagar Road, Shivane, Pune - 411023, Maharashtra, India</a>
+                <a href="https://maps.app.goo.gl/BMJQhGdTMj4FPMY98" target="_blank" rel="noopener noreferrer"
+                  class="text-sm text-gray-700 font-semibold hover:text-[#003878] transition-colors leading-relaxed block">3rd
+                  Floor, Survey No. 78/1, Ward No.6, Dalvi Plaza, Ram Nagar Road, Shivane, Pune - 411023, Maharashtra,
+                  India</a>
               </div>
             </div>
             <div class="flex items-center gap-4 pt-4 border-t border-gray-200/70">
@@ -2112,16 +2411,20 @@
                   <a href="https://in.linkedin.com/company/ultechpower" target="_blank" rel="noopener noreferrer"
                     aria-label="Ultech Power on LinkedIn"
                     class="group inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white hover:bg-[#0A66C2] text-[#102B50] hover:text-white border border-gray-200/90 hover:border-[#0A66C2] shadow-sm text-xs font-display font-bold transition-all duration-200 hover:-translate-y-0.5">
-                    <svg class="w-3.5 h-3.5 fill-current text-[#0A66C2] group-hover:text-white transition-colors" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
+                    <svg class="w-3.5 h-3.5 fill-current text-[#0A66C2] group-hover:text-white transition-colors"
+                      viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
                     </svg>
                     <span>LinkedIn</span>
                   </a>
-                  <a href="https://www.youtube.com/channel/UC4x_2FxwrKAzmiZTpxEQjSQ" target="_blank" rel="noopener noreferrer"
-                    aria-label="Ultech Power on YouTube"
+                  <a href="https://www.youtube.com/channel/UC4x_2FxwrKAzmiZTpxEQjSQ" target="_blank"
+                    rel="noopener noreferrer" aria-label="Ultech Power on YouTube"
                     class="group inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white hover:bg-[#FF0000] text-[#102B50] hover:text-white border border-gray-200/90 hover:border-[#FF0000] shadow-sm text-xs font-display font-bold transition-all duration-200 hover:-translate-y-0.5">
-                    <svg class="w-3.5 h-3.5 fill-current text-[#FF0000] group-hover:text-white transition-colors" viewBox="0 0 24 24" aria-hidden="true">
-                      <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
+                    <svg class="w-3.5 h-3.5 fill-current text-[#FF0000] group-hover:text-white transition-colors"
+                      viewBox="0 0 24 24" aria-hidden="true">
+                      <path
+                        d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
                     </svg>
                     <span>YouTube</span>
                   </a>
@@ -2135,9 +2438,10 @@
         <div class="lg:col-span-7 flex justify-start lg:justify-center">
           <div
             class="bg-white rounded-3xl shadow-2xl p-6 sm:p-9 border border-gray-100 w-full max-w-[620px] backdrop-blur-md">
-            <form class="space-y-4" onsubmit="handleFormSubmit(event)" >
-    <!-- Honeypot anti-spam field: hidden from real users, bots fill it and get rejected -->
-    <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none !important" aria-hidden="true">
+            <form class="space-y-4" onsubmit="handleFormSubmit(event)">
+              <!-- Honeypot anti-spam field: hidden from real users, bots fill it and get rejected -->
+              <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none !important"
+                aria-hidden="true">
               <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
                   <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Name <span
@@ -2200,7 +2504,8 @@
                   <input class="w-4 h-4 rounded text-[#22c55e] focus:ring-[#22c55e] border-gray-300" type="checkbox"
                     required>
                   <span class="text-xs text-gray-600">I agree to the <a
-                      class="text-[#22c55e] hover:underline font-semibold" href="privacy-policy.html">Privacy Policy</a></span>
+                      class="text-[#22c55e] hover:underline font-semibold" href="privacy-policy.html">Privacy
+                      Policy</a></span>
                 </label>
                 <button
                   class="font-display font-bold text-sm text-white px-7 py-3 rounded-full bg-[#16a34a] hover:bg-[#15803d] shadow-lg shadow-emerald-600/30 transition-all duration-200 flex items-center justify-center gap-2 group shrink-0"
@@ -2219,134 +2524,162 @@
 
   <!-- MAIN FOOTER -->
   <!-- MAIN FOOTER -->
-<footer class="w-full bg-[#0B131F] text-white border-t border-white/10" id="contact">
-  <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12">
-    <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-12">
-      
-      <!-- Column 1: Brand & Registration -->
-      <div class="space-y-4">
-        <div class="flex items-center gap-3">
-          <div class="w-12 h-12 rounded-xl bg-white p-0.5 flex items-center justify-center shrink-0 shadow-sm">
-            <img decoding="async" loading="lazy" src="images/logo.webp" alt="Ultech Power Limited" class="w-full h-full object-contain">
-          </div>
-          <span class="font-display font-extrabold text-xl text-white">
-            <span class="text-[#acc7ff]">ULTECH</span> <span class="text-[#7cb342]">POWER</span> <span class="text-xs font-semibold text-gray-400">LIMITED</span>
-          </span>
-        </div>
-        <p class="text-xs text-white/60 leading-relaxed">
-          Engineering clean energy solutions for a sustainable tomorrow. Indigenous manufacturer of high-reliability solar pumping systems, VFD drives, and power conversion electronics.
-        </p>
-        <div class="pt-2 text-[11px] font-mono text-white/70 space-y-1.5 border-t border-white/10">
-          <div><strong class="text-white/90">CIN:</strong> U40106DL2021PLC384210</div>
-          <div><strong class="text-white/90">GSTIN:</strong> 07AABCU9603R1ZM</div>
-          <div><strong class="text-white/90">HQ:</strong> Shivane, Pune - 411023, Maharashtra</div>
-        </div>
-      </div>
+  <footer class="w-full bg-[#0B131F] text-white border-t border-white/10" id="contact">
+    <div class="max-w-[1440px] mx-auto px-4 sm:px-6 lg:px-8 pt-16 pb-12">
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 lg:gap-12 mb-12">
 
-      <!-- Column 2: Quick Links -->
-      <div>
-        <h4 class="font-display font-bold text-xs uppercase tracking-wider text-[#F59E0B] mb-4">Quick Links</h4>
-        <ul class="space-y-2.5 text-xs text-white/70">
-          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="index.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Home</a></li>
-          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="our-story.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Our Story</a></li>
-          <li><a class="hover:text-white transition-colors flex items-center gap-1.5 font-semibold text-emerald-300" href="products.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Products &amp; Equipment</a></li>
-          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="solutions.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Solutions</a></li>
-          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="careers.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Careers</a></li>
-          <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="contact.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Contact Us</a></li>
-        </ul>
-      </div>
-
-      <!-- Column 3: Contact Information -->
-      <div>
-        <h4 class="font-display font-bold text-xs uppercase tracking-wider text-[#F59E0B] mb-4">Contact Channels</h4>
-        <div class="space-y-3 text-xs text-white/70">
-          <div class="flex items-start gap-2">
-            <span class="material-symbols-outlined text-[#F59E0B] text-[16px] shrink-0 mt-0.5">location_on</span>
-            <a href="https://maps.app.goo.gl/BMJQhGdTMj4FPMY98" target="_blank" rel="noopener noreferrer" class="hover:text-white transition-colors leading-relaxed">3rd Floor, Survey No. 78/1, Ward No.6, Dalvi Plaza, Ram Nagar Road, Shivane, Pune - 411023, Maharashtra, India</a>
+        <!-- Column 1: Brand & Registration -->
+        <div class="space-y-4">
+          <div class="flex items-center gap-3">
+            <div class="w-12 h-12 rounded-xl bg-white p-0.5 flex items-center justify-center shrink-0 shadow-sm">
+              <img decoding="async" loading="lazy" src="images/logo.webp" alt="Ultech Power Limited"
+                class="w-full h-full object-contain">
+            </div>
+            <span class="font-display font-extrabold text-xl text-white">
+              <span class="text-[#acc7ff]">ULTECH</span> <span class="text-[#7cb342]">POWER</span> <span
+                class="text-xs font-semibold text-gray-400">LIMITED</span>
+            </span>
           </div>
-          <div class="flex items-center gap-2">
-            <span class="material-symbols-outlined text-[#F59E0B] text-[16px] shrink-0">mail</span>
-            <a href="mailto:sales@ultechpower.com" class="hover:text-white transition-colors">Sales: sales@ultechpower.com</a>
-          </div>
-          <div class="flex items-center gap-2">
-            <span class="material-symbols-outlined text-[#F59E0B] text-[16px] shrink-0">build</span>
-            <a href="mailto:service@ultechpower.com" class="hover:text-white transition-colors">Service: service@ultechpower.com</a>
-          </div>
-          <div class="flex items-center gap-2">
-            <span class="material-symbols-outlined text-[#F59E0B] text-[16px] shrink-0">work</span>
-            <a href="mailto:careers@ultechpower.com" class="hover:text-white transition-colors">Careers: careers@ultechpower.com</a>
+          <p class="text-xs text-white/60 leading-relaxed">
+            Engineering clean energy solutions for a sustainable tomorrow. Indigenous manufacturer of high-reliability
+            solar pumping systems, VFD drives, and power conversion electronics.
+          </p>
+          <div class="pt-2 text-[11px] font-mono text-white/70 space-y-1.5 border-t border-white/10">
+            <div><strong class="text-white/90">CIN:</strong> U40106DL2021PLC384210</div>
+            <div><strong class="text-white/90">GSTIN:</strong> 07AABCU9603R1ZM</div>
+            <div><strong class="text-white/90">HQ:</strong> Shivane, Pune - 411023, Maharashtra</div>
           </div>
         </div>
-      </div>
 
-      <!-- Column 4: Map & Facility Hours -->
-      <div>
-        <h4 class="font-display font-bold text-xs uppercase tracking-wider text-[#F59E0B] mb-4">Headquarter Office</h4>
-        <p class="text-xs text-white/70 mb-3 leading-relaxed">3rd Floor, Survey No. 78/1, Ward No.6, Dalvi Plaza, Ram Nagar Road, Shivane, Pune - 411023, Maharashtra, India</p>
-        <div class="relative rounded-xl overflow-hidden border border-white/15 bg-slate-card/70 shadow-lg group mb-3">
-          <div class="h-40 w-full relative overflow-hidden bg-[#1E293B]">
-            <iframe class="w-full h-full border-0 filter invert contrast-125 opacity-80 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://maps.google.com/maps?q=Dalvi+Plaza+Ram+Nagar+Road+Shivane+Pune+411023&t=&z=15&ie=UTF8&iwloc=&output=embed" title="Ultech Power Headquarter Office Location"></iframe>
-            <div class="absolute top-2 left-2 z-10 bg-[#0B192C]/90 backdrop-blur-md px-2.5 py-1 rounded text-[10px] font-semibold text-white/90 border border-white/10 flex items-center gap-1.5 shadow-sm pointer-events-none">
-              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
-              <span>Shivane, Pune - 411023</span>
+        <!-- Column 2: Quick Links -->
+        <div>
+          <h4 class="font-display font-bold text-xs uppercase tracking-wider text-[#F59E0B] mb-4">Quick Links</h4>
+          <ul class="space-y-2.5 text-xs text-white/70">
+            <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="index.html"><span
+                  class="material-symbols-outlined text-[14px]">arrow_forward</span>Home</a></li>
+            <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="our-story.html"><span
+                  class="material-symbols-outlined text-[14px]">arrow_forward</span>Our Story</a></li>
+            <li><a class="hover:text-white transition-colors flex items-center gap-1.5 font-semibold text-emerald-300"
+                href="products.html"><span class="material-symbols-outlined text-[14px]">arrow_forward</span>Products
+                &amp; Equipment</a></li>
+            <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="solutions.html"><span
+                  class="material-symbols-outlined text-[14px]">arrow_forward</span>Solutions</a></li>
+            <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="careers.html"><span
+                  class="material-symbols-outlined text-[14px]">arrow_forward</span>Careers</a></li>
+            <li><a class="hover:text-white transition-colors flex items-center gap-1.5" href="contact.html"><span
+                  class="material-symbols-outlined text-[14px]">arrow_forward</span>Contact Us</a></li>
+          </ul>
+        </div>
+
+        <!-- Column 3: Contact Information -->
+        <div>
+          <h4 class="font-display font-bold text-xs uppercase tracking-wider text-[#F59E0B] mb-4">Contact Channels</h4>
+          <div class="space-y-3 text-xs text-white/70">
+            <div class="flex items-start gap-2">
+              <span class="material-symbols-outlined text-[#F59E0B] text-[16px] shrink-0 mt-0.5">location_on</span>
+              <a href="https://maps.app.goo.gl/BMJQhGdTMj4FPMY98" target="_blank" rel="noopener noreferrer"
+                class="hover:text-white transition-colors leading-relaxed">3rd Floor, Survey No. 78/1, Ward No.6, Dalvi
+                Plaza, Ram Nagar Road, Shivane, Pune - 411023, Maharashtra, India</a>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-[#F59E0B] text-[16px] shrink-0">mail</span>
+              <a href="mailto:sales@ultechpower.com" class="hover:text-white transition-colors">Sales:
+                sales@ultechpower.com</a>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-[#F59E0B] text-[16px] shrink-0">build</span>
+              <a href="mailto:service@ultechpower.com" class="hover:text-white transition-colors">Service:
+                service@ultechpower.com</a>
+            </div>
+            <div class="flex items-center gap-2">
+              <span class="material-symbols-outlined text-[#F59E0B] text-[16px] shrink-0">work</span>
+              <a href="mailto:careers@ultechpower.com" class="hover:text-white transition-colors">Careers:
+                careers@ultechpower.com</a>
             </div>
           </div>
-          <div class="p-3 bg-[#0B131F]/90 border-t border-white/10 flex items-center justify-between gap-2">
-            <a class="inline-flex items-center gap-1.5 text-xs font-bold text-[#F59E0B] hover:text-white transition-colors" href="https://maps.app.goo.gl/BMJQhGdTMj4FPMY98" rel="noopener noreferrer" target="_blank">
-              <span>Get Directions</span>
-              <span class="material-symbols-outlined text-[16px]">near_me</span>
-            </a>
+        </div>
+
+        <!-- Column 4: Map & Facility Hours -->
+        <div>
+          <h4 class="font-display font-bold text-xs uppercase tracking-wider text-[#F59E0B] mb-4">Headquarter Office
+          </h4>
+          <p class="text-xs text-white/70 mb-3 leading-relaxed">3rd Floor, Survey No. 78/1, Ward No.6, Dalvi Plaza, Ram
+            Nagar Road, Shivane, Pune - 411023, Maharashtra, India</p>
+          <div class="relative rounded-xl overflow-hidden border border-white/15 bg-slate-card/70 shadow-lg group mb-3">
+            <div class="h-40 w-full relative overflow-hidden bg-[#1E293B]">
+              <iframe
+                class="w-full h-full border-0 filter invert contrast-125 opacity-80 group-hover:opacity-100 transition-opacity duration-300 pointer-events-none"
+                loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+                src="https://maps.google.com/maps?q=Dalvi+Plaza+Ram+Nagar+Road+Shivane+Pune+411023&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                title="Ultech Power Headquarter Office Location"></iframe>
+              <div
+                class="absolute top-2 left-2 z-10 bg-[#0B192C]/90 backdrop-blur-md px-2.5 py-1 rounded text-[10px] font-semibold text-white/90 border border-white/10 flex items-center gap-1.5 shadow-sm pointer-events-none">
+                <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span>
+                <span>Shivane, Pune - 411023</span>
+              </div>
+            </div>
+            <div class="p-3 bg-[#0B131F]/90 border-t border-white/10 flex items-center justify-between gap-2">
+              <a class="inline-flex items-center gap-1.5 text-xs font-bold text-[#F59E0B] hover:text-white transition-colors"
+                href="https://maps.app.goo.gl/BMJQhGdTMj4FPMY98" rel="noopener noreferrer" target="_blank">
+                <span>Get Directions</span>
+                <span class="material-symbols-outlined text-[16px]">near_me</span>
+              </a>
+            </div>
+          </div>
+          <div class="flex items-center gap-2 text-white/60 text-xs">
+            <span class="material-symbols-outlined text-[18px] text-emerald-400">verified</span>
+            <span class="text-[11px]">Office Open: Mon - Sat (9 AM - 6 PM)</span>
           </div>
         </div>
-        <div class="flex items-center gap-2 text-white/60 text-xs">
-          <span class="material-symbols-outlined text-[18px] text-emerald-400">verified</span>
-          <span class="text-[11px]">Office Open: Mon - Sat (9 AM - 6 PM)</span>
+      </div>
+
+      <!-- Bottom Bar -->
+      <div
+        class="pt-8 border-t border-white/10 flex flex-col lg:flex-row items-center justify-between gap-5 text-xs text-white/60 lg:pr-16">
+        <div>© 2026 Ultech Power Limited. All Rights Reserved.</div>
+
+        <!-- Social Media Links -->
+        <div class="flex items-center gap-3">
+          <span class="text-[11px] uppercase tracking-wider text-white/45 font-semibold mr-1">Follow Us</span>
+          <a href="https://in.linkedin.com/company/ultechpower" target="_blank" rel="noopener noreferrer"
+            aria-label="Ultech Power on LinkedIn" title="LinkedIn"
+            class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#0A66C2] text-white/80 hover:text-white border border-white/10 hover:border-[#0A66C2] flex items-center justify-center transition-all duration-200 hover:-translate-y-0.5 shadow-sm">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z" />
+            </svg>
+          </a>
+          <a href="https://www.youtube.com/channel/UC4x_2FxwrKAzmiZTpxEQjSQ" target="_blank" rel="noopener noreferrer"
+            aria-label="Ultech Power on YouTube" title="YouTube"
+            class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#FF0000] text-white/80 hover:text-white border border-white/10 hover:border-[#FF0000] flex items-center justify-center transition-all duration-200 hover:-translate-y-0.5 shadow-sm">
+            <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
+              <path
+                d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z" />
+            </svg>
+          </a>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-center gap-5 sm:gap-6">
+          <a class="hover:text-white transition-colors" href="privacy-policy.html">Privacy Policy</a>
+          <a class="hover:text-white transition-colors" href="terms-of-use.html">Terms &amp; Conditions</a>
+          <a class="hover:text-white transition-colors" href="cookie-policy.html">Cookie Policy</a>
+          <a class="hover:text-white transition-colors" href="sitemap.xml">Sitemap</a>
         </div>
       </div>
     </div>
-
-    <!-- Bottom Bar -->
-    <div class="pt-8 border-t border-white/10 flex flex-col lg:flex-row items-center justify-between gap-5 text-xs text-white/60 lg:pr-16">
-      <div>© 2026 Ultech Power Limited. All Rights Reserved.</div>
-
-      <!-- Social Media Links -->
-      <div class="flex items-center gap-3">
-        <span class="text-[11px] uppercase tracking-wider text-white/45 font-semibold mr-1">Follow Us</span>
-        <a href="https://in.linkedin.com/company/ultechpower" target="_blank" rel="noopener noreferrer"
-          aria-label="Ultech Power on LinkedIn" title="LinkedIn"
-          class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#0A66C2] text-white/80 hover:text-white border border-white/10 hover:border-[#0A66C2] flex items-center justify-center transition-all duration-200 hover:-translate-y-0.5 shadow-sm">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77z"/>
-          </svg>
-        </a>
-        <a href="https://www.youtube.com/channel/UC4x_2FxwrKAzmiZTpxEQjSQ" target="_blank" rel="noopener noreferrer"
-          aria-label="Ultech Power on YouTube" title="YouTube"
-          class="w-9 h-9 rounded-full bg-white/10 hover:bg-[#FF0000] text-white/80 hover:text-white border border-white/10 hover:border-[#FF0000] flex items-center justify-center transition-all duration-200 hover:-translate-y-0.5 shadow-sm">
-          <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24" aria-hidden="true">
-            <path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/>
-          </svg>
-        </a>
-      </div>
-
-      <div class="flex flex-wrap items-center justify-center gap-5 sm:gap-6">
-        <a class="hover:text-white transition-colors" href="privacy-policy.html">Privacy Policy</a>
-        <a class="hover:text-white transition-colors" href="terms-of-use.html">Terms &amp; Conditions</a>
-        <a class="hover:text-white transition-colors" href="cookie-policy.html">Cookie Policy</a>
-        <a class="hover:text-white transition-colors" href="sitemap.xml">Sitemap</a>
+  </footer>
+  <!-- Toast Notification Container -->
+  <div id="toast-notification"
+    class="fixed top-24 right-6 z-50 transform translate-x-full opacity-0 transition-all duration-300 bg-emerald-900 text-white px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 border border-emerald-500/40">
+    <div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0">
+      <span class="material-symbols-outlined text-[20px]">check</span>
+    </div>
+    <div>
+      <div class="font-bold text-sm" id="toast-title">Enquiry Received!</div>
+      <div class="text-xs text-emerald-200" id="toast-desc">Our Pune engineering team will reach out within 24 hours.
       </div>
     </div>
   </div>
-</footer>
-<!-- Toast Notification Container -->
-<div id="toast-notification" class="fixed top-24 right-6 z-50 transform translate-x-full opacity-0 transition-all duration-300 bg-emerald-900 text-white px-5 py-3.5 rounded-xl shadow-2xl flex items-center gap-3 border border-emerald-500/40">
-  <div class="w-8 h-8 rounded-full bg-emerald-500 text-white flex items-center justify-center shrink-0">
-    <span class="material-symbols-outlined text-[20px]">check</span>
-  </div>
-  <div>
-    <div class="font-bold text-sm" id="toast-title">Enquiry Received!</div>
-    <div class="text-xs text-emerald-200" id="toast-desc">Our Pune engineering team will reach out within 24 hours.</div>
-  </div>
-</div>
   <!-- Interactive Scripts for Mega Menu, Search Modal & Mobile Drawer & Hero Slideshow -->
   <script>
     // Ultech Hero Slider Data & Controls
@@ -2431,14 +2764,23 @@
         if (ctaElem && data.ctaLink) ctaElem.href = data.ctaLink;
       }
 
+      // Replay crisp staggered motion on hero content whenever slide changes
+      ['hero-slide-eyebrow-wrap', 'hero-slide-title', 'hero-slide-products', 'hero-slide-cta-wrap'].forEach(function (elemId) {
+        const el = document.getElementById(elemId);
+        if (!el) return;
+        el.classList.remove('hero-animate');
+        void el.offsetWidth;
+        el.classList.add('hero-animate');
+      });
+
       // Sync Slide 1 video playback and mute state
       const heroVideo = document.getElementById('hero-slide-video');
       if (heroVideo) {
         heroVideo.muted = isHeroMuted;
         if (index === 0) {
-          try { heroVideo.currentTime = 0; } catch (e) {}
+          try { heroVideo.currentTime = 0; } catch (e) { }
           if (isHeroPlaying) {
-            heroVideo.play().catch(() => {});
+            heroVideo.play().catch(() => { });
           }
         } else {
           heroVideo.pause();
@@ -2469,7 +2811,7 @@
           heroVideo.muted = false;
           heroVideo.volume = 1;
           if (currentHeroSlide === 0 && isHeroPlaying) {
-            heroVideo.play().catch(() => {});
+            heroVideo.play().catch(() => { });
           }
         }
       } else {
@@ -2514,7 +2856,7 @@
         if (icon) icon.textContent = 'pause';
         if (text) text.textContent = 'PAUSE SLIDES';
         if (heroVideo && currentHeroSlide === 0) {
-          heroVideo.play().catch(() => {});
+          heroVideo.play().catch(() => { });
         }
         startHeroTimer();
       } else {
