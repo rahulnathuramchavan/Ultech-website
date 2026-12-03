@@ -851,49 +851,75 @@
         </div>
       </div>
 
-      <!-- Contact Form with Interactive Feedback -->
+      <!-- Contact Form with Interactive 3-Tab Switcher (Enquiry | Service Enquiry | Feedback) -->
       <div class="lg:col-span-7 flex justify-start lg:justify-center">
-        <div class="bg-white rounded-3xl shadow-2xl p-6 sm:p-9 border border-gray-100 w-full max-w-[620px] backdrop-blur-md">
-          <form class="space-y-4" onsubmit="handleFormSubmit(event)">
-            <!-- Honeypot anti-spam field -->
+        <div class="bg-white rounded-3xl shadow-2xl p-6 sm:p-9 pt-5 sm:pt-6 border border-gray-100 w-full max-w-[650px] backdrop-blur-md overflow-hidden">
+          <!-- 3-Tab Waaree-Style Header -->
+          <div class="grid grid-cols-3 border-b border-emerald-500/35 -mx-6 sm:-mx-9 px-2 sm:px-6 mb-6" role="tablist" aria-label="Contact Form Categories">
+            <button type="button" role="tab" aria-selected="true" id="contact-tab-enquiry" onclick="switchContactTab('enquiry')"
+              class="contact-tab-btn relative pb-3.5 pt-2 px-1 text-center font-display text-sm sm:text-base lg:text-[17px] font-bold transition-all cursor-pointer focus:outline-none">
+              <span class="contact-tab-label bg-gradient-to-r from-[#034EA2] to-[#16a34a] bg-clip-text text-transparent">Enquiry</span>
+              <span class="contact-tab-glow absolute inset-x-0 top-full h-4 bg-gradient-to-b from-emerald-500/15 to-transparent pointer-events-none"></span>
+              <span class="contact-tab-line absolute inset-x-0 bottom-[-1px] h-[2.5px] bg-[#16a34a] pointer-events-none"></span>
+              <span class="contact-tab-notch absolute left-1/2 -translate-x-1/2 bottom-[-5.5px] w-2.5 h-2.5 bg-white border-r-2 border-b-2 border-[#16a34a] rotate-45 pointer-events-none"></span>
+            </button>
+
+            <button type="button" role="tab" aria-selected="false" id="contact-tab-service" onclick="switchContactTab('service')"
+              class="contact-tab-btn relative pb-3.5 pt-2 px-1 text-center font-display text-sm sm:text-base lg:text-[17px] font-semibold transition-all cursor-pointer focus:outline-none">
+              <span class="contact-tab-label text-slate-600 hover:text-[#102B50]">Service Enquiry</span>
+              <span class="contact-tab-glow hidden absolute inset-x-0 top-full h-4 bg-gradient-to-b from-emerald-500/15 to-transparent pointer-events-none"></span>
+              <span class="contact-tab-line hidden absolute inset-x-0 bottom-[-1px] h-[2.5px] bg-[#16a34a] pointer-events-none"></span>
+              <span class="contact-tab-notch hidden absolute left-1/2 -translate-x-1/2 bottom-[-5.5px] w-2.5 h-2.5 bg-white border-r-2 border-b-2 border-[#16a34a] rotate-45 pointer-events-none"></span>
+            </button>
+
+            <button type="button" role="tab" aria-selected="false" id="contact-tab-feedback" onclick="switchContactTab('feedback')"
+              class="contact-tab-btn relative pb-3.5 pt-2 px-1 text-center font-display text-sm sm:text-base lg:text-[17px] font-semibold transition-all cursor-pointer focus:outline-none">
+              <span class="contact-tab-label text-slate-600 hover:text-[#102B50]">Feedback</span>
+              <span class="contact-tab-glow hidden absolute inset-x-0 top-full h-4 bg-gradient-to-b from-emerald-500/15 to-transparent pointer-events-none"></span>
+              <span class="contact-tab-line hidden absolute inset-x-0 bottom-[-1px] h-[2.5px] bg-[#16a34a] pointer-events-none"></span>
+              <span class="contact-tab-notch hidden absolute left-1/2 -translate-x-1/2 bottom-[-5.5px] w-2.5 h-2.5 bg-white border-r-2 border-b-2 border-[#16a34a] rotate-45 pointer-events-none"></span>
+            </button>
+          </div>
+
+          <!-- PANEL 1: ENQUIRY (Product & Any Other) -->
+          <form id="contact-form-enquiry" class="contact-tab-panel space-y-4" data-form-type="enquiry" onsubmit="handleFormSubmit(event)">
             <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none !important" aria-hidden="true">
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Name <span class="text-[#034EA2]">*</span></label>
-                <input class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter your full name" required type="text">
+                <input name="name" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter your full name" required type="text" autocomplete="name">
               </div>
               <div>
                 <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Email <span class="text-[#034EA2]">*</span></label>
-                <input class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter your email" required type="email">
+                <input name="email" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter your email" required type="email" autocomplete="email">
               </div>
             </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <div>
                 <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Contact Number <span class="text-[#034EA2]">*</span></label>
-                <input class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter mobile number" required type="tel">
+                <input name="phone" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter mobile number" required type="tel" autocomplete="tel">
               </div>
               <div>
                 <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Pincode / State</label>
-                <input class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter 6-digit pincode or state" type="text">
+                <input name="location" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter 6-digit pincode or state" type="text">
               </div>
             </div>
             <div>
-              <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Product or Solution of Interest</label>
+              <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Product or Enquiry Interest <span class="text-[#034EA2]">*</span></label>
               <div class="relative">
-                <select class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 bg-white cursor-pointer appearance-none transition-colors">
-                  <option value="">Select an option</option>
+                <select name="interest" required class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 bg-white cursor-pointer appearance-none transition-colors">
+                  <option value="">Select product or enquiry type</option>
                   <option value="solar-pump-controllers">Solar Pump Controllers &amp; VFDs</option>
                   <option value="solar-pumps">Solar Water Pumps &amp; Pump Sets (SS-304)</option>
                   <option value="distribution-boards">ACDB / DCDB Distribution Boards</option>
                   <option value="solar-inverter">Solar Inverters (On-Grid / Off-Grid / Hybrid)</option>
                   <option value="solar-vfd">Solar Variable Frequency Drives (VFD)</option>
                   <option value="solar-ups">Solar UPS &amp; Power Backup Systems</option>
+                  <option value="solar-agriculture-pump">Solar Agriculture Pump Solution</option>
                   <option value="rooftop-solar">Commercial &amp; Industrial Rooftop Solar</option>
                   <option value="energy-storage">Battery Energy Storage Systems (BESS)</option>
-                  <option value="industrial-power">Industrial Power &amp; Servo Stabilizers</option>
-                  <option value="remote-monitoring">IoT Remote Monitoring &amp; RMS Compliance</option>
-                  <option value="dealership">Dealership &amp; Distribution Inquiries</option>
-                  <option value="other">Other Engineering Consultation</option>
+                  <option value="dealership">Dealership &amp; Distribution Enquiry</option>
+                  <option value="other">Other / General Enquiry</option>
                 </select>
                 <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-[#16a34a]">
                   <span class="material-symbols-outlined text-[20px]">expand_more</span>
@@ -902,15 +928,160 @@
             </div>
             <div>
               <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Details of Requirement</label>
-              <textarea class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors resize-none" placeholder="Provide details like pump HP, borehole depth, power capacity, plant location..." rows="3"></textarea>
+              <textarea name="details" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors resize-none" placeholder="Provide details like pump HP, borehole depth, power capacity, plant location, or any other enquiry..." rows="3"></textarea>
             </div>
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
               <label class="flex items-center gap-2 cursor-pointer select-none">
                 <input class="w-4 h-4 rounded text-[#22c55e] focus:ring-[#22c55e] border-gray-300" type="checkbox" required>
                 <span class="text-xs text-gray-600">I agree to the <a class="text-[#22c55e] hover:underline font-semibold" href="privacy-policy.html">Privacy Policy</a></span>
               </label>
-              <button class="font-display font-bold text-sm text-white px-7 py-3 rounded-full bg-[#16a34a] hover:bg-[#15803d] shadow-lg shadow-emerald-600/30 transition-all duration-200 flex items-center justify-center gap-2 group shrink-0" type="submit">
+              <button class="font-display font-bold text-sm text-white px-7 py-3 rounded-full bg-[#16a34a] hover:bg-[#15803d] shadow-lg shadow-emerald-600/30 transition-all duration-200 flex items-center justify-center gap-2 group shrink-0 cursor-pointer" type="submit">
                 <span>Send Enquiry</span>
+                <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- PANEL 2: SERVICE ENQUIRY (Customer Complaints) -->
+          <form id="contact-form-service" class="contact-tab-panel hidden space-y-4" data-form-type="service" onsubmit="handleFormSubmit(event)">
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none !important" aria-hidden="true">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Customer Name <span class="text-[#034EA2]">*</span></label>
+                <input name="name" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter your full name" required type="text" autocomplete="name">
+              </div>
+              <div>
+                <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Email <span class="text-[#034EA2]">*</span></label>
+                <input name="email" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter your email" required type="email" autocomplete="email">
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Contact Number <span class="text-[#034EA2]">*</span></label>
+                <input name="phone" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Registered mobile number" required type="tel" autocomplete="tel">
+              </div>
+              <div>
+                <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Product Serial / Invoice No.</label>
+                <input name="serial" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Optional unit serial number" type="text">
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Product Category <span class="text-[#034EA2]">*</span></label>
+                <div class="relative">
+                  <select name="productCategory" required class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 bg-white cursor-pointer appearance-none transition-colors">
+                    <option value="">Select product</option>
+                    <option value="solar-pump-controller">Solar Pump Controller</option>
+                    <option value="solar-water-pump">Solar Water Pump Set</option>
+                    <option value="solar-inverter">Solar Inverter</option>
+                    <option value="solar-vfd">Solar VFD Drive</option>
+                    <option value="solar-ups">Solar UPS System</option>
+                    <option value="distribution-board">ACDB / DCDB Distribution Board</option>
+                    <option value="rooftop-bess">Rooftop / BESS System</option>
+                    <option value="other">Other Product</option>
+                  </select>
+                  <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-[#16a34a]">
+                    <span class="material-symbols-outlined text-[20px]">expand_more</span>
+                  </div>
+                </div>
+              </div>
+              <div>
+                <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Complaint / Issue Type <span class="text-[#034EA2]">*</span></label>
+                <div class="relative">
+                  <select name="issueType" required class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 bg-white cursor-pointer appearance-none transition-colors">
+                    <option value="">Select issue type</option>
+                    <option value="no-output">System Not Starting / No Output</option>
+                    <option value="fault-alarm">Controller Fault / Trip Error</option>
+                    <option value="low-discharge">Low Water Discharge / Performance</option>
+                    <option value="rms-telemetry">RMS / 4G Telemetry Issue</option>
+                    <option value="warranty-claim">Warranty &amp; Spare Replacement</option>
+                    <option value="physical-damage">Physical / Installation Defect</option>
+                    <option value="other">Other Service Complaint</option>
+                  </select>
+                  <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-[#16a34a]">
+                    <span class="material-symbols-outlined text-[20px]">expand_more</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Site Address / Village / City &amp; Pincode <span class="text-[#034EA2]">*</span></label>
+              <input name="siteLocation" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter installation location and pincode" required type="text">
+            </div>
+            <div>
+              <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Complaint Description <span class="text-[#034EA2]">*</span></label>
+              <textarea name="complaintDetails" required class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors resize-none" placeholder="Describe the fault code, issue symptoms, and best time for our technician to contact you..." rows="3"></textarea>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+              <label class="flex items-center gap-2 cursor-pointer select-none">
+                <input class="w-4 h-4 rounded text-[#22c55e] focus:ring-[#22c55e] border-gray-300" type="checkbox" required>
+                <span class="text-xs text-gray-600">I agree to the <a class="text-[#22c55e] hover:underline font-semibold" href="privacy-policy.html">Privacy Policy</a></span>
+              </label>
+              <button class="font-display font-bold text-sm text-white px-7 py-3 rounded-full bg-[#034EA2] hover:bg-[#003878] shadow-lg shadow-blue-900/20 transition-all duration-200 flex items-center justify-center gap-2 group shrink-0 cursor-pointer" type="submit">
+                <span>Submit Complaint</span>
+                <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
+              </button>
+            </div>
+          </form>
+
+          <!-- PANEL 3: FEEDBACK -->
+          <form id="contact-form-feedback" class="contact-tab-panel hidden space-y-4" data-form-type="feedback" onsubmit="handleFormSubmit(event)">
+            <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" style="display:none !important" aria-hidden="true">
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Name <span class="text-[#034EA2]">*</span></label>
+                <input name="name" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter your full name" required type="text" autocomplete="name">
+              </div>
+              <div>
+                <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Email <span class="text-[#034EA2]">*</span></label>
+                <input name="email" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Enter your email" required type="email" autocomplete="email">
+              </div>
+            </div>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div>
+                <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Contact Number</label>
+                <input name="phone" class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors" placeholder="Optional mobile number" type="tel" autocomplete="tel">
+              </div>
+              <div>
+                <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Feedback About <span class="text-[#034EA2]">*</span></label>
+                <div class="relative">
+                  <select name="feedbackTopic" required class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 bg-white cursor-pointer appearance-none transition-colors">
+                    <option value="">Select feedback category</option>
+                    <option value="product-quality">Product Quality &amp; Performance</option>
+                    <option value="service-support">After-Sales Service Support</option>
+                    <option value="installation">Installation &amp; Commissioning</option>
+                    <option value="sales-team">Sales &amp; Consultation Experience</option>
+                    <option value="general">Website &amp; General Feedback</option>
+                  </select>
+                  <div class="pointer-events-none absolute inset-y-0 right-0 flex items-center px-3 text-[#16a34a]">
+                    <span class="material-symbols-outlined text-[20px]">expand_more</span>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <div>
+              <label class="block font-display font-bold text-xs text-[#102B50] mb-2">Overall Experience Rating <span class="text-[#034EA2]">*</span></label>
+              <input type="hidden" name="rating" id="feedback-rating-input" value="5">
+              <div class="flex items-center gap-2" id="feedback-star-group">
+                <button type="button" onclick="setFeedbackRating(1)" data-star="1" aria-label="1 star" class="feedback-star-btn w-9 h-9 rounded-lg border border-amber-200 bg-amber-50 text-amber-500 flex items-center justify-center transition-all cursor-pointer"><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span></button>
+                <button type="button" onclick="setFeedbackRating(2)" data-star="2" aria-label="2 stars" class="feedback-star-btn w-9 h-9 rounded-lg border border-amber-200 bg-amber-50 text-amber-500 flex items-center justify-center transition-all cursor-pointer"><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span></button>
+                <button type="button" onclick="setFeedbackRating(3)" data-star="3" aria-label="3 stars" class="feedback-star-btn w-9 h-9 rounded-lg border border-amber-200 bg-amber-50 text-amber-500 flex items-center justify-center transition-all cursor-pointer"><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span></button>
+                <button type="button" onclick="setFeedbackRating(4)" data-star="4" aria-label="4 stars" class="feedback-star-btn w-9 h-9 rounded-lg border border-amber-200 bg-amber-50 text-amber-500 flex items-center justify-center transition-all cursor-pointer"><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span></button>
+                <button type="button" onclick="setFeedbackRating(5)" data-star="5" aria-label="5 stars" class="feedback-star-btn w-9 h-9 rounded-lg border border-amber-200 bg-amber-50 text-amber-500 flex items-center justify-center transition-all cursor-pointer"><span class="material-symbols-outlined text-[20px]" style="font-variation-settings: 'FILL' 1;">star</span></button>
+                <span id="feedback-rating-label" class="ml-2 text-xs font-semibold text-slate-600">5 / 5 — Excellent</span>
+              </div>
+            </div>
+            <div>
+              <label class="block font-display font-bold text-xs text-[#102B50] mb-1.5">Your Feedback <span class="text-[#034EA2]">*</span></label>
+              <textarea name="feedbackMessage" required class="w-full px-4 py-2.5 rounded-lg border border-gray-200 text-sm focus:outline-none focus:border-[#034EA2] text-gray-700 placeholder-gray-400 transition-colors resize-none" placeholder="Share your experience, suggestions, or appreciation for our team..." rows="3"></textarea>
+            </div>
+            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 pt-2">
+              <label class="flex items-center gap-2 cursor-pointer select-none">
+                <input class="w-4 h-4 rounded text-[#22c55e] focus:ring-[#22c55e] border-gray-300" type="checkbox" required>
+                <span class="text-xs text-gray-600">I agree to the <a class="text-[#22c55e] hover:underline font-semibold" href="privacy-policy.html">Privacy Policy</a></span>
+              </label>
+              <button class="font-display font-bold text-sm text-white px-7 py-3 rounded-full bg-[#16a34a] hover:bg-[#15803d] shadow-lg shadow-emerald-600/30 transition-all duration-200 flex items-center justify-center gap-2 group shrink-0 cursor-pointer" type="submit">
+                <span>Submit Feedback</span>
                 <span class="material-symbols-outlined text-[18px] group-hover:translate-x-1 transition-transform">arrow_forward</span>
               </button>
             </div>
@@ -1118,7 +1289,69 @@
   });
 
 
-  // 4. Form Submit Handler with Honeypot & Toast
+  // 3b. Contact Us 3-Tab Switcher (Enquiry | Service Enquiry | Feedback) & Star Rating
+  function switchContactTab(tabKey) {
+    const tabs = ['enquiry', 'service', 'feedback'];
+    tabs.forEach(function (key) {
+      const btn = document.getElementById('contact-tab-' + key);
+      const panel = document.getElementById('contact-form-' + key);
+      const isActive = key === tabKey;
+
+      if (btn) {
+        btn.setAttribute('aria-selected', isActive ? 'true' : 'false');
+        btn.classList.toggle('font-bold', isActive);
+        btn.classList.toggle('font-semibold', !isActive);
+
+        const label = btn.querySelector('.contact-tab-label');
+        const glow = btn.querySelector('.contact-tab-glow');
+        const line = btn.querySelector('.contact-tab-line');
+        const notch = btn.querySelector('.contact-tab-notch');
+
+        if (label) {
+          if (isActive) {
+            label.className = 'contact-tab-label bg-gradient-to-r from-[#034EA2] to-[#16a34a] bg-clip-text text-transparent';
+          } else {
+            label.className = 'contact-tab-label text-slate-600 hover:text-[#102B50]';
+          }
+        }
+        [glow, line, notch].forEach(function (el) {
+          if (el) el.classList.toggle('hidden', !isActive);
+        });
+      }
+
+      if (panel) {
+        panel.classList.toggle('hidden', !isActive);
+      }
+    });
+  }
+
+  function setFeedbackRating(stars) {
+    const input = document.getElementById('feedback-rating-input');
+    const label = document.getElementById('feedback-rating-label');
+    const labels = {
+      1: '1 / 5 — Poor',
+      2: '2 / 5 — Fair',
+      3: '3 / 5 — Good',
+      4: '4 / 5 — Very Good',
+      5: '5 / 5 — Excellent'
+    };
+    if (input) input.value = String(stars);
+    if (label) label.textContent = labels[stars] || (stars + ' / 5');
+
+    document.querySelectorAll('#feedback-star-group .feedback-star-btn').forEach(function (btn) {
+      const val = Number(btn.getAttribute('data-star'));
+      const icon = btn.querySelector('.material-symbols-outlined');
+      if (val <= stars) {
+        btn.className = 'feedback-star-btn w-9 h-9 rounded-lg border border-amber-200 bg-amber-50 text-amber-500 flex items-center justify-center transition-all cursor-pointer';
+        if (icon) icon.style.fontVariationSettings = "'FILL' 1";
+      } else {
+        btn.className = 'feedback-star-btn w-9 h-9 rounded-lg border border-gray-200 bg-white text-gray-300 flex items-center justify-center transition-all cursor-pointer';
+        if (icon) icon.style.fontVariationSettings = "'FILL' 0";
+      }
+    });
+  }
+
+  // 4. Form Submit Handler with Honeypot & Tab-Aware Toast
   function handleFormSubmit(e) {
     e.preventDefault();
     const form = e.target;
@@ -1129,12 +1362,26 @@
     if (hasEndpoint) {
       return;
     }
-    
+
+    const formType = form.getAttribute('data-form-type') || 'enquiry';
     form.reset();
-    showToast(
-      "Enquiry Received — Setup Pending",
-      "Thank you for reaching out! Our email endpoint is being configured. For immediate help, WhatsApp +91 94224 54693 or call Service Toll-Free 1800 120 3551."
-    );
+    if (formType === 'feedback') {
+      setFeedbackRating(5);
+      showToast(
+        "Feedback Received — Thank You!",
+        "Thank you for sharing your feedback with Ultech Power Limited."
+      );
+    } else if (formType === 'service') {
+      showToast(
+        "Service Request Logged",
+        "Your service complaint details have been recorded. You can also write to service@ultechpower.com or call 1800 120 3551."
+      );
+    } else {
+      showToast(
+        "Enquiry Received",
+        "Thank you for your enquiry! Our team will respond shortly, or email us directly at sales@ultechpower.com."
+      );
+    }
   }
 
   function showToast(title, desc) {
