@@ -1205,11 +1205,15 @@
               </div>
 
               <!-- Action Buttons: Know More (Green Pill) + Request A Quote (Underlined Link) -->
-              <div class="flex flex-wrap items-center gap-5 sm:gap-7">
+              <div class="flex flex-wrap items-center gap-3 sm:gap-4">
                 <button type="button" onclick="openProductModal('pump-3hp-ss')" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#16a34a] hover:bg-[#15803d] text-white font-display font-bold text-xs sm:text-sm shadow-sm hover:shadow-md transition-all cursor-pointer group/btn">
                   <span class="material-symbols-outlined text-[18px] group-hover/btn:translate-x-0.5 transition-transform">arrow_circle_right</span>
                   <span>Know More</span>
                 </button>
+                <a href="datasheets/ultech-3hp-dc-solar-submersible-pump.pdf" download target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full border border-[#034EA2]/30 bg-blue-50/70 hover:bg-[#034EA2] text-[#034EA2] hover:text-white font-display font-bold text-xs sm:text-sm transition-all">
+                  <span class="material-symbols-outlined text-[17px]">picture_as_pdf</span>
+                  <span>Download PDF</span>
+                </a>
                 <a href="#get-in-touch" class="text-xs sm:text-sm font-semibold text-[#16a34a] hover:text-[#034EA2] border-b border-[#16a34a] hover:border-[#034EA2] pb-0.5 transition-colors">
                   Request A Quote
                 </a>
@@ -1306,11 +1310,15 @@
               </div>
 
               <!-- Action Buttons: Know More (Green Pill) + Request A Quote (Underlined Link) -->
-              <div class="flex flex-wrap items-center gap-5 sm:gap-7">
+              <div class="flex flex-wrap items-center gap-3 sm:gap-4">
                 <button type="button" onclick="openProductModal('pump-2hp-set')" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#16a34a] hover:bg-[#15803d] text-white font-display font-bold text-xs sm:text-sm shadow-sm hover:shadow-md transition-all cursor-pointer group/btn">
                   <span class="material-symbols-outlined text-[18px] group-hover/btn:translate-x-0.5 transition-transform">arrow_circle_right</span>
                   <span>Know More</span>
                 </button>
+                <a href="datasheets/ultech-2hp-solar-water-pump-set.pdf" download target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-1.5 px-4 py-2.5 rounded-full border border-[#034EA2]/30 bg-blue-50/70 hover:bg-[#034EA2] text-[#034EA2] hover:text-white font-display font-bold text-xs sm:text-sm transition-all">
+                  <span class="material-symbols-outlined text-[17px]">picture_as_pdf</span>
+                  <span>Download PDF</span>
+                </a>
                 <a href="#get-in-touch" class="text-xs sm:text-sm font-semibold text-[#16a34a] hover:text-[#034EA2] border-b border-[#16a34a] hover:border-[#034EA2] pb-0.5 transition-colors">
                   Request A Quote
                 </a>
@@ -1453,6 +1461,10 @@
         <a href="#get-in-touch" onclick="closeProductModal()" class="w-full sm:w-auto flex-1 py-3.5 rounded-xl bg-[#034ea2] hover:bg-[#003878] text-white font-display font-bold text-sm flex items-center justify-center gap-2 shadow transition-all">
           <span class="material-symbols-outlined text-[18px]">request_quote</span>
           <span>Request Pricing &amp; Bulk Availability</span>
+        </a>
+        <a id="modal-pdf-btn" href="#" download target="_blank" rel="noopener noreferrer" class="w-full sm:w-auto px-5 py-3.5 rounded-xl border border-[#16a34a]/40 bg-emerald-50 hover:bg-[#16a34a] text-[#15803d] hover:text-white font-display font-bold text-sm inline-flex items-center justify-center gap-2 transition-all">
+          <span class="material-symbols-outlined text-[18px]">picture_as_pdf</span>
+          <span>Download PDF</span>
         </a>
         <button aria-label="Close product specification modal" type="button" onclick="closeProductModal()" class="w-full sm:w-auto px-6 py-3.5 rounded-xl bg-slate-100 hover:bg-slate-200 text-gray-700 font-display font-semibold text-sm transition-all cursor-pointer">
           Close
@@ -2040,6 +2052,13 @@
     document.getElementById('modal-category').textContent = data.category;
     document.getElementById('modal-price').textContent = data.price;
     document.getElementById('modal-desc').textContent = data.desc;
+    const modalPdfMap = {"controller-card":"datasheets/ultech-solar-pump-card-controller.pdf","pump-3hp-ss":"datasheets/ultech-3hp-dc-solar-submersible-pump.pdf","pump-2hp-set":"datasheets/ultech-2hp-solar-water-pump-set.pdf","acdb-1000v":"datasheets/ultech-acdb-1ph-automatic-1000v.pdf","acdb-semi-52a":"datasheets/ultech-acdb-1ph-semi-auto-52a.pdf","acdb-semiauto":"datasheets/ultech-acdb-1ph-semi-auto-52a.pdf","acdb-rccb":"datasheets/ultech-acdb-rccb-safety-box.pdf","acdb-3ph-5way":"datasheets/ultech-acdb-3ph-5way-heavy-duty.pdf","acdb-3phase":"datasheets/ultech-acdb-3ph-5way-heavy-duty.pdf","dcdb-240v":"datasheets/ultech-dcdb-240v-1000v-spd.pdf","dcdb-ip65":"datasheets/ultech-dcdb-ip65-galvanized-box.pdf","dcdb-galvanized":"datasheets/ultech-dcdb-ip65-galvanized-box.pdf"};
+    const pdfBtn = document.getElementById('modal-pdf-btn');
+    if (pdfBtn) {
+      const pdfHref = data.pdf || modalPdfMap[key] || '';
+      pdfBtn.href = pdfHref || '#';
+      pdfBtn.style.display = pdfHref ? 'inline-flex' : 'none';
+    }
 
     // Render gallery
     renderModalGallery();
