@@ -76,7 +76,7 @@
         '; path=/; max-age=' +
         maxAgeSeconds +
         '; SameSite=Lax';
-    } catch (e) {}
+    } catch (e) { }
   }
 
   function readWindowNameConsent() {
@@ -85,7 +85,7 @@
         const part = window.name.split(WIN_PREFIX)[1].split(';')[0];
         if (part === 'accepted' || part === 'rejected') return part;
       }
-    } catch (e) {}
+    } catch (e) { }
     return null;
   }
 
@@ -96,7 +96,7 @@
           ? window.name.replace(new RegExp(WIN_PREFIX + '[^;]*;?'), '')
           : '';
       window.name = clean + WIN_PREFIX + status + ';';
-    } catch (e) {}
+    } catch (e) { }
   }
 
   function getSavedConsent() {
@@ -108,7 +108,7 @@
         const parsed = JSON.parse(raw);
         if (parsed && parsed.status) return parsed;
       }
-    } catch (e) {}
+    } catch (e) { }
 
     // 2. Check browser HTTP cookie
     const cookieVal = readCookie(CONSENT_KEY);
@@ -120,7 +120,7 @@
     try {
       const sRaw = sessionStorage.getItem(CONSENT_KEY);
       if (sRaw === 'accepted' || sRaw === 'rejected') return { status: sRaw };
-    } catch (e) {}
+    } catch (e) { }
 
     // 4. Check window.name (covers file:// navigation in the same tab)
     const winVal = readWindowNameConsent();
@@ -132,12 +132,12 @@
   function isSessionDismissed() {
     try {
       if (sessionStorage.getItem(SESSION_DISMISS_KEY) === '1') return true;
-    } catch (e) {}
+    } catch (e) { }
     try {
       if (typeof window.name === 'string' && window.name.indexOf(WIN_PREFIX + 'dismissed') !== -1) {
         return true;
       }
-    } catch (e) {}
+    } catch (e) { }
     return false;
   }
 
@@ -145,10 +145,10 @@
     const payload = JSON.stringify({ status: status, updatedAt: new Date().toISOString() });
     try {
       localStorage.setItem(CONSENT_KEY, payload);
-    } catch (e) {}
+    } catch (e) { }
     try {
       sessionStorage.setItem(CONSENT_KEY, status);
-    } catch (e) {}
+    } catch (e) { }
     writeCookie(CONSENT_KEY, status, 31536000); // 1 year
     writeWindowNameConsent(status);
     updatePolicyPageStatus(status);
@@ -177,33 +177,38 @@
 
     banner.innerHTML = `
       <button type="button" id="ultech-cookie-close" aria-label="Close cookie banner"
-        class="absolute top-3 right-3.5 w-7 h-7 rounded-full flex items-center justify-center text-[#16a34a] hover:bg-emerald-50 transition-colors cursor-pointer">
+        class="absolute top-2.5 right-2.5 sm:top-3 sm:right-3.5 w-11 h-11 sm:w-8 sm:h-8 rounded-full flex items-center justify-center text-[#16a34a] hover:bg-emerald-50 transition-colors cursor-pointer">
         <svg class="w-4 h-4" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">
           <path fill-rule="evenodd" d="M4.293 4.293a1 1 0 011.414 0L10 8.586l4.293-4.293a1 1 0 111.414 1.414L11.414 10l4.293 4.293a1 1 0 01-1.414 1.414L10 11.414l-4.293 4.293a1 1 0 01-1.414-1.414L8.586 10 4.293 5.707a1 1 0 010-1.414z" clip-rule="evenodd"/>
         </svg>
       </button>
-      <div class="flex flex-col sm:flex-row items-center gap-4 sm:gap-6">
-        <div class="shrink-0 flex items-center justify-center">
-          <img src="images/ultech-emoji.png" onerror="this.onerror=null;this.src='assets/Ultech Emoji.png';"
-            alt="Ultech Power Mascot" width="84" height="84"
-            class="w-16 h-16 sm:w-20 sm:h-20 object-contain drop-shadow-sm ultech-cookie-mascot">
-        </div>
-        <div class="flex-1 text-center sm:text-left">
-          <h3 class="font-display font-bold text-base sm:text-[19px] text-[#0F172A] leading-snug mb-1">
+      <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-6">
+        <div class="flex items-center gap-3 pr-8 sm:pr-0">
+          <div class="shrink-0 flex items-center justify-center">
+            <img src="images/ultech-emoji.png" onerror="this.onerror=null;this.src='assets/Ultech Emoji.png';"
+              alt="Ultech Power Mascot" width="84" height="84"
+              class="w-11 h-11 sm:w-20 sm:h-20 object-contain drop-shadow-sm ultech-cookie-mascot">
+          </div>
+          <h3 class="sm:hidden font-display font-bold text-base text-[#0F172A] leading-snug">
             We use cookies
           </h3>
-          <p class="text-xs sm:text-[13px] text-slate-600 leading-relaxed">
-            This website uses cookies to improve your experience, analyze traffic, and personalize content. By clicking <strong class="font-semibold text-slate-800">"Accept"</strong>, you agree to our use of cookies.
+        </div>
+        <div class="flex-1 text-left">
+          <h3 class="hidden sm:block font-display font-bold text-[19px] text-[#0F172A] leading-snug mb-1">
+            We use cookies
+          </h3>
+          <p class="text-[11px] sm:text-[13px] text-slate-600 leading-snug sm:leading-relaxed">
+            We use cookies to improve your experience and analyze traffic. Clicking <strong class="font-semibold text-slate-800">"Accept All"</strong> agrees to cookies.
             <a href="privacy-policy.html" class="text-[#034EA2] underline font-semibold hover:text-[#16a34a] transition-colors">Privacy Policy</a>
           </p>
         </div>
-        <div class="flex flex-row sm:flex-col items-center gap-2.5 shrink-0 w-full sm:w-auto sm:min-w-[168px]">
+        <div class="flex flex-row sm:flex-col items-center gap-2 shrink-0 w-full sm:w-auto sm:min-w-[168px]">
           <button type="button" id="ultech-cookie-accept"
-            class="flex-1 sm:w-full px-6 py-2.5 rounded-full bg-[#16a34a] hover:bg-[#15803d] text-white font-display font-bold text-xs sm:text-sm shadow-sm transition-all cursor-pointer">
+            class="flex-1 sm:w-full min-h-[44px] px-4 sm:px-6 py-2.5 rounded-full bg-[#16a34a] hover:bg-[#15803d] text-white font-display font-bold text-xs sm:text-sm shadow-sm transition-all cursor-pointer">
             Accept All
           </button>
           <button type="button" id="ultech-cookie-reject"
-            class="flex-1 sm:w-full px-6 py-2 rounded-full bg-white hover:bg-slate-50 text-slate-800 border border-slate-400/70 font-display font-medium text-xs sm:text-sm transition-all cursor-pointer">
+            class="flex-1 sm:w-full min-h-[44px] px-4 sm:px-6 py-2 rounded-full bg-white hover:bg-slate-50 text-slate-800 border border-slate-400/70 font-display font-medium text-xs sm:text-sm transition-all cursor-pointer">
             Reject Cookies
           </button>
         </div>
@@ -230,7 +235,7 @@
     banner.querySelector('#ultech-cookie-close').addEventListener('click', () => {
       try {
         sessionStorage.setItem(SESSION_DISMISS_KEY, '1');
-      } catch (e) {}
+      } catch (e) { }
       writeWindowNameConsent('dismissed');
       hideBanner(banner);
     });
@@ -281,7 +286,7 @@
   window.openCookieSettings = function () {
     try {
       sessionStorage.removeItem(SESSION_DISMISS_KEY);
-    } catch (e) {}
+    } catch (e) { }
     createAndShowBanner(true);
   };
 })();

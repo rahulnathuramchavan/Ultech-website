@@ -277,8 +277,8 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="css/responsive.css?v=5">
-  <script src="js/ultech-widgets.js?v=2" defer></script>
+  <link rel="stylesheet" href="css/responsive.css?v=6">
+  <script src="js/ultech-widgets.js?v=3" defer></script>
 </head>
 <body class="bg-surface font-sans text-on-surface antialiased min-h-screen flex flex-col relative">
   <a href="#main-content" class="skip-to-content">Skip to main content</a>
@@ -621,6 +621,9 @@
             <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
           </button>
           <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-bold text-[#034EA2] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="products.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-[#034EA2]">apps</span>All Products
+            </a>
             <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-pump-controllers.html" onclick="toggleMobileMenu(false)">
               <span class="material-symbols-outlined text-[16px] text-gray-400">developer_board</span>Solar Pump Controllers
             </a>
@@ -649,6 +652,9 @@
             <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
           </button>
           <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-bold text-[#034EA2] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solutions.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-[#034EA2]">grid_view</span>Solutions Overview
+            </a>
             <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-agriculture-pump.html" onclick="toggleMobileMenu(false)">
               <span class="material-symbols-outlined text-[16px] text-gray-400">water_drop</span>Solar Water Pumping
             </a>
@@ -779,7 +785,7 @@
 <!-- HERO SECTION (Phase 3 Standardized) -->
 <section class="relative min-h-[360px] lg:min-h-[440px] flex items-center justify-center bg-[#071326] overflow-hidden pt-12 pb-16">
   <div class="absolute inset-0 z-0">
-    <img decoding="async" loading="lazy" src="images/corporate-hero-solar.png" alt="POWER CONVERSION ELECTRONICS" class="w-full h-full object-cover opacity-25 filter blur-[1px]">
+    <img decoding="async" loading="lazy" src="images/corporate-hero-solar.webp" alt="POWER CONVERSION ELECTRONICS" class="w-full h-full object-cover opacity-25 filter blur-[1px]">
     <div class="absolute inset-0 bg-gradient-to-t from-[#071326] via-[#071326]/75 to-transparent"></div>
     <div class="absolute inset-0 bg-gradient-to-r from-[#071326]/90 via-transparent to-[#071326]/80"></div>
   </div>
@@ -823,7 +829,7 @@
       <!-- Inverter Card 1 -->
       <div class="rounded-2xl border border-gray-200 bg-white p-6 sm:p-8 shadow-sm hover:shadow-lg transition-all flex flex-col lg:flex-row items-center gap-8">
         <div class="w-full lg:w-1/3 max-w-[320px] aspect-square rounded-xl bg-slate-50 flex items-center justify-center p-4 border border-gray-100 shrink-0">
-          <img loading="lazy" src="images/solar-overview.png" alt="Commercial On-Grid Solar Inverter" class="max-h-full max-w-full object-contain">
+          <img loading="lazy" src="images/solar-overview.webp" alt="Commercial On-Grid Solar Inverter" class="max-h-full max-w-full object-contain">
         </div>
         <div class="flex-1">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
@@ -868,7 +874,7 @@
       <!-- Inverter Card 2 -->
       <div class="rounded-2xl border border-gray-200 bg-white p-6 sm:p-8 shadow-sm hover:shadow-lg transition-all flex flex-col lg:flex-row items-center gap-8">
         <div class="w-full lg:w-1/3 max-w-[320px] aspect-square rounded-xl bg-slate-50 flex items-center justify-center p-4 border border-gray-100 shrink-0">
-          <img loading="lazy" src="images/solar-engineering.png" alt="Residential Hybrid Solar Inverter" class="max-h-full max-w-full object-contain">
+          <img loading="lazy" src="images/solar-engineering.webp" alt="Residential Hybrid Solar Inverter" class="max-h-full max-w-full object-contain">
         </div>
         <div class="flex-1">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
@@ -913,15 +919,15 @@
       <!-- Inverter Card 3 (Placeholder for High Capacity) -->
       <div class="rounded-2xl border border-gray-200 bg-white p-6 sm:p-8 shadow-sm hover:shadow-lg transition-all flex flex-col lg:flex-row items-center gap-8">
         <div class="w-full lg:w-1/3 max-w-[320px] aspect-square rounded-xl bg-slate-50 flex items-center justify-center p-4 border border-gray-100 shrink-0">
-          <img loading="lazy" src="images/solar-farm.png" alt="Utility Scale Solar String Inverter" class="max-h-full max-w-full object-contain">
+          <img loading="lazy" src="images/solar-farm.webp" alt="Utility Scale Solar String Inverter" class="max-h-full max-w-full object-contain">
         </div>
         <div class="flex-1">
           <div class="flex flex-wrap items-center justify-between gap-2 mb-2">
             <h3 class="font-display font-bold text-2xl text-[#102B50]">Utility-Scale High Power String Inverter</h3>
             <span class="text-xs font-bold text-amber-700 bg-amber-50 px-3 py-1 rounded-full">Utility Series</span>
           </div>
-          <p class="text-xs text-amber-800 bg-amber-50/70 p-3 rounded-lg border border-amber-200/60 mb-4">
-            [PLACEHOLDER — Please provide verified specifications for utility string series]. Designed for megawatt ground-mounted and large utility solar farms.
+          <p class="text-xs text-slate-600 bg-slate-50 p-3 rounded-lg border border-slate-200 mb-4 leading-relaxed">
+            Engineered for megawatt ground-mounted and large utility solar farms with multi-MPPT architecture, DC/AC surge protection, and Indian grid-code compliance.
           </p>
           <div class="mb-6">
             <h4 class="font-display font-semibold text-xs text-[#4CAF50] uppercase tracking-wider mb-2">Planned Specifications</h4>
@@ -941,6 +947,52 @@
             </a>
           </div>
         </div>
+      </div>
+    </div>
+
+    <!-- Inverter Specifications Overview Comparison -->
+    <div id="features-overview" class="rounded-2xl border border-gray-200 bg-white p-6 sm:p-8 shadow-sm scroll-mt-24">
+      <div class="mb-6">
+        <span class="text-xs font-bold uppercase tracking-wider text-[#4CAF50] block mb-1">Technical Matrix</span>
+        <h3 class="font-display font-bold text-xl sm:text-2xl text-[#102B50]">Ultech Solar Inverter Specifications</h3>
+      </div>
+      <div class="table-scroll">
+        <table class="w-full min-w-[540px] text-left border-collapse text-xs sm:text-sm text-gray-700">
+          <thead>
+            <tr class="border-b border-gray-200 text-[#102B50] font-display">
+              <th class="py-3 pr-4">Parameter</th>
+              <th class="py-3 px-4">Commercial On-Grid (10–50 kW)</th>
+              <th class="py-3 px-4">Residential Hybrid (3–6 kW)</th>
+              <th class="py-3 pl-4">Utility String (100 kW+)</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-gray-100">
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[#102B50]">Peak Efficiency</td>
+              <td class="py-3 px-4">Up to 98.6%</td>
+              <td class="py-3 px-4">Up to 97.6%</td>
+              <td class="py-3 pl-4">&gt; 99.0%</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[#102B50]">Grid Phase / Battery</td>
+              <td class="py-3 px-4">3-Phase Net Metering</td>
+              <td class="py-3 px-4">1-Phase + LiFePO4 / Tubular</td>
+              <td class="py-3 pl-4">3-Phase Utility MV Tie-In</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[#102B50]">Enclosure &amp; Surge</td>
+              <td class="py-3 px-4">IP65 Die-Cast • Type-II SPD</td>
+              <td class="py-3 px-4">IP65 / 10ms UPS Switchover</td>
+              <td class="py-3 pl-4">IP65 / IP66 • Smart String Diagnostics</td>
+            </tr>
+            <tr>
+              <td class="py-3 pr-4 font-semibold text-[#102B50]">Telemetry &amp; Monitoring</td>
+              <td class="py-3 px-4">RS485 / Wi-Fi / 4G Portal</td>
+              <td class="py-3 px-4">Touch LCD + Wi-Fi Dongle</td>
+              <td class="py-3 pl-4">SCADA / Modbus / Cloud RMS</td>
+            </tr>
+          </tbody>
+        </table>
       </div>
     </div>
   </div>

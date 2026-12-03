@@ -360,3 +360,39 @@ select {
 .ultech-cookie-mascot {
   animation: ultech-cookie-mascot-bob 3.5s ease-in-out infinite;
 }
+
+@media (max-width: 639px) {
+  .ultech-cookie-banner {
+    padding: 0.875rem 1rem;
+    border-radius: 1.25rem;
+    bottom: 0.75rem;
+  }
+}
+
+/* 12. Mobile & Tablet Touch-Target Comfort (>=44px height) */
+@media (max-width: 1023px) {
+  #nav-dropdown-language > button,
+  .sticky.top-20 a,
+  .contact-tab-btn,
+  .card-thumb-btn,
+  button[aria-label*="Slide"],
+  button[aria-label*="review"],
+  button[aria-label*="leader"],
+  button[aria-label*="milestone"] {
+    min-height: 44px;
+  }
+
+  .sticky.top-20 a,
+  .contact-tab-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  #get-in-touch a[aria-label*="LinkedIn"],
+  #get-in-touch a[aria-label*="YouTube"] {
+    min-height: 44px;
+    padding-left: 1rem;
+    padding-right: 1rem;
+  }
+}

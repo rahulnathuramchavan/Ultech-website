@@ -269,8 +269,8 @@
       }
     }
   </style>
-  <link rel="stylesheet" href="css/responsive.css?v=5">
-  <script src="js/ultech-widgets.js?v=2" defer></script>
+  <link rel="stylesheet" href="css/responsive.css?v=6">
+  <script src="js/ultech-widgets.js?v=3" defer></script>
 </head>
 <body class="bg-surface font-sans text-on-surface antialiased min-h-screen flex flex-col relative">
   <a href="#main-content" class="skip-to-content">Skip to main content</a>
@@ -613,6 +613,9 @@
             <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
           </button>
           <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-bold text-[#034EA2] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="products.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-[#034EA2]">apps</span>All Products
+            </a>
             <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-pump-controllers.html" onclick="toggleMobileMenu(false)">
               <span class="material-symbols-outlined text-[16px] text-gray-400">developer_board</span>Solar Pump Controllers
             </a>
@@ -641,6 +644,9 @@
             <span class="material-symbols-outlined text-[18px] accordion-arrow transition-transform duration-200">expand_more</span>
           </button>
           <div class="mobile-accordion-panel hidden pl-4 mt-1 space-y-0.5 border-l-2 border-blue-100 ml-6">
+            <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-bold text-[#034EA2] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solutions.html" onclick="toggleMobileMenu(false)">
+              <span class="material-symbols-outlined text-[16px] text-[#034EA2]">grid_view</span>Solutions Overview
+            </a>
             <a class="flex items-center gap-2 px-3 py-2.5 rounded-lg text-xs font-semibold text-[#102B50] hover:bg-emerald-50 hover:text-[#4CAF50] transition-colors" href="solar-agriculture-pump.html" onclick="toggleMobileMenu(false)">
               <span class="material-symbols-outlined text-[16px] text-gray-400">water_drop</span>Solar Water Pumping
             </a>
@@ -832,10 +838,10 @@
         </div>
         <div class="flex items-center justify-between pt-6 border-t border-gray-100">
           <span class="text-xs text-gray-500 font-medium">By Ultech Agricultural Power Desk</span>
-          <a href="#read-featured" class="font-display font-bold text-xs text-[#034EA2] hover:text-[#4CAF50] inline-flex items-center gap-1">
+          <button type="button" onclick="openBlogModal('kusum')" class="font-display font-bold text-xs text-[#034EA2] hover:text-[#4CAF50] inline-flex items-center gap-1 cursor-pointer min-h-[44px]">
             <span>Read Article</span>
             <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
-          </a>
+          </button>
         </div>
       </div>
     </div>
@@ -858,9 +864,9 @@
             </p>
           </div>
         </div>
-        <div class="p-6 pt-0 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
+        <div class="p-6 pt-3 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
           <span>5 min read</span>
-          <span class="font-bold text-[#034EA2]">Read Guide &rarr;</span>
+          <button type="button" onclick="openBlogModal('borewell')" class="font-bold text-[#034EA2] hover:text-[#4CAF50] inline-flex items-center gap-1 cursor-pointer min-h-[44px]">Read Guide &rarr;</button>
         </div>
       </div>
 
@@ -880,9 +886,9 @@
             </p>
           </div>
         </div>
-        <div class="p-6 pt-0 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
+        <div class="p-6 pt-3 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
           <span>4 min read</span>
-          <span class="font-bold text-[#034EA2]">Read Guide &rarr;</span>
+          <button type="button" onclick="openBlogModal('acdb')" class="font-bold text-[#034EA2] hover:text-[#4CAF50] inline-flex items-center gap-1 cursor-pointer min-h-[44px]">Read Guide &rarr;</button>
         </div>
       </div>
 
@@ -902,17 +908,87 @@
             </p>
           </div>
         </div>
-        <div class="p-6 pt-0 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
+        <div class="p-6 pt-3 border-t border-gray-100 flex items-center justify-between text-xs text-gray-500">
           <span>6 min read</span>
-          <span class="font-bold text-[#034EA2]">Read Guide &rarr;</span>
+          <button type="button" onclick="openBlogModal('rooftop')" class="font-bold text-[#034EA2] hover:text-[#4CAF50] inline-flex items-center gap-1 cursor-pointer min-h-[44px]">Read Guide &rarr;</button>
         </div>
       </div>
     </div>
 
-    <!-- Editorial Note -->
-    <div class="p-5 rounded-xl bg-gray-50 border border-gray-200 text-center text-xs text-gray-500">
-      [EDITORIAL PREVIEW — Regular monthly engineering publications authored by Ultech Power Technical Desk].
+    <!-- Article Reader Modal -->
+    <div id="blog-reader-modal" role="dialog" aria-modal="true" aria-labelledby="blog-modal-title"
+      class="fixed inset-0 z-50 bg-black/60 backdrop-blur-xs hidden items-center justify-center p-4"
+      onclick="if(event.target===this) closeBlogModal()">
+      <div class="bg-white rounded-3xl max-w-2xl w-full max-h-[85vh] overflow-y-auto shadow-2xl border border-gray-100 p-6 sm:p-8 relative">
+        <button type="button" onclick="closeBlogModal()" aria-label="Close article reader"
+          class="absolute top-4 right-4 w-11 h-11 rounded-full bg-slate-100 hover:bg-slate-200 text-slate-700 flex items-center justify-center cursor-pointer">
+          <span class="material-symbols-outlined text-[20px]">close</span>
+        </button>
+        <div id="blog-modal-tag" class="text-xs font-bold uppercase tracking-wider text-[#16a34a] mb-2 pr-12"></div>
+        <h3 id="blog-modal-title" class="font-display font-extrabold text-xl sm:text-2xl text-[#102B50] mb-4 pr-10"></h3>
+        <div id="blog-modal-body" class="space-y-3 text-sm text-gray-600 leading-relaxed mb-6"></div>
+        <div class="pt-4 border-t border-gray-100 flex flex-wrap items-center justify-between gap-3">
+          <a href="#get-in-touch" onclick="closeBlogModal()" class="inline-flex items-center gap-2 px-6 py-2.5 rounded-full bg-[#16a34a] hover:bg-[#15803d] text-white font-display font-bold text-xs min-h-[44px]">
+            <span>Consult Our Engineering Desk</span>
+            <span class="material-symbols-outlined text-[16px]">arrow_forward</span>
+          </a>
+          <button type="button" onclick="closeBlogModal()" class="px-5 py-2.5 rounded-full border border-gray-200 text-gray-700 font-display font-bold text-xs min-h-[44px] cursor-pointer">Close</button>
+        </div>
+      </div>
     </div>
+    <script>
+      (function () {
+        const articles = {
+          kusum: {
+            tag: 'Government Policy & Subsidies • 7 min read',
+            title: "PM-KUSUM Scheme 2026: The Comprehensive Farmer's Guide to Solar Pump Subsidies",
+            paragraphs: [
+              'Under PM-KUSUM Component A, Component B, and Component C, eligible Indian farmers receive central and state capital subsidies (typically 60% combined subsidy plus 30% bank loan support) to replace diesel pumps or install standalone solar irrigation systems.',
+              'Ultech Power Limited engineers MNRE-compliant MPPT controllers with inbuilt 4G/2G RMS telemetry so farmers and state nodal agencies (SNA) gain real-time discharge metrics, automated dry-run protection, and seamless warranty compliance.'
+            ]
+          },
+          borewell: {
+            tag: 'Technical Sizing • 5 min read',
+            title: 'How to Size a Solar Water Pump for Deep Borewell Irrigation',
+            paragraphs: [
+              'Accurate pump sizing starts with Total Dynamic Head (TDH): add static water level depth, seasonal summer drawdown, delivery elevation above ground, and HDPE/GI pipe friction loss.',
+              'Typical configurations pair 2 HP DC submersible sets for shallow borewells (<40m head), 3–5 HP sets for medium depths (50–100m), and 7.5–10 HP AC/BLDC pumps for deeper aquifers and sprinkler/drip blocks.'
+            ]
+          },
+          acdb: {
+            tag: 'Protection Electronics • 4 min read',
+            title: 'Why Skipping an IP65 ACDB/DCDB Can Destroy Your Solar Inverter',
+            paragraphs: [
+              'Transient lightning surges induced along long rooftop DC strings and rural LT utility feeders routinely exceed 1,000 V. Without dedicated DC fuses, DC isolators, and Type-II SPDs inside a dust- and waterproof IP65 polycarbonate enclosure, those spikes hit inverter IGBT modules directly.',
+              'Adding an ACDB with an RCCB (30mA/100mA earth-leakage protection) and MCB breaker ensures both human safety and rapid isolation during grid faults.'
+            ]
+          },
+          rooftop: {
+            tag: 'C&I Solar Economics • 6 min read',
+            title: 'Calculating Payback Period for Commercial Factory Rooftop Solar',
+            paragraphs: [
+              'Industrial tariffs ranging from INR 8 to INR 11/kWh make captive commercial & industrial (C&I) rooftop PV arrays yield rapid ROI. Combined with 40% Accelerated Depreciation (AD) tax shield under the Income Tax Act, typical commercial systems achieve full capital recovery within 3 to 3.5 years.',
+              'Zero-export controllers and net-metering compliance allow daytime factory CNC, cold-storage, and HVAC loads to run seamlessly alongside utility or DG backup.'
+            ]
+          }
+        };
+        window.openBlogModal = function (key) {
+          const item = articles[key] || articles.kusum;
+          document.getElementById('blog-modal-tag').textContent = item.tag;
+          document.getElementById('blog-modal-title').textContent = item.title;
+          document.getElementById('blog-modal-body').innerHTML = item.paragraphs.map(p => '<p>' + p + '</p>').join('');
+          const m = document.getElementById('blog-reader-modal');
+          m.classList.remove('hidden');
+          m.classList.add('flex');
+        };
+        window.closeBlogModal = function () {
+          const m = document.getElementById('blog-reader-modal');
+          if (!m) return;
+          m.classList.add('hidden');
+          m.classList.remove('flex');
+        };
+      })();
+    </script>
   </div>
 </section>
 
